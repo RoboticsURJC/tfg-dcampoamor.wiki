@@ -1,4 +1,3 @@
-# Noviembre 2022
 ![Progreso noviembre 2022](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Noviembre%202022.png)
 
 ## Primera semana (14/11/2022-20/11/2022)
