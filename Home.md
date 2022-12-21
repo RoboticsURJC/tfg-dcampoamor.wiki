@@ -1,5 +1,5 @@
 
-![Robotica en la agricultura](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/Robotica%20en%20la%20agricultura.webp)
+![Robotica en la agricultura](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/Robot%20agricola.jpeg)
 
 ## ¿Quién soy? 
 Soy David Campoamor ([dcampoamor](https://github.com/dcampoamor)) estudiante del grado en **Ingeniería de Tecnologías Industriales** en la **Universidad Rey Juan Carlos** de Madrid.
