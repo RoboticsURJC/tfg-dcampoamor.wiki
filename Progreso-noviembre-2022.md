@@ -13,10 +13,10 @@ __[SEMANA 2 (21/11/2022-27/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoa
 ## Semana 1 (14/11/2022-20/11/2022)
 <p> La primera semana se dedicó principalmente a la búsqueda de artículos y bibliografía que pudiera ser útil y que terminase de ayudarme a la hora de elegir el aspecto concreto relacionado con la robótica agrícola en la que poder desarrollar este trabajo de fin de grado. Así mismo, también se dedicó en la búsqueda de información y la familiarización con varias herramientas necesarias para este trabajo y que desconocía de antemano.</p>
 
-* #### Lecturas realizadas: 
+* #### Lecturas realizadas
   [Agricultural Robotics for Field Operations](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Agricultural%20Robotics%20for%20Field%20Operations.pdf)
 
-* #### Instalación Ubuntu: 
+* #### Instalación Ubuntu
   Dada la importancia de tener Ubuntu como sistema operativo, los programas instalados la primera semana fueron aquellos necesarios para 
   poder llevar a cabo el _dual boot_ junto con Windows tras descargar la iso correspondiente. <br>
   * [Ubuntu 18.04.6 LTS](https://releases.ubuntu.com/18.04/): Se llevó a cabo la descarga de la ISO de la versión desktop 18.04.6 LTS. 
@@ -25,7 +25,7 @@ __[SEMANA 2 (21/11/2022-27/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoa
     [How to install Ubuntu desktop 18.04](https://ubuntu.com/tutorials/install-ubuntu-desktop-1804#1-overview) como otras páginas en las que 
     se explicaba [Cómo instalar Linux junto a Windows 10 en un mismo ordenador](https://www.xataka.com/basics/como-instalar-linux-a-windows-10-ordenador).
 
-* #### Problemas encontrados:
+* #### Problemas encontrados
   Intentando arrancar Ubuntu desde la memoria USB para su instalación se produce el siguiente fallo de la ACPI BIOS, impidiendo la 
   instalación del sistema operativo. 
 
