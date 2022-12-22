@@ -14,7 +14,7 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 <p> Dentro de los contenidos de este proyecto se pueden diferenciar los meses que se emplearon en la investigación y aquellos meses destinados integramente a la réplica y desarrollo tanto de la aplicación como al de su memoria correspondiente.</p>
 
 **Investigación:** <br>
-* Noviembre 2022
+* [Noviembre 2022](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022)
 * Diciembre 2022
 
 **Réplica y desarrollo de la aplicación y la memoria:** <br>
