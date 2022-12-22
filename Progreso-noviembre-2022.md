@@ -1,6 +1,6 @@
 ![Progreso noviembre 2022](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Noviembre%202022.png)
 
-# Índice 
+## Índice 
 
 __[SEMANA 1 (14/11/2022-20/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#semana-1-14112022-20112022)__
 
@@ -34,4 +34,4 @@ __[SEMANA 2 (21/11/2022-27/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoa
 ## Semana 2 (21/11/2022-27/11/2022)
 
 Esta semana se dedicó a buscar la solución a los problemas encontrados a la hora de intentar instalar Ubuntu. <br>
-Para ello se buscó información en varias paǵinas web y foros, pudiendo solucionarlo gracias al foro [ask ubuntu](https://askubuntu.com/questions/1258641/after-grub-appears-i-see-acpi-bios-error-messages-before-ubuntu-20-04-starts-nor) para poder arrancar Ubuntu 18.04 y poder instalarlo, y al vídeo de Youtube [Reparar ACPI Error Debian y Ubuntu](https://youtu.be/WoJE0e8zrD0) para que este error no sucediera cada vez que reiniciásemos el equipo o quisiéramos acceder a Ubuntu. 
+Para ello se buscó información en varias paǵinas web y foros, pudiendo solucionarlo gracias al foro [ask ubuntu](https://askubuntu.com/questions/1258641/after-grub-appears-i-see-acpi-bios-error-messages-before-ubuntu-20-04-starts-nor) para poder arrancar Ubuntu 18.04 y poder instalarlo, y al vídeo de Youtube [Reparar ACPI Error Debian y Ubuntu](https://youtu.be/WoJE0e8zrD0) para que este error no sucediera cada vez que reiniciásemos el equipo o quisiéramos acceder a Ubuntu.  
