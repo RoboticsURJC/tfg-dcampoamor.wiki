@@ -8,9 +8,14 @@ __[SEMANA 6 (2/01/2023-8/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamo
 
 * [Búsqueda de información sobre Tensorflow y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-tensorflow-y-pytorch)
 
-__[SEMANA 7 (9/01/2023-15-15/01/2023)](
+__[SEMANA 7 (9/01/2023-15-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-7-9012023-15012023)__
 
-* 
+* [Búsqueda de información sobre YOLO (You Only Look Once)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-yolo-you-only-look-once)
+
+* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#lecturas-realizadas-1)
+
+* [Detección de objetos con YOLO y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-pytorch)
+
 
 ## Semana 6 (2/01/2023-8/01/2023)
 * #### Lecturas realizadas
@@ -21,5 +26,31 @@ __[SEMANA 7 (9/01/2023-15-15/01/2023)](
 * #### Búsqueda de información sobre Tensorflow y Pytorch
   En esta semana se buscó información sobre estas dos bibliotecas de código abierto. <br>
   Para ello se visitaron las páginas oficiales tanto de [TensorFlow](https://www.tensorflow.org/?hl=es-419) como de [PyTorch](https://pytorch.org). También se vieron una serie de vídeos entre los que se explicaba [¿Qué es TensorFlow?¿Cómo funciona?](https://www.youtube.com/watch?v=AV2DopzlwcQ), las principales diferencias entre estas dos bibliotecas [PyTorch o TensorFlow, ¿Cuál es la ideal para ti?](https://www.youtube.com/watch?v=Je09qqhmEm0), o los conceptos básicos sobre cómo poder crear [Tu primera red neuronal en PyThon Y TensorFlow](https://www.youtube.com/watch?v=iX_on3VxZzk) y cómo crear una [Red neuronal desde cero con Pytorch](https://www.youtube.com/watch?v=i8c_GRQ3H9E).
+
+## Semana 7 (9/01/2023-15/01/2023)
+* #### Búsqueda de información sobre YOLO (You Only Look Once)
+  Dada la finalidad del proyecto, se requería que la detección de objetos se diera en tiempo real, por lo que se buscó información sobre *YOLO*, un sistema de código abierto que permitía esto a partir de una red neuronal convolucional para detectar objetos en imágenes. <br>
+
+* #### Lecturas realizadas
+  [You Only Look Once: Unified, Real-Time Object Detection](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/You%20Only%20Look%20Once%20CVPR%202016%20paper.pdf)
+
+* #### Detección de objetos con YOLO y Pytorch
+  Después de realizar la lectura [You Only Look Once: Unified, Real-Time Object Detection](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/You%20Only%20Look%20Once%20CVPR%202016%20paper.pdf) y de ver el [vídeo](https://www.youtube.com/watch?v=NM6lrxy0bxs&list=PLrrmP4uhN47Y-hWs7DVfCmLwUACRigYyT&t=360s) de la convención en el que se explican las mejoras implementadas en la detección de objetos debido a *YOLO*, intenté replicar con la webcam del ordenador portátil un programa en Python usando [OpenCV (Open Source Computer Vision Library)](https://opencv.org) en Pytorch, en el cual, partiendo del feed de la propia webcam, se descompone ese vídeo en imágenes o cuadros, alimentando a nuestra red neuronal (en este caso YOLO v3), que recibe esta detección y se procesa con OpenCV, que dibuja las cajas alrededor de los objetos que detecta en vivo. 
+
+  Para ello, primero realicé la [instalación de OpenCV](https://geekytheory.com/opencv-en-linux/), instalé [Anaconda](https://www.anaconda.com/products/distribution) para poder crear un ambiente [pytorch_environment](https://github.com/RoboticsURJC/tfg-dcampoamor/tree/main/aux/pytorch/pytorch_environment) y así evitar problemas con las versiones de los paquetes. Utilizando de guía el vídeo [Detección de objetos con YOLO v3 y Pytorch](https://www.youtube.com/watch?v=G8WfsHek4vk), clonamos el [repositorio](https://github.com/puigalex/deteccion-objetos-video) con el código visto en el vídeo en nuestro directorio y seguimos los pasos que se muestran en el archivo [README.md](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video).
+
+  Una vez seguidos todos los pasos, se probó a ejecutar el detector de objetos en vídeo con varios objetos como se puede ver en el vídeo [Prueba de deteccion de objetos en video pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/pytorch/Prueba%20de%20deteccion%20de%20objetos%20en%20video%20pytorch.mp4). <br>
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/pytorch/Prueba%20deteccion%20de%20objetos%20con%20pytorch.png)
+
+  Y más tarde se probó a utilizar varias frutas simultáneamente para ver si las diferenciaba correctamente y detectaba todas las que se encontraban dentro del marco de la cámara.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/pytorch/Prueba%20derteccion%20de%20frutas%20con%20pytorch.png)
+
+
+
+  
+
+ 
 
 
