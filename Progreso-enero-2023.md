@@ -15,4 +15,7 @@ __[SEMANA 6 (2/01/2023-8/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamo
   [Vision systems for harvesting robots: Produce detection and localization](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Vision%20systems%20for%20harvesting%20robots_Produce%20detection%20and%20localization.pdf)
 
 * #### Búsqueda de información sobre Tensorflow y Pytorch
-  
+  En esta semana se buscó información sobre estas dos principales bibliotecas de código abierto. <br>
+  Para ello se visitaron las páginas oficiales tanto de [TensorFlow](https://www.tensorflow.org/?hl=es-419) como de [PyTorch](https://pytorch.org). También se vieron una serie de vídeos entre los que se explicaban [¿Qué es TensorFlow?¿Cómo funciona?](https://www.youtube.com/watch?v=AV2DopzlwcQ), en los que se explicaban las diferencias entre estas dos bibliotecas
+
+
