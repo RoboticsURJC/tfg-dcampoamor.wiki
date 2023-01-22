@@ -8,13 +8,17 @@ __[SEMANA 6 (2/01/2023-8/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamo
 
 * [Búsqueda de información sobre Tensorflow y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-tensorflow-y-pytorch)
 
-__[SEMANA 7 (9/01/2023-15-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-7-9012023-15012023)__
+__[SEMANA 7 (9/01/2023-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-7-9012023-15012023)__
 
 * [Búsqueda de información sobre YOLO (You Only Look Once)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-yolo-you-only-look-once)
 
 * [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#lecturas-realizadas-1)
 
 * [Detección de objetos con YOLO y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-pytorch)
+
+__[SEMANA 8 (16/01/2023-22/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-8-16012023-22012023)__
+
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
 
 ## Semana 6 (2/01/2023-8/01/2023)
@@ -47,10 +51,17 @@ __[SEMANA 7 (9/01/2023-15-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcamp
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/pytorch/Prueba%20derteccion%20de%20frutas%20con%20pytorch.png)
 
+## Semana 8 (16/01/2023-22/01/2023)
+* #### Detección de objetos con YOLO y TensorFlow 
+  Para poder comprobar las diferencias en un ejemplo práctico a la hora de detectar objetos entre PyTorch y TensorFlow, se procedió a intentar llevar a cabo la misma prueba de detección que en la [semana 7](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-pytorch). <br>
 
+  Se utilizó el vídeo [TensorFlow Object Detection | Realtime Object Detection with TensorFlow](https://www.youtube.com/watch?v=wh7_etX91ls) como guía, sin embargo, a pesar de habilitar un entorno nuevo en Anaconda para esta prueba, surgieron varios problemas de dependencias entre versiones, a pesar de intentar instalar varias versiones de TensorFlow.
 
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Incompatibilidades%20TensorFlow%20v2_2.png)
 
- 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Incompatibilidades%20TensorFlow%20v2_9.png)
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Incompatibilidades%20TensorFlow%20v2_11.png)
+
+  Por ello, mientras buscaba la solución a estos problemas, se decidió utilizar el vídeo [Real-time YOLOv3 Object Detection for webcam and video using TensorFlow](https://www.youtube.com/watch?v=p44G9_xCM4I) para intentar poder llevar el ejemplo a cabo.
 
