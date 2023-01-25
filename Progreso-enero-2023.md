@@ -20,6 +20,8 @@ __[SEMANA 8 (16/01/2023-22/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
+__[SEMANA 9 (23/01/2023-29/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-9-23012023-29012023)__
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
 
 ## Semana 6 (2/01/2023-8/01/2023)
 * #### Lecturas realizadas
@@ -64,4 +66,17 @@ __[SEMANA 8 (16/01/2023-22/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Incompatibilidades%20TensorFlow%20v2_11.png)
 
   Por ello, mientras buscaba la solución a estos problemas, se decidió utilizar el vídeo [Real-time YOLOv3 Object Detection for webcam and video using TensorFlow](https://www.youtube.com/watch?v=p44G9_xCM4I) para intentar poder llevar el ejemplo a cabo.
+
+## Semana 9 (23/01/2023-29/01/2023)
+* #### Detección de objetos con YOLO y TensorFlow 
+  Se intentó replicar el ejemplo mediante el vídeo [Real-time YOLOv3 Object Detection for webcam and video using TensorFlow](https://www.youtube.com/watch?v=p44G9_xCM4I), sin embargo, en la instalación del archivo [requirements.txt](https://github.com/theAIGuysCode/Object-Detection-API/blob/master/requirements.txt) del [repositorio de GitHub](https://github.com/theAIGuysCode/Object-Detection-API) utilizado, surgieron de nuevo problemas con las compatibilidades tanto de TensorFlow como de Open CV.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Requirements%20tensorflow.png)
+
+  Este error se pudo resolver desinstalando e instalando TensorFlow de nuevo. Sin embargo, siguieron apareciendo errores de compatibilidades de la versión de Open CV requerida por el programa y la versión instalada.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Open%20CV.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Open%20CV%20version.png)
+
 
