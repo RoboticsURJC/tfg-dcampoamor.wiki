@@ -41,7 +41,7 @@ __[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoam
 
   Una vez instalado correctamente tensorflow y comprobado se reintentó replicar el repositorio [YOLO Webcam Object Detection](https://github.com/AlbertSuarez/yolo-webcam-object-detection/blob/master/README.md) con el mismo resultado que las primeras veces.
 
-  Tras la búsqueda de otros repositorios en los que también se encontraron problemas similares a la hora de ejecutar los programas en python para la deteccion mediante una webcam de objetos, se intentó replicar [Tensorflow-Object-Detection-with-Tensorflow-2.0](https://github.com/TannerGilbert/Tensorflow-Object-Detection-with-Tensorflow-2.0)](https://github.com/TannerGilbert/Tensorflow-Object-Detection-with-Tensorflow-2.0) y tras comprobar que todo estaba instalado correctamente como se muestra en la imagen y cómo indica el repositorio, se intentó ejecutar el programa en Python para detección de objetos mediante webcam.
+  Tras la búsqueda de otros repositorios en los que también se encontraron problemas similares a la hora de ejecutar los programas en python para la deteccion mediante una webcam de objetos, se intentó replicar [Tensorflow-Object-Detection-with-Tensorflow-2.0](https://github.com/TannerGilbert/Tensorflow-Object-Detection-with-Tensorflow-2.0) y tras comprobar que todo estaba instalado correctamente como se muestra en la imagen y cómo indica el repositorio, se intentó ejecutar el programa en Python para detección de objetos mediante webcam.
 
   ![Test Instalacion](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/Python%20Package%20Installation%20Test%20TF.png) 
 
