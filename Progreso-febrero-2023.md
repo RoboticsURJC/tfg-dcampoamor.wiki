@@ -6,6 +6,9 @@ __[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoam
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
+__[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-6022023-12022023)__
+
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
 
 ## Semana 10 (1/02/2023-5/02/2023)
 
@@ -50,3 +53,8 @@ __[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoam
   ![Problemas librerias TF](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/Problemas%20con%20librerias%20TF.png)
 
   Siendo los mensajes *Could not load dunamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory*, *Could not load dunamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory* y *TF-TRT Warning: Cannot dlopen some TensorRT libraries* los mismos mensajes obtenidos al intentar replicar los ejemplos de otros repositorios con el mismo fin.
+
+## Semana 11 (6/02/2023-12/02/2023)
+
+* ### Detección de objetos con YOLO y TensorFlow 
+  
