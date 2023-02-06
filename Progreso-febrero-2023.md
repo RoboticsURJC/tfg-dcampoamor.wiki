@@ -57,4 +57,21 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 ## Semana 11 (6/02/2023-12/02/2023)
 
 * ### Detección de objetos con YOLO y TensorFlow 
+  Se intentó replicar esta vez un nuevo repositorio [YOLO Object Detection](https://github.com/amirzenoozi/yolo-tf2-object-detection), en el que tras copiar el repositorio, al ir a instalar el documento [requirements.txt](https://github.com/amirzenoozi/yolo-tf2-object-detection/blob/main/requirements.txt) del mismo, se obutvieron los siguientes inconvenientes:
+
+  Error en un subproceso debido a que no se ejecutó de manera correcta una de las dependencias, más concretamente debido a la librería de python *numpy*.
+
+  ![Instalacion dependencias](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20dependencias.png)
+  ![Error numpy](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20numpy.png)
+
+  Al comprobar que esto se debía a que la versión requerida en el documento [requirements.txt](https://github.com/amirzenoozi/yolo-tf2-object-detection/blob/main/requirements.txt) no estaba soportada en la versión 3.10 de python, como se puede observar en la siguiente imagen, se intentó instalar versiones anteriores que sí que pudieran ejecutar el archivo para poder seguir intentando replicar el ejemplo del repositorio.
+
+  ![Instalacion numpy](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20numpy.png)
+  
+  Tras instalar las versiones 3.6 y después probar con la versión 3.8 de python, los resultados al intentar instalar el archivo, fueron los mismos para ambos casos, siguiendo teniendo errores en subprocesos.
+
+  ![Instalacion python3.6](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20python3_6.png)
+  ![Instalacion python3.8](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20python3_8.png)
+
+  ![Error subprocesos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20subproceso.png)
   
