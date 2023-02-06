@@ -68,7 +68,7 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Instalacion numpy](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20numpy.png)
   
-  Tras instalar las versiones 3.6 y después probar con la versión 3.8 de python, los resultados al intentar instalar el archivo, fueron los mismos para ambos casos, siguiendo teniendo errores en subprocesos.
+  Tras instalar la versión 3.6 y después probar con la versión 3.8 de python, los resultados al intentar instalar el archivo, fueron los mismos para ambos casos, siguiendo teniendo errores en subprocesos.
 
   ![Instalacion python3.6](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20python3_6.png)
   ![Instalacion python3.8](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Instalacion%20python3_8.png)
