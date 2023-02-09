@@ -52,7 +52,7 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Problemas librerias TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Problemas%20con%20librerias%20TF.png)
 
-  Siendo los mensajes *Could not load dunamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory*, *Could not load dunamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory* y *TF-TRT Warning: Cannot dlopen some TensorRT libraries* los mismos mensajes obtenidos al intentar replicar los ejemplos de otros repositorios con el mismo fin.
+  Siendo los mensajes *Could not load dynamic library 'libnvinfer.so.7'; dlerror: libnvinfer.so.7: cannot open shared object file: No such file or directory*, *Could not load dynamic library 'libnvinfer_plugin.so.7'; dlerror: libnvinfer_plugin.so.7: cannot open shared object file: No such file or directory* y *TF-TRT Warning: Cannot dlopen some TensorRT libraries* los mismos mensajes obtenidos al intentar replicar los ejemplos de otros repositorios con el mismo fin.
 
 ## Semana 11 (6/02/2023-12/02/2023)
 
