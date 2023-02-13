@@ -6,6 +6,8 @@ __[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoam
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
+* [Detección de objetos en imágenes con TensorFlow]
+
 __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-6022023-12022023)__
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
@@ -75,6 +77,8 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Error subprocesos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20subproceso.png)
   
+* ### Detección de objetos en imágenes con TensorFlow
+
   Por lo tanto, se decidió intentar crear de nuevo un entorno de Anaconda para evitar estos problemas desde el inicio y empezar a probar a detectar únicmente objetos en imágenes, y no en tiempo real mediante la webcam.
   
   Para esto, se decidió seguir los pasos del repositorio de [deteccion_objetos](https://github.com/puigalex/deteccion_objetos) que se basa en la configuración *faster_rcnn_resnet101_coco* de los [modelos de detección de objetos](https://github.com/tensorflow/models/tree/master/research/object_detection) de [tensorflow](https://github.com/tensorflow).
