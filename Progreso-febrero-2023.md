@@ -81,4 +81,4 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Se llevó a cabo el etiquetado de las imágenes mediante la herramienta [labelImg](https://github.com/heartexlabs/labelImg) y se prepararon las carpetas correspondientes y los archivos de configuración para poder llevar esto a cabo sin ningún problema.
 
-  
+  Tras convertir los archivos **xml** a **csv**, se proceció a pasar los archivos **cvs** a **tf**. Con estos archivos **".record"** tenemos ya lista toda la información para poder entrenar el algoritmo.
