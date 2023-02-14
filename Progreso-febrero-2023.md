@@ -14,7 +14,7 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-13022023-19022023)__
 
-* [Detección de objetos en imágenes con TensorFlow]
+* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
 
 
 ## Semana 10 (1/02/2023-5/02/2023)
