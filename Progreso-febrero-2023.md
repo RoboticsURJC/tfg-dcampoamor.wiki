@@ -6,11 +6,16 @@ __[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoam
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
-* [Detección de objetos en imágenes con TensorFlow]
-
 __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-6022023-12022023)__
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
+
+* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
+
+__[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-13022023-19022023)__
+
+* [Detección de objetos en imágenes con TensorFlow]
+
 
 ## Semana 10 (1/02/2023-5/02/2023)
 
@@ -86,3 +91,7 @@ __[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   Se llevó a cabo el etiquetado de las imágenes mediante la herramienta [labelImg](https://github.com/heartexlabs/labelImg) y se prepararon las carpetas correspondientes y los archivos de configuración para poder llevar esto a cabo sin ningún problema.
 
   Tras convertir los archivos **xml** a **csv**, se proceció a pasar los archivos **cvs** a **tf**. Con estos archivos **".record"** tenemos ya lista toda la información para poder entrenar el algoritmo.
+
+## Semana 12 (13/02/2023-19/02/2023)
+
+* ### Detección de objetos en imágenes con TensorFlow
