@@ -47,13 +47,13 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Se intentó reinstalar tensorflow siguiendo la guía [How to Install and Use TensorFlow on Ubuntu 22.04](https://linuxhint.com/install-tensorflow-ubuntu/), consiguiendo esto, tal y como se muestra en la imagen, en la que se prueba que la instalación se haya realizado con éxito.
   
-  ![Testing TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Testing%20TF.png)
+  ![Testing TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/test/Testing%20TF.png)
 
   Una vez instalado correctamente tensorflow y comprobado se reintentó replicar el repositorio [YOLO Webcam Object Detection](https://github.com/AlbertSuarez/yolo-webcam-object-detection/blob/master/README.md) con el mismo resultado que las primeras veces.
 
   Tras la búsqueda de otros repositorios en los que también se encontraron problemas similares a la hora de ejecutar los programas en python para la deteccion mediante una webcam de objetos, se intentó replicar [Tensorflow-Object-Detection-with-Tensorflow-2.0](https://github.com/TannerGilbert/Tensorflow-Object-Detection-with-Tensorflow-2.0) y tras comprobar que todo estaba instalado correctamente como se muestra en la imagen y cómo indica el repositorio, se intentó ejecutar el programa en Python para detección de objetos mediante webcam.
 
-  ![Test Instalacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Python%20Package%20Installation%20Test%20TF.png) 
+  ![Test Instalacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/test/Python%20Package%20Installation%20Test%20TF.png) 
 
   Sin embargo, a la hora de ejecutar el programa [detect_from_webcam.py](https://github.com/TannerGilbert/Tensorflow-Object-Detection-with-Tensorflow-2.0/blob/master/detect_from_webcam.py) se obtuvo el siguiente resultado:
 
