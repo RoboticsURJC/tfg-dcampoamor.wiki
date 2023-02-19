@@ -95,3 +95,28 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 ## Semana 12 (13/02/2023-19/02/2023)
 
 * ### Detección de objetos en imágenes con TensorFlow
+  Se entrenó el modelo siguiendo los pasos indicados en el repositorio. Se puede observar en la siguiente imagen como al iniciar este entrenamiento la pérdida era demasiado alta y existían demasiadas fluctuaciones.
+
+  ![Primeros pasos entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF.png)
+
+  Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. Sin embargo, el hecho de tratarse de un ejemplo y poder observar que la pérdida era inferior a 1, lo que se podía entender como una pérdida baja, llevaron a la decisión de parar el entrenamiento.
+
+ ![loss inicial](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/loss%20inicial_TF.png)
+
+ ![Pasos finales entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Pasos%20finales%20del%20entrenamiento_TF.png)
+
+  Al haber terminado el entrenamiento en un paso intermedio y no en el último programado como se ha mencionado anteriormente, se utilizará el último checkpoint disponible, en este caso el del paso 1337, para 'congelar' el modelo, es decir, convertir este checkpoint en un modelo final y de esta manera poder generar predicciones.
+
+  ![Checkpoints TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF.png)
+
+  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente obtenemos los resultados de estas predicciones por parte del algoritmo.
+
+  ![deteccion de tigres en imagenes TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/deteccion%20de%20tigres%20en%20im%C3%A1genes.png)
+
+  ![tigre_1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_1.jpeg)
+  ![tigre_2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_2.jpeg)
+  ![tigre_3](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_3.jpeg)
+  ![tigre_4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_4.jpeg)
+  ![tigre_5](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_5.jpeg)
+
+  
