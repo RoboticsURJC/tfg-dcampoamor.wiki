@@ -99,12 +99,10 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Primeros pasos entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF.png)
 
-  Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. Sin embargo, el hecho de tratarse de un ejemplo y poder observar que la pérdida era inferior a 1, lo que se podía entender como una pérdida baja, llevaron a la decisión de parar el entrenamiento.
-
+  Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. Sin embargo, el hecho de tratarse de un ejemplo y poder observar que la pérdida era inferior a 1, lo que se podía entender como una pérdida baja, llevaron a la decisión de parar el entrenamiento. <br><br>
  ![loss inicial](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/loss%20inicial_TF.png)
-
  ![Pasos finales entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Pasos%20finales%20del%20entrenamiento_TF.png)
-
+  
   Al haber terminado el entrenamiento en un paso intermedio y no en el último programado como se ha mencionado anteriormente, se utilizará el último checkpoint disponible, en este caso el del paso 1337, para 'congelar' el modelo, es decir, convertir este checkpoint en un modelo final y de esta manera poder generar predicciones.
 
   ![Checkpoints TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF.png)
