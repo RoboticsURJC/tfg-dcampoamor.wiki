@@ -111,6 +111,8 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![deteccion de tigres en imagenes TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/deteccion%20de%20tigres%20en%20im%C3%A1genes.png)
 
+  ![Posicion tigres en img](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Posicion%20tigres%20en%20imagenes.png)
+
   ![tigre_1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_1.jpeg)
   ![tigre_2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_2.jpeg)
   ![tigre_3](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_3.jpeg)
