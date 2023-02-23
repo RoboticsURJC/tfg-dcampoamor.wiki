@@ -16,6 +16,9 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
 
+__[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-12-20022023-26022023)__
+
+* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-2)
 
 ## Semana 10 (1/02/2023-5/02/2023)
 
@@ -119,4 +122,6 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![tigre_4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_4.jpeg)
   ![tigre_5](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_5.jpeg)
 
-  
+## Semana 13 (20/02/2023-26/02/2023)
+
+* ### Detección de objetos en imágenes con TensorFlow
