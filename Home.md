@@ -19,6 +19,13 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 * [Enero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023)
 
 **Réplica y desarrollo de la aplicación y la memoria:** <br>
+
+Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación se utilizó un ordenador portátil con las siguientes características de hardware:
+
+| Procesador           |      Tarjeta Gráfica       |
+| ---------------------| -------------------------- |
+| Intel Core i7-10750H | NVIDIA GeForce GTX 1650 Ti |
+
 * [Enero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023)
 * [Feberero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023)
 
