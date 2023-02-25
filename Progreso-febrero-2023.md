@@ -93,7 +93,22 @@ __[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Se llevó a cabo el etiquetado de las imágenes mediante la herramienta [labelImg](https://github.com/heartexlabs/labelImg) y se prepararon las carpetas correspondientes y los archivos de configuración para poder llevar esto a cabo sin ningún problema.
 
-  Tras convertir los archivos **xml** a **csv**, se proceció a pasar los archivos **cvs** a **tf**. Con estos archivos **".record"** tenemos ya lista toda la información para poder entrenar el algoritmo.
+  Se convirtieron los archivos **xml** a **csv**, para esto se utilizaron los siguientes comandos:
+
+  ```
+  python xml_a_csv.py --input=img_test --output=test
+  ```
+  ```
+  pyhon xml_a_csv.py --input=img_entrenamiento --output=entrenamiento
+  ```
+  Después de esto, se proceció a pasar los archivos **cvs** a **tf**. 
+  ```
+  python csv_a_tf.py --csv_input=CSV/test.csv --output_path=TFRecords/test.record --images=images
+  ```
+  ```
+  python csv_a_tf.py --csv_input=CSV/entrenamiento.csv --output_path=TFRecords/entrenamiento.record --images=images
+  ```
+  Con estos archivos **".record"** tenemos ya lista toda la información para poder entrenar el algoritmo.
 
 ## Semana 12 (13/02/2023-19/02/2023)
 
@@ -102,7 +117,11 @@ __[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Primeros pasos entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF.png)
 
-  Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. Sin embargo, el hecho de tratarse de un ejemplo y poder observar que la pérdida era inferior a 1, lo que se podía entender como una pérdida baja, llevaron a la decisión de parar el entrenamiento. <br><br>
+  Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. 
+
+  ![Limite de pasos modelo 200k](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Limite%20de%20pasos%20modelo%20200k.png)
+
+  Sin embargo, el hecho de tratarse de un ejemplo y poder observar que la pérdida era inferior a 1, lo que se podía entender como una pérdida baja, llevaron a la decisión de parar el entrenamiento. <br><br>
  ![loss inicial](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/loss%20inicial_TF.png)
  ![Pasos finales entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Pasos%20finales%20del%20entrenamiento_TF.png)
   
@@ -110,7 +129,16 @@ __[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Checkpoints TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF.png)
 
-  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente obtenemos los resultados de estas predicciones por parte del algoritmo.
+  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente lo ejecutamos, obteniendo el siguiente error:
+  
+  ![ImportError_no module named objec detection](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImportError_no%20module%20named%20object%20detection.png)
+
+  Para poder obtener los resultados de estas predicciones por parte del algoritmo, tendremos que subsanar el error reportado, para lo que deberemos introducir en el directorio el siguiente comando:
+
+  ```
+  export PYTHONPATH=$PYTHONPATH:pwd:pwd/slim
+  ```
+  Después de llevar a cabo esto y volver a ejecutar el programa, podremos observar cómo se ejecuta finalmente el algoritmo:
 
   ![deteccion de tigres en imagenes TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/deteccion%20de%20tigres%20en%20im%C3%A1genes.png)
 
