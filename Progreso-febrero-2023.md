@@ -99,7 +99,7 @@ __[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   python xml_a_csv.py --input=img_test --output=test
   ```
   ```
-  pyhon xml_a_csv.py --input=img_entrenamiento --output=entrenamiento
+  python xml_a_csv.py --input=img_entrenamiento --output=entrenamiento
   ```
   Después de esto, se proceció a pasar los archivos **cvs** a **tf**. 
   ```
