@@ -157,8 +157,33 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Después del etiquetado de las imágenes y de la obtención de los archivos csv a partir de estos xml, se puede observar en los archivos [entrenamiento.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/entrenamiento.csv) y [test.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/test.csv) que se siguió una distribución de los datos aproximadamente del 70:30 **(70% datos de entrenamiento y 30% datos de prueba)** a partir de los cuales se entrenó ese 70% con uno de los algoritmos y los respectivos parámetros escogidos y mediamos su rendimiento usando el 30% restante de los datos.
 
+  | Imágenes usadas en entrenamiento | Imágenes usadas en entrenamiento |  Número total de imágenes |
+  | :-------------------------------:| :-------------------------------:|  :-----------------------:|
+  |               594                |               218                |             812           |
+  
+  ![Imagenes totales](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20totales%20xlsm.png)
+   
+
   Entre las imágenes utilizadas para el entrenamiento del modelo podemos observar que se utilizan diversos tamaños de imagen, pero las que mas se repiten son las imágenes de 500x333, 500x375, 500x500 y 500x334 píxeles.
 
-  
+  ![Imagenes entrenamiento](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20entrenamiento%20xlsm.png)
 
+  | Píxeles (width x height) | Número de imágenes |   
+  | :-----------------------:| :-----------------:|
+  |          500x333         |         100        |
+  |          500x375         |         91         |
+  |          500x500         |         21         |
+  |          500x334         |         21         |
+
+  Para las imágenes utilizadas como dato de prueba, se utilizaron otras 218 imágenes diferentes a las utilizadas para el entrenamiento, siendo esta la distribución de las imágenes en función de sus píxeles:
+
+  ![Imagenes test](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20test%20xlsm.png)
+
+  | Píxeles (width x height) | Número de imágenes |   
+  | :-----------------------:| :-----------------:|
+  |          500x375         |         36         |
+  |          500x333         |         34         |
+  |          500x334         |         16         |
+
+ 
   
