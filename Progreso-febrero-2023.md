@@ -16,7 +16,7 @@ __[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
 
-__[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-12-20022023-26022023)__
+__[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-12-20022023-26022023)__
 
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-2)
 
@@ -150,6 +150,15 @@ __[SEMANA 13 (20/02/2023-26/02/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![tigre_4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_4.jpeg)
   ![tigre_5](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_5.jpeg)
 
-## Semana 13 (20/02/2023-26/02/2023)
+## Semana 13 (27/02/2023-5/03/2023)
 
 * ### Detección de objetos en imágenes con TensorFlow
+  Tras obtener los resultados anteriores, se procedió a analizar algunos de los datos obtenidos, así como los de las imágenes utilizadas para el aprendizaje del modelo y su uso en la detección.
+
+  Después del etiquetado de las imágenes y de la obtención de los archivos csv a partir de estos xml, se puede observar en los archivos [entrenamiento.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/entrenamiento.csv) y [test.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/test.csv) que se siguió una distribución de los datos aproximadamente del 70:30 **(70% datos de entrenamiento y 30% datos de prueba)** a partir de los cuales se entrenó ese 70% con uno de los algoritmos y los respectivos parámetros escogidos y mediamos su rendimiento usando el 30% restante de los datos.
+
+  Entre las imágenes utilizadas para el entrenamiento del modelo podemos observar que se utilizan diversos tamaños de imagen, pero las que mas se repiten son las imágenes de 500x333, 500x375, 500x500 y 500x334 píxeles.
+
+  
+
+  
