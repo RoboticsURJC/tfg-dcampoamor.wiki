@@ -157,7 +157,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Después del etiquetado de las imágenes y de la obtención de los archivos csv a partir de estos xml, se puede observar en los archivos [entrenamiento.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/entrenamiento.csv) y [test.csv](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/CSV/test.csv) que se siguió una distribución de los datos aproximadamente del 70:30 **(70% datos de entrenamiento y 30% datos de prueba)** a partir de los cuales se entrenó ese 70% con uno de los algoritmos y los respectivos parámetros escogidos y mediamos su rendimiento usando el 30% restante de los datos.
 
-  | Imágenes usadas en entrenamiento | Imágenes usadas en entrenamiento |  Número total de imágenes |
+  | Imágenes usadas en entrenamiento |      Imágenes usadas en test     |  Número total de imágenes |
   | :-------------------------------:| :-------------------------------:|  :-----------------------:|
   |               594                |               218                |             812           |
   
