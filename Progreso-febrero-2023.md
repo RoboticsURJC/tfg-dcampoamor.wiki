@@ -134,7 +134,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   ```
   ![Checkpoints TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF.png)
 
-  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente lo ejecutamos:
+  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente lo ejecutamos: 
 
   ```
   python object_detection/object_detection_runner.py
@@ -148,7 +148,15 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   ```
   export PYTHONPATH=$PYTHONPATH:pwd:pwd/slim
   ```
-  Después de llevar a cabo esto y volver a ejecutar el programa, podremos observar cómo se ejecuta finalmente el algoritmo:
+  Después de llevar a cabo esto y volver a ejecutar el programa, podremos observar cómo se prueba finalmente el algoritmo. en este caso se utilizaron 5 imágenes de diferentes tamaños.
+
+  |                                                                                                            |   Tamaño (píxeles) | 
+  |:----------------------------------------------------------------------------------------------------------:| :-----------------:|
+  | [Tigre 1](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/img_pruebas/download.jpeg) |       301x167      |
+  | [Tigre 2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/img_pruebas/download%20(1).jpeg)|  225x225      |
+  | [Tigre 3](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/img_pruebas/images.jpeg)|      324x156          |
+  | [Tigre 4](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/img_pruebas/images%20(1).jpeg)|    260x194      |
+  | [Tigre 5](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/img_pruebas/images%20(2).jpeg)|    300x168      | 
 
   ![deteccion de tigres en imagenes TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/deteccion%20de%20tigres%20en%20im%C3%A1genes.png)
 
