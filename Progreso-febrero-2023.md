@@ -185,5 +185,14 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   |          500x333         |         34         |
   |          500x334         |         16         |
 
+  Una vez analizadas las imágenes utilizadas para el entrenamiento y el test del modelo, se volvió a entrenar este a partir del último checkpoint disponible para comprobar si gracias a un mayor número de pasos, su pérdida disminuía y el % de aciertos era mayor que en los primeros 1337 pasos, con el siguiente resultado:
+
+  ![Primeros pasos del reentrenamiento ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF_v2.png)
+
+  ![Pasos finales reentrenamiento](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Pasos%20finales%20del%20entrenamiento_TF_v2.png)
+
+  Se volvió a cortar el entrenamiento en el paso 2945, siendo el último checkpoint disponible el del paso 2877 con una pérdida de 0.222.
  
-  
+  ![Checkpoint](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Ultimo%20checkpoint%20entrenamiento%20v2.png)
+
+  ![Checkpoints disponibles](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF_v2.png)
