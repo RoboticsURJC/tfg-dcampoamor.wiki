@@ -114,7 +114,9 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * ### Detección de objetos en imágenes con TensorFlow
   Se entrenó el modelo siguiendo los pasos indicados en el repositorio. Se puede observar en la siguiente imagen como al iniciar este entrenamiento la pérdida era demasiado alta y existían demasiadas fluctuaciones.
-
+  ```
+  python object_detection/train.py --logtostderr --train_dir=train --pipeline_config_path=modelo/faster_rcnn_resnet101_coco.config
+  ```
   ![Primeros pasos entrenamiento TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF.png)
 
   Durante una hora aproximadamente se dejó al modelo entrenar, cortándolo alrededor del paso 1400, a pesar de que este entrenamiento estuviera programado para llegar hasta los 20000 pasos. 
@@ -127,9 +129,17 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   
   Al haber terminado el entrenamiento en un paso intermedio y no en el último programado como se ha mencionado anteriormente, se utilizará el último checkpoint disponible, en este caso el del paso 1337, para 'congelar' el modelo, es decir, convertir este checkpoint en un modelo final y de esta manera poder generar predicciones.
 
+  ```
+  python object_detection/export_inference_graph.py --input_type image_tensor --pipeline_config_path modelo/faster_rcnn_resnet101_coco.config --trained_checkpoint_prefix train/model.ckpt-2877 --output_directory modelo_congelado
+  ```
   ![Checkpoints TF](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF.png)
 
-  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente lo ejecutamos, obteniendo el siguiente error:
+  Después de obtener este archivo para generar predicciones y ejecutar el comando indicado con el programa para la detección en imágenes, finalmente lo ejecutamos:
+
+  ```
+  python object_detection/object_detection_runner.py
+  ```
+  Obteniendo el siguiente error:
   
   ![ImportError_no module named objec detection](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImportError_no%20module%20named%20object%20detection.png)
 
@@ -163,8 +173,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   
   ![Imagenes totales](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20totales%20xlsm.png)
    
-
-  Entre las imágenes utilizadas para el entrenamiento del modelo podemos observar que se utilizan diversos tamaños de imagen, pero las que mas se repiten son las imágenes de 500x333, 500x375, 500x500 y 500x334 píxeles.
+  Entre las imágenes utilizadas para el entrenamiento del modelo podemos observar que se utilizan diversos tamaños de imagen, pero las que más se repiten son las imágenes de 500x333, 500x375, 500x500 y 500x334 píxeles.
 
   ![Imagenes entrenamiento](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20entrenamiento%20xlsm.png)
 
@@ -186,10 +195,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   |          500x334         |         16         |
 
   Una vez analizadas las imágenes utilizadas para el entrenamiento y el test del modelo, se volvió a entrenar este a partir del último checkpoint disponible para comprobar si gracias a un mayor número de pasos, su pérdida disminuía y el % de aciertos era mayor que en los primeros 1337 pasos. 
-  Para esto se utilizó el comando:
-  ```
-  python object_detection/train.py --logtostderr --train_dir=train --pipeline_config_path=modelo/faster_rcnn_resnet101_coco.config
-  ```
+  
   ![Primeros pasos del reentrenamiento ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Primeros%20pasos%20del%20entrenamiento_TF_v2.png)
 
   ![Pasos finales reentrenamiento](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Pasos%20finales%20del%20entrenamiento_TF_v2.png)
@@ -200,12 +206,8 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Checkpoints disponibles](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/checkpoints_TF_v2.png)
 
-  Tal y como se hizo la primera vez, para poder congelar el modelo, se volvió a utilizar el siguiente comando:
-  ```
-  python object_detection/export_inference_graph.py --input_type image_tensor --pipeline_config_path modelo/faster_rcnn_resnet101_coco.config --trained_checkpoint_prefix train/model.ckpt-2877 --output_directory modelo_congelado
-  ```
-  Siendo _model.ckpt-2877_ el último checkpoint disponible.
-  Una vez congelado el modelo, se volvió a utilizar las mismas imágenes de prueba que en la primera vez, obteniendo esta segunda un mejor resultado en cuanto a la detección y al % de acierto:
+  Tal y como se hizo la primera vez, para poder congelar el modelo, se volvió a utilizar el comando correspondiente, siendo _model.ckpt-2877_ esta vez el último checkpoint disponible.
+  Una vez congelado el modelo, se volvieron a utilizar las mismas imágenes de prueba que en la primera vez, obteniendo esta segunda un mejor resultado en cuanto a la detección y al % de acierto:
 
   ![tigre_1_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_1_v2.jpeg)
   ![tigre_2_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_2_v2.jpeg)
