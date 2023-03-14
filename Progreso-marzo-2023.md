@@ -4,7 +4,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
 
 __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-14-13022023-19032023)__
-* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
+* [Detección de fresas en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
  
 
 ## Semana 13 (27/02/2023-5/03/2023)
@@ -63,7 +63,7 @@ __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![tigre_5_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_5_v2.jpeg)
 
 ## Semana 14 (13/02/2023-19/03/2023)
-* ### Detección de objetos en imágenes con TensorFlow
+* ### Detección de fresas en imágenes con TensorFlow
   Dado el éxito obtenido con el ejemplo de los tigres, se propuso comprobar si el modelo funcionaría también con el objeto final, en este caso, con las fresas. Para ello, se obtuvo a través de la página [Kaggle](https://www.kaggle.com) un dataset de [262 frutas](https://www.kaggle.com/datasets/aelchimminut/fruits262) de las cuales únicamente se utilizó el archivo de las fresas, que contenía 1002 imágenes. 
 
   Una vez descargado el archivo, se comenzó a etiquetar una a una las imágenes mediante la herramienta [labelImg](https://github.com/heartexlabs/labelImg) para obtener los archivos **xml**, tal y como se había hecho con el anterior ejemplo.
