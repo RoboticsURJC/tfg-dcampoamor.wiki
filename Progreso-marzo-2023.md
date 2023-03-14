@@ -4,7 +4,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
 
 __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-14-13022023-19032023)__
-* [Detección de fresas en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
+* [Detección de fresas en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#detecci%C3%B3n-de-fresas-en-im%C3%A1genes-con-tensorflow)
  
 
 ## Semana 13 (27/02/2023-5/03/2023)
