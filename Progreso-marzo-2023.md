@@ -67,3 +67,7 @@ __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Dado el éxito obtenido con el ejemplo de los tigres, se propuso comprobar si el modelo funcionaría también con el objeto final, en este caso, con las fresas. Para ello, se obtuvo a través de la página [Kaggle](https://www.kaggle.com) un dataset de [262 frutas](https://www.kaggle.com/datasets/aelchimminut/fruits262) de las cuales únicamente se utilizó el archivo de las fresas, que contenía 1002 imágenes. 
 
   Una vez descargado el archivo, se comenzó a etiquetar una a una las imágenes mediante la herramienta [labelImg](https://github.com/heartexlabs/labelImg) para obtener los archivos **xml**, tal y como se había hecho con el anterior ejemplo.
+
+  Antes de terminar de etiquetar el dataset entero, se intentó probar este modelo. Para ello, en esta ocasión se siguió uma distribución de las primeras 405 imágenes del 80:20 **(80% datos de entrenamiento y 20% datos de prueba).**
+
+  ![Proporción conjunto de imágenes](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Proporcion%20conjunto%20de%20imagenes.png)
