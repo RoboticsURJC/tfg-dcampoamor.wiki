@@ -5,6 +5,9 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-14-13022023-19032023)__
 * [Detección de fresas en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#detecci%C3%B3n-de-fresas-en-im%C3%A1genes-con-tensorflow)
+
+__[SEMANA 15 (20/03/2023-26/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023/_edit#semana-15-20032023-26032023)__
+* [Gráfica de la pérdida y la precisión del modelo en función de los pasos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023/_edit#gr%C3%A1fica-de-la-p%C3%A9rdida-y-la-precisi%C3%B3n-del-modelo-en-funci%C3%B3n-de-los-pasos)
  
 
 ## Semana 13 (27/02/2023-5/03/2023)
@@ -88,4 +91,9 @@ __[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/1000.jpeg)
 
+## Semana 15 (20/03/2023-26/03/2023)
+* ### Gráfica de la pérdida y la precisión del modelo en función de los pasos
   Para poder empezar a comparar este modelo con otros, se intentará graficar la pérdida (loss) y la precisión (accuracy) en función de los pasos (steps) tanto de este modelo como de otros. Para ello se realizó el archivo [plotting.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/tensorflow_frutas_environment/object_detection/plotting.py) que se llamará dentro del programa [train.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/train.py).
+
+  Se intentó entrenar una vez realizados los primeros cambios, obteniendo el siguiente problema:
+  ![ImportError](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImporError_No%20module%20named%20nets.png)
