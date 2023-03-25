@@ -95,5 +95,19 @@ __[SEMANA 15 (20/03/2023-26/03/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Gráfica de la pérdida y la precisión del modelo en función de los pasos
   Para poder empezar a comparar este modelo con otros, se intentará graficar la pérdida (loss) y la precisión (accuracy) en función de los pasos (steps) tanto de este modelo como de otros. Para ello se realizó el archivo [plotting.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/tensorflow_frutas_environment/object_detection/plotting.py) que se llamará dentro del programa [train.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/train.py).
 
-  Se intentó entrenar una vez realizados los primeros cambios, obteniendo el siguiente problema:
-  ![ImportError](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImporError_No%20module%20named%20nets.png)
+  Se intentó entrenar una vez realizados los primeros cambios, obteniendo los siguientes problemas problemas a la hora de importar módulos:
+  ![ImportError nets](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImporError_No%20module%20named%20nets.png)
+  ![ImportError deployment](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ImportError_No%20module%20named%20deployment.png)
+
+  Por esto, tras intentar buscar las posibles soluciones ante estos problemas en diferentes páginas web como [stackoverflow](https://stackoverflow.com) o en la propia [paǵina de errores en modelos de tensorflow de github](https://github.com/tensorflow/models/issues/) se decidió crear un entorno nuevo de anaconda con las siguientes características para que a la hora de correr el archivo de entrenamiento este funcionase.
+
+  |**Versión de sistema operativo|**Versión de conda**|**Versión de python**|
+  |:----------------------------:|:------------------:|:-------------------:|
+  |     Ubuntu 22.04.2 LTS       |       2.11.1       |        3.5.5        |       
+
+  Las versiones de algunas librerías y paquetes específicos para el entrenamiento de modelos de IA para el entorno creado son las siguientes:
+
+  |**Versión de tensorflow**|**Versión de Numpy**|**Versión de Pandas**|**Versión de Matplotlib**|
+  |:-----------------------:|:------------------:|:-------------------:|:-----------------------:|
+  |         1.15.0          |       1.18.5       |       0.25.3        |          3.0.3          |
+  
