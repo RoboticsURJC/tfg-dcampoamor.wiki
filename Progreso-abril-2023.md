@@ -43,7 +43,7 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
     _En webcam:_ [webcam faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.mp4)
 
-   ![webcam%20faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.png)
+    ![webcam%20faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20faster_rcnn_resnet50_v1_640x640_coco17_tpu-8.png)
 
-  Sin embargo, las fresas no eran uno de los objectos pre entrenados y recogidos en el archivo [coco.names](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/coco.names), por lo que seguía siendo necesario el entrenamiento del modelo escogido.
+  Sin embargo, las fresas no eran uno de los objectos pre-entrenados y recogidos en el archivo [coco.names](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/coco.names), por lo que seguía siendo necesario el entrenamiento del modelo escogido.
 
