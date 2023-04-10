@@ -11,9 +11,34 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Detección de objetos en imágenes y webcam con TensorFlow
   Después de intentar acceder en el código [trainer.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/trainer.py) y [train.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/train.py) a los tensores en los que se guardaban los datos de pérdida y precisión, entre otros para poder realizar gráficas durante el entrenamiento del modelo, obteniendo únicamente en estos intentos gráficas en blanco, por lo que se decidió paralelamente intentar comenzar de nuevo tomando de base otros foros y repositorios distintos de GitHub.
 
-  Por lo que se intentaron seguir los pasos explicados tanto en [TensorFlow Object Detection](https://www.youtube.com/watch?v=2yQqg_mXuPQ) como en [TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Object](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10).
+  Por lo que se intentaron seguir los pasos explicados tanto en [TensorFlow Object Detection](https://www.youtube.com/watch?v=2yQqg_mXuPQ) basado en el repositorio de GitHub [Real time object detection CPU](https://github.com/haroonshakeel/real_time_object_detection_cpu) como en [TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Object](https://github.com/EdjeElectronics/TensorFlow-Object-Detection-API-Tutorial-Train-Multiple-Objects-Windows-10).
 
   Se consiguió replicar los resultados obtenidos en el ejemplo de [TensorFlow Object Detection](https://www.youtube.com/watch?v=2yQqg_mXuPQ) tanto de detección en imágenes como a través de la webcam gracias a los archivos [Detector.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/Detector.py) y [run_me.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/run_me.py).
+
+  El entorno utilizado de la versión 23.3.1 de Anaconda en el que se obtuvieron estos resultados tenía la siguiente configuración:
+
+  | Versión de python | Versión de tensorflow | 
+  | :----------------:| :--------------------:| 
+  |       3.11        |          2.12         |          
+
+  | Driver version nvidia-smi | Versión de CUDA |  Versión de cudnn   | Versión de cudatoolkit |  Versión de opencv-python |
+  |:-------------------------:| :--------------:|:-------------------:| :---------------------:| :------------------------:|
+  |     510.108.03            |       11.6      |       8.1           |          11.8          |            4.7.0          |
+
+  Para crear este entorno se siguiero los siguientes pasos:
+
+  ```
+  conda create -n nombre_del_entorno python==3.11`
+  ```
+  ```
+  pip install tensorflow==2.11
+  ```
+  ```
+  conda install cudatoolkit=11.8 cudnn=8.1 -c=conda-forge
+  ```
+  
+  
+  
 
   Se probaron varios modelos pre-entrenados sobre la imagen test [0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg) y a través de la webcam con los siguientes resultados:
   ![0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg)
