@@ -28,17 +28,18 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Para crear este entorno se siguiero los siguientes pasos:
 
   ```
-  conda create -n nombre_del_entorno python==3.11`
+  conda create -n nombre_del_entorno python==3.11
+  conda activate nombre_del_entorno
+  ```
+  ```
+  conda install cudatoolkit=11.8 cudnn=8.1 -c=conda-forge
   ```
   ```
   pip install tensorflow==2.11
   ```
   ```
-  conda install cudatoolkit=11.8 cudnn=8.1 -c=conda-forge
+  pip install opencv-python
   ```
-  
-  
-  
 
   Se probaron varios modelos pre-entrenados sobre la imagen test [0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg) y a través de la webcam con los siguientes resultados:
   ![0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg)
