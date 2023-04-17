@@ -7,6 +7,9 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   - [efficientdet_d4_coco17_tpu-32](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#efficientdet_d4_coco17_tpu-32)
   - [faster_rcnn_resnet50_v1_640x640_coco17_tpu-8](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#faster_rcnn_resnet50_v1_640x640_coco17_tpu-8)
 
+__[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#semana-17-10042023-16042023)__
+* [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-y-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
+
 ## Semana 16 (03/04/2023-09/04/2023)
 * ### Detección de objetos en imágenes y webcam con TensorFlow
   Después de intentar acceder en el código [trainer.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/trainer.py) y [train.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/train.py) a los tensores en los que se guardaban los datos de pérdida y precisión, entre otros para poder realizar gráficas durante el entrenamiento del modelo, obteniendo únicamente en estos intentos gráficas en blanco, por lo que se decidió paralelamente intentar comenzar de nuevo tomando de base otros foros y repositorios distintos de GitHub.
@@ -73,3 +76,7 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Sin embargo, las fresas no eran uno de los objectos pre-entrenados y recogidos en el archivo [coco.names](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/coco.names), por lo que seguía siendo necesario el entrenamiento del modelo escogido.
 
+## Semana 17 (10/04/2023-16/04/2023)
+* ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+
+  Para poder detectar, en nuestro caso fresas, es necesario utilizar un modelo entrenado por nosotros. Se utilizó como guía el vídeo [Real Time Sign Language Detection with Tensorflow Object Detection and Python | Deep Learning SSD](https://www.youtube.com/watch?v=pDXdlXlaCco) con repositorio [Real Time Object Detection](https://github.com/nicknochnack/RealTimeObjectDetection).
