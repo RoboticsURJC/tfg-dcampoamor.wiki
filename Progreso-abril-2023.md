@@ -10,6 +10,10 @@ __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#semana-17-10042023-16042023)__
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-y-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
 
+__[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#semana-18-17042023-23042023)__
+* [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
+
+
 ## Semana 16 (03/04/2023-09/04/2023)
 * ### Detección de objetos en imágenes y webcam con TensorFlow
   Después de intentar acceder en el código [trainer.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/trainer.py) y [train.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_img_environment/deteccion_objetos/object_detection/train.py) a los tensores en los que se guardaban los datos de pérdida y precisión, entre otros para poder realizar gráficas durante el entrenamiento del modelo, obteniendo únicamente en estos intentos gráficas en blanco, por lo que se decidió paralelamente intentar comenzar de nuevo tomando de base otros foros y repositorios distintos de GitHub.
@@ -80,3 +84,30 @@ __[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
 
   Para poder detectar, en nuestro caso fresas, es necesario utilizar un modelo entrenado por nosotros. Se utilizó como guía el vídeo [Real Time Sign Language Detection with Tensorflow Object Detection and Python | Deep Learning SSD](https://www.youtube.com/watch?v=pDXdlXlaCco) con repositorio [Real Time Object Detection](https://github.com/nicknochnack/RealTimeObjectDetection).
+
+## Semana 18 (17/04/2023-23/04/2023)
+* ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+  El entorno *real_object_detection* creado para esto tenía las siguientes características:
+
+  | Versión de python | Versión de tensorflow | 
+  | :----------------:| :--------------------:| 
+  |       3.8.16      |          2.11         |          
+
+  | Driver version nvidia-smi | Versión de CUDA |  Versión de cudnn   | Versión de cudatoolkit |  Versión de opencv-python |
+  |:-------------------------:| :--------------:|:-------------------:| :---------------------:| :------------------------:|
+  |     510.108.03            |       11.6      |       8.1           |          11.2.2        |            4.7.0          |
+
+  Después de crear y activar el entorno de anaconda, e instalar el paquete pandas, se ha tenido que instalar el Object Detection API de tensorflow junto con [Jupyter Notebook](https://jupyter.org).
+  ```
+  conda install pandas
+  ```
+  ```
+  pip install tensorflow-object-detection-api
+  ```
+  ```
+  conda install jupyter notebook
+  ```
+  Una vez habiendo accedido a Jupyter Notebook a través del comando `jupyter notebook`, y habiendo empezado a ejecutar bloque a bloque el archivo Tutorial.ipynb, en el bloque **5. Update Config For Transfer Learning** aparece el siguiente error:
+
+  ![Jupyter Notebook module tensorflow has no attribute gfile.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Jupyter%20Notebook%20module%20tensorflow%20has%20no%20attribute%20gfile.png)
+  
