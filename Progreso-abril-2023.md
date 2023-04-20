@@ -111,3 +111,12 @@ __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Jupyter Notebook module tensorflow has no attribute gfile.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Jupyter%20Notebook%20module%20tensorflow%20has%20no%20attribute%20gfile.png)
   
+  Se solucionó este problema cambiando en el archivo **config_util.py** del entorno de anaconda, el paquete `tf.gfile`, dado que en TensorFlow 2.0 este paquete se ha reemplazado por `tf.io.gfile`, por lo que al sustituirlo se solventó.
+
+  Sin embargo, surgieron otros problemas:
+  ![Parse Error 1](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%201.png)
+  ![Parse Error 2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%202.png)
+  ![Parse Error 3](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%203.png)
+  ![Parse Error 4](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%204.png)
+  ![Parse Error 5](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%205.png)
+  
