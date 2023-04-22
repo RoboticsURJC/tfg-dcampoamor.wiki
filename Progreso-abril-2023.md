@@ -121,7 +121,16 @@ __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Parse Error 4](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%204.png)
   ![Parse Error 5](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%205.png)
 
-  Finalmente, eliminando `fine_tune_checkpoint_version`de la línea 172 del archivo [pipeline.config](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_ssd_mobnet/pipeline.config) se terminó solucionando, por lo que pudimos terminar de ejecutar el bloque __5.Update Config For Transfer Learning__ tras cambiar el `pipeline_config.model.ssd.num_classes` a una única clase, para poder obtener en el bloque __6.Train the model__ el comando que tendremos que copiar en la terminal para entrenar nuestro modelo.
+  Finalmente, eliminando la línea `fine_tune_checkpoint_version` de la línea 172 del archivo [pipeline.config](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_ssd_mobnet/pipeline.config) se terminó solucionando, por lo que pudimos terminar de ejecutar el bloque __5.Update Config For Transfer Learning__ tras cambiar el `pipeline_config.model.ssd.num_classes` en la penúltima celda del bloque 5, a una única clase, para poder obtener en el bloque __6.Train the model__ el comando que tendremos que copiar en la terminal para entrenar nuestro modelo.
 
+  ![AttributeError module numpy has no attribute typeDict](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20numpy%20has%20no%20attribute%20typeDict.png)
 
+  Instalamos numpy: 
+  ```
+  pip install numpy==1.21
+  ```
+
+  Y volvemos a obtener un error:
+
+  ![ImportError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ImportError:%20cannot%20import%20name%20model_lib_v2%20from%20object_detection.png) 
   
