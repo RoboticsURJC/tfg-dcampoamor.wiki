@@ -114,9 +114,14 @@ __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Se solucionó este problema cambiando en el archivo **config_util.py** del entorno de anaconda, el paquete `tf.gfile`, dado que en TensorFlow 2.0 este paquete se ha reemplazado por `tf.io.gfile`, por lo que al sustituirlo se solventó.
 
   Sin embargo, surgieron otros problemas:
+
   ![Parse Error 1](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%201.png)
   ![Parse Error 2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%202.png)
   ![Parse Error 3](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%203.png)
   ![Parse Error 4](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%204.png)
   ![Parse Error 5](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ParseError%205.png)
+
+  Finalmente, eliminando `fine_tune_checkpoint_version`de la línea 172 del archivo [pipeline.config](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_ssd_mobnet/pipeline.config) se terminó solucionando, por lo que pudimos terminar de ejecutar el bloque __5.Update Config For Transfer Learning__ tras cambiar el `pipeline_config.model.ssd.num_classes` a una única clase, para poder obtener en el bloque __6.Train the model__ el comando que tendremos que copiar en la terminal para entrenar nuestro modelo.
+
+
   
