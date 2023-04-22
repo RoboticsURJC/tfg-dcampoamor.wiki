@@ -1,16 +1,16 @@
 ![Progreso abril 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Abril%202023.png)
 
-__[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new)__
+__[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-16-03042023-09042023)__
 * [Detección de objetos en imágenes y webcam con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new)
 
   - [ssd_mobilenet_v2_320x320_coco17_tpu-8](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#ssd_mobilenet_v2_320x320_coco17_tpu-8)
   - [efficientdet_d4_coco17_tpu-32](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#efficientdet_d4_coco17_tpu-32)
   - [faster_rcnn_resnet50_v1_640x640_coco17_tpu-8](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#faster_rcnn_resnet50_v1_640x640_coco17_tpu-8)
 
-__[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#semana-17-10042023-16042023)__
+__[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-17-10042023-16042023)__
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-y-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
 
-__[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#semana-18-17042023-23042023)__
+__[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-18-17042023-23042023)__
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
 
 
