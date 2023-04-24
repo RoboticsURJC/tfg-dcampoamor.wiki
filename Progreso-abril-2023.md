@@ -152,3 +152,6 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 19 (24/04/2023-30/04/2023)
 * ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+  Al ejecutar el bloque __7. Load Train Model From Checkpoint__ obtenemos el siguiente problema:
+
+  ![AttributeError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20tensorflow%20has%20no%20attribute%20contrib.png)
