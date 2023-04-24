@@ -1,7 +1,7 @@
 ![Progreso abril 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Abril%202023.png)
 
 __[SEMANA 16 (03/04/2023-09/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-16-03042023-09042023)__
-* [Detección de objetos en imágenes y webcam con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new)
+* [Detección de objetos en imágenes y webcam con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-y-webcam-con-tensorflow)
 
   - [ssd_mobilenet_v2_320x320_coco17_tpu-8](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#ssd_mobilenet_v2_320x320_coco17_tpu-8)
   - [efficientdet_d4_coco17_tpu-32](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#efficientdet_d4_coco17_tpu-32)
