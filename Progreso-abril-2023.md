@@ -13,6 +13,8 @@ __[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-18-17042023-23042023)__
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
 
+__[SEMANA 19 (24/04/2023-30/04/2023)](
+
 
 ## Semana 16 (03/04/2023-09/04/2023)
 * ### Detección de objetos en imágenes y webcam con TensorFlow
@@ -147,4 +149,6 @@ __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![step 100](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/tensorflow%20step%20100.png)
   ![step 10000](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/tensorflow%20step%2010000.png)
-  
+
+## SEMANA 19 (24/04/2023-30/04/2023)
+* ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
