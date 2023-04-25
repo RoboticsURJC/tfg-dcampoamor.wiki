@@ -161,3 +161,5 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Tras realizar estos cambios, corremos el programa, obteniendo esta vez el siguiente mensaje:
 
   ![ModuleNotFoundError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20no%20module%20named%20tensorflowcontrib.png)
+
+  Para solucionarlo, al tener que actualizar el código, dada la versión de Tensorflow utilizada, se cambió la línea `from tensorflow.contrib.image.python.os import image_os` por `import tensorflow.image as image_ops`.
