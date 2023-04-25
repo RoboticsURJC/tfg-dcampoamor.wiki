@@ -163,3 +163,10 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![ModuleNotFoundError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20no%20module%20named%20tensorflowcontrib.png)
 
   Para solucionarlo, al tener que actualizar el código, dada la versión de Tensorflow utilizada, se cambió la línea `from tensorflow.contrib.image.python.os import image_os` por `import tensorflow.image as image_ops`.
+  También se tuvo que cambiar en la línea 27 del archivo nasnet.py  situado en la ruta /anaconda3/envs/real_object_detection/lib/python3.8/site-packages/object_detection-0.1-py3.8.egg/nets/nasnet/nasnet.py , la instrucción `from tensorflow.contrib import training as contrib_training`por 
+  ```
+  import tensorflow as tf
+  from tensorflow.keras import callbacks, optimizers
+  ```
+  Otro de los errores que se han obtenido debido a esta incompatibilidad con las versiones más recientes de Tensorflow ha sido: 
+  ![AttributeError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20tensorflow%20has%20no%20attribute%20contrib%20arg_scope.png)
