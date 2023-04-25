@@ -158,3 +158,6 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Dado que el módulo `tf.contrib` se eliminó en TensorFlow 2.0 y muchas de sus funciones y herramientas se reorganizaron en otros módulos de TensorFlow o se eliminaron por completo, se procedió a buscar qué módulo sustituye las funcionalidades de este para una versión de Tensorflow 2.0 o superior, como lo es en este caso, por lo que se sustituyó en varios archivos de las librerias del entorno ese módulo por `tf.data`.
 
+  Tras realizar estos cambios, corremos el programa, obteniendo esta vez el siguiente mensaje:
+
+  ![ModuleNotFoundError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20no%20module%20named%20tensorflowcontrib.png)
