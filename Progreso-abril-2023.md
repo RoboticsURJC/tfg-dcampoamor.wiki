@@ -179,7 +179,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Por lo que en la celda en la que se realizan las importaciones, habrá que incluir `from object_detection.utils import label_map_util` para solucionarlo.
   
-  También es posible, que si no tenemos la variable _cap_ a través de la cuál vamos a capturar el vídeo de nuestra cámara definida previamente, exista un error proveniente de la celda en la que se ejecuta la instrucción `cap.release()` del tipo:
+  También es posible que, si no tenemos la variable _cap_ a través de la cuál vamos a capturar el vídeo de nuestra cámara definida previamente, exista un error proveniente de la celda en la que se ejecuta la instrucción `cap.release()` del tipo:
 
   ![Name Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20cap%20is%20not%20defined.png) 
 
