@@ -163,10 +163,24 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![ModuleNotFoundError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20no%20module%20named%20tensorflowcontrib.png)
 
   Para solucionarlo, al tener que actualizar el código, dada la versión de Tensorflow utilizada, se cambió la línea `from tensorflow.contrib.image.python.os import image_os` por `import tensorflow.image as image_ops`.
-  También se tuvo que cambiar en la línea 27 del archivo nasnet.py  situado en la ruta /anaconda3/envs/real_object_detection/lib/python3.8/site-packages/object_detection-0.1-py3.8.egg/nets/nasnet/nasnet.py , la instrucción `from tensorflow.contrib import training as contrib_training` por 
+  También se tuvo que cambiar en la línea 27 del archivo nasnet.py  situado en la ruta /anaconda3/envs/real_object_detection/lib/python3.8/site-packages/object_detection-0.1-py3.8.egg/nets/nasnet/nasnet.py , la instrucción `from tensorflow.contrib import training as contrib_training` por: 
   ```
   import tensorflow as tf
   from tensorflow.keras import callbacks, optimizers
   ```
   Otro de los errores que se han obtenido debido a esta incompatibilidad con las versiones más recientes de Tensorflow ha sido: 
   ![AttributeError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20tensorflow%20has%20no%20attribute%20contrib%20arg_scope.png)
+
+  Dado que del bloque número 7 del archivo [Tutorial_actualizado](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tutorial_actualizado.ipynb) únicamente se utilizaría en caso de querer cargar un modelo de entrenamiento desde su último checkpoint, volveremos más adelante para terminar de actualizar todos los archivos que contengan módulos, funciones y herramientas relativas a TF 1, que actualmente se hayan reorganizado en otros módulos en TF 2.
+
+  Al ejecutar el bloque siguiente ( __8. Detect in Real Time__), obtenemos el siguiente mensaje de error:
+
+  ![Name Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20label_map_util%20is%20not%20defined.png)
+
+  Por lo que en la celda en la que se realizan las importaciones, habrá que incluir `from object_detection.utils import label_map_util` para solucionarlo.
+  
+  También es posible, que si no tenemos la variable _cap_ a través de la cuál vamos a capturar el vídeo de nuestra cámara definida previamente, exista un error proveniente de la celda en la que se ejecuta la instrucción `cap.release()` del tipo:
+
+  ![Name Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20cap%20is%20not%20defined.png) 
+
+  Por lo que se solucionará borrando esa celda o no ejecutándola.
