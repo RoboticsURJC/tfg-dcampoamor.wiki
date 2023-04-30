@@ -179,10 +179,20 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Por lo que en la celda en la que se realizan las importaciones, habrá que incluir `from object_detection.utils import label_map_util` para solucionarlo.
   
-  También es posible que, si no tenemos la variable _cap_ a través de la cuál vamos a capturar el vídeo de nuestra cámara definida previamente, exista un error proveniente de la celda en la que se ejecuta la instrucción `cap.release()` del tipo:
+  También es posible que, si no tenemos la variable _cap_, a través de la cuál vamos a capturar el vídeo de nuestra cámara, definida previamente, exista un error proveniente de la celda en la que se ejecuta la instrucción `cap.release()` del tipo:
 
   ![Name Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20cap%20is%20not%20defined.png) 
 
   Por lo que se solucionará borrando esa celda o no ejecutándola.
-  
-  Paralelamente, se decició ralizar un tutorial sobre cómo funcionaba Jupyter Notebook dado que nunca antes había trabajado con esta herramienta. Para ello, se revisó la documentación de la página oficial de [Jupyter Notebook](https://docs.jupyter.org/en/latest/install.html) y se realizaró un [tutorial para principiantes de Jupyter Notebook con python](https://www.youtube.com/watch?v=2WL-XTl2QYI).
+
+  Al ejecutar el siguiente bloque obtenemos también el siguiente error del tipo __NameError__:
+  ![Name Error](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20tf%20is%20not%20defined.png)
+
+  Por lo que importamos tensorflow como tf en el bloque previo.
+  ```
+  import tensorflow as tf
+  ```
+  Tras solucionar esto e intentar ejecutar de nuevo el bloque, se obtiene otro error similar:
+  ![Name Error](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20detect_fn%20is%20not%20defined.png)
+
+  Paralelamente, se decició ralizar un tutorial sobre cómo funcionaba Jupyter Notebook dado que nunca antes había trabajado con esta herramienta. Para ello, se revisó la documentación de la página oficial de [Jupyter Notebook](https://docs.jupyter.org/en/latest/install.html) y se realizaró un [tutorial para principiantes de Jupyter Notebook con python](https://www.youtube.com/watch?v=2WL-XTl2QYI), siendo como resultado de esto el archivo [Python Starter](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/JN%20Starter%20Folder/Python%20Starter.ipynb).
