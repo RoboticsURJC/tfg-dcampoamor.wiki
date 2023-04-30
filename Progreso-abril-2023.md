@@ -184,3 +184,5 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Name Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20cap%20is%20not%20defined.png) 
 
   Por lo que se solucionará borrando esa celda o no ejecutándola.
+  
+  Paralelamente, se decició ralizar un tutorial sobre cómo funcionaba Jupyter Notebook dado que nunca antes había trabajado con esta herramienta. Para ello, se revisó la documentación de la página oficial de [Jupyter Notebook](https://docs.jupyter.org/en/latest/install.html) y se realizaró un [tutorial para principiantes de Jupyter Notebook con python](https://www.youtube.com/watch?v=2WL-XTl2QYI).
