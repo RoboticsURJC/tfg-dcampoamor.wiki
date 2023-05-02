@@ -5,3 +5,8 @@ __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## Semana 20 (01/05/2023-07/05/2023)
 * ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+  Finalmente el error _Name Error: name 'detect_fn' is not defined_ , venía dado por no haber podido ejecutar la celda del bloque anterior en la que se definía la funciión __detect_fn(image)__, por lo que tras cambiar varias líneas de diferentes archivos, se llegó al siguiente mensaje:
+
+  ![Unexpected exception](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/Unexpected%20exception%20formatting%20exception.png)
+
+  Para solucionar esto, se sustituyó en el archivo __ssd_mobilenet_V2_fpn_feature_extractor.py__ la forma de llamar a la función `conv2d` por `tf.keras.layers.Conv2D`.
