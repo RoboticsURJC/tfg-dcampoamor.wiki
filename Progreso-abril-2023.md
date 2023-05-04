@@ -14,7 +14,7 @@ __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
 
 __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-19-24042023-30042023)__
-* [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-2)
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-2)
 
 ## Semana 16 (03/04/2023-09/04/2023)
 * ### Detección de objetos en imágenes y webcam con TensorFlow
@@ -151,7 +151,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![step 10000](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/tensorflow%20step%2010000.png)
 
 ## SEMANA 19 (24/04/2023-30/04/2023)
-* ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+* ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
   Al ejecutar el bloque __7. Load Train Model From Checkpoint__ obtenemos el siguiente problema:
 
   ![AttributeError](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20tensorflow%20has%20no%20attribute%20contrib.png)
