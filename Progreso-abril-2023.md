@@ -11,7 +11,7 @@ __[SEMANA 17 (10/04/2023-16/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
 
 __[SEMANA 18 (17/04/2023-23/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-18-17042023-23042023)__
-* [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-1)
 
 __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#semana-19-24042023-30042023)__
 * [Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-2)
@@ -88,7 +88,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Para poder detectar, en nuestro caso fresas, es necesario utilizar un modelo entrenado por nosotros. Se utilizó como guía el vídeo [Real Time Sign Language Detection with Tensorflow Object Detection and Python | Deep Learning SSD](https://www.youtube.com/watch?v=pDXdlXlaCco) con repositorio [Real Time Object Detection](https://github.com/nicknochnack/RealTimeObjectDetection).
 
 ## Semana 18 (17/04/2023-23/04/2023)
-* ### Detección de objetos en webcam con TensorFlow con modelos no pre-entrenados
+* ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
   El entorno *real_object_detection* creado para esto tenía las siguientes características:
 
   | Versión de python | Versión de tensorflow | 
