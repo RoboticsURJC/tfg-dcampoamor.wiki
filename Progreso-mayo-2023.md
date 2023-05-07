@@ -3,7 +3,7 @@
 __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-20-01052023-07052023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
 
-  - [Detección de una única fresa con luz natural y de día](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/detecci%C3%B3n-de-una-%C3%BAnica-fresa-con-luz-natural-de-d%C3%ADa]
+  - [Detección de una única fresa con luz natural y de día](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-una-%C3%BAnica-fresa-con-luz-natural-de-d%C3%ADa)
 
 ## Semana 20 (01/05/2023-07/05/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
@@ -28,5 +28,13 @@ __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   jupyter notebook
   ```
   
-  * ### Detección de una única fresa con luz natural de día:
+  * #### Detección de una única fresa con luz natural de día:
     ![Una fresa luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20una%20fresa%20luz%20natural%20dia%20JN.png)
+
+  * #### Detección de varias fresas con luz natural de día:
+    ![Dos fresas luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20dos%20fresas%20luz%20natural%20dia%20JN.png)
+
+    ![Varias fresas luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20varias%20fresas%20luz%20natural%20dia%20JN.png)
+
+   * #### Detección de varias fresas en un mismo recipiente con luz natural de día:
+     ![Varias fresas recipiente luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20varias%20fresas%20en%20recipiente%20luz%20natural%20dia%20JN.png)
