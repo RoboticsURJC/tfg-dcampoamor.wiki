@@ -12,3 +12,17 @@ __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Para solucionar esto, se sustituyó en el archivo __ssd_mobilenet_V2_fpn_feature_extractor.py__ la forma de llamar a la función `conv2d` por `tf.keras.layers.Conv2D`.
 
   Tras este cambio se consiguió ejecutar el programa, tal y como se muestra en la siguiente captura de pantalla, por lo que se procedió a llevar a cabo diferentes pruebas de detección al respecto.
+
+  ![Deteccion fresas JN](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN.png)
+
+  Al reiniciar el equipo, o tener que reiniciar el kernel, posiblemente pueda aparecer el siguiente error al intentar ejecutar de nuevo el archivo:
+
+  ![Value Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ValueError%20Unknown%20ssd%20feature%20extractor.png)
+
+  Por lo que habrá que ejecutar en la terminal el siguiente comando para que Python pueda encontrar el módulo cuando se importe en un script, antes de volver a abrir jupyter notebook:
+
+  ```
+  export PYTHONPATH=$PYTHONPATH:/home/dcampoamor/anaconda3/envs/real_object_detection/lib/python3.8/site-packages/object_detection-0.1-py3.8.egg
+  jupyter notebook
+  ```
+  
