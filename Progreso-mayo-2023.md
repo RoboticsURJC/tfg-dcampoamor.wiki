@@ -3,6 +3,8 @@
 __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-20-01052023-07052023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
 
+  - [Detección de una única fresa con luz natural y de día](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/detecci%C3%B3n-de-una-%C3%BAnica-fresa-con-luz-natural-de-d%C3%ADa]
+
 ## Semana 20 (01/05/2023-07/05/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
   Finalmente el error _Name Error: name 'detect_fn' is not defined_ , venía dado por no haber podido ejecutar la celda del bloque anterior en la que se definía la funciión __detect_fn(image)__, por lo que tras cambiar varias líneas de diferentes archivos, se llegó al siguiente mensaje:
@@ -13,7 +15,7 @@ __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Tras este cambio se consiguió ejecutar el programa, tal y como se muestra en la siguiente captura de pantalla, por lo que se procedió a llevar a cabo diferentes pruebas de detección al respecto.
 
-  ![Deteccion fresas JN](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN.png)
+  ![Deteccion fresas JN](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20fresas%20JN.png)
 
   Al reiniciar el equipo, o tener que reiniciar el kernel, posiblemente pueda aparecer el siguiente error al intentar ejecutar de nuevo el archivo:
 
@@ -26,3 +28,5 @@ __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   jupyter notebook
   ```
   
+  * ### Detección de una única fresa con luz natural de día:
+    ![Una fresa luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20una%20fresa%20luz%20natural%20dia%20JN.png)
