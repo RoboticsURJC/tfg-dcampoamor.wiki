@@ -130,17 +130,17 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   fps = 1/(currentTime - startTime)
   startTime = currentTime
   ```
-  Y finalmente para mostrarlo en la ventana emergente durante la captura de vídeo de la webcam ` cv2.putText(image_np_with_detections, "FPS: " + str(int(fps)), (20, 70), cv2.FONT_HERSHEY_PLAIN,2, (0,255,0), 2)` donde:
+  Y finalmente para mostrarlo en la ventana emergente durante la captura de vídeo de la webcam ` cv2.putText(image_np_with_detections, "FPS: " + str(int(fps)), (40, 40), cv2.FONT_HERSHEY_PLAIN,1, (0,255,0),2)` donde:
   
   * **'image_np_with_detections':** Es la imagen en la cual se escribirá el texto.
 
   * **"FPS: " + str(int(fps))**: Es el texto que se mostrará en la imagen. En este caso, se mostrará el valor de FPS (cuadros por segundo) como una cadena de texto.
 
-  * **'(20, 70)'**: Son las coordenadas (x, y) del punto de inicio del texto en la imagen.
+  * **'(40, 40)'**: Son las coordenadas (x, y) del punto de inicio del texto en la imagen.
 
   * **'cv2.FONT_HERSHEY_PLAIN'**: Es el estilo de fuente que se utilizará para el texto.
 
-  * **'2'**: Es el tamaño de la fuente.
+  * **'1'**: Es el tamaño de la fuente.
  
   * **'(0, 255, 0)'**: Es el color del texto en formato BGR (azul, verde, rojo). En este caso, el color es verde.
 
