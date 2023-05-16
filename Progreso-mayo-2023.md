@@ -164,4 +164,6 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Coordenadas centrales bbox](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Coordenadas%20centrales%20deteccion%20JN.png)
 
+  Todos estos cambios se encuentran en el archivo [Ripe strawberry detection](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberry%20detection%20.ipynb), dado que el modelo de momento únicamente reconoce fresas maduras. 
+
 * ### Conclusiones
