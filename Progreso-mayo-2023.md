@@ -116,4 +116,34 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
     ![Varias fresas recipiente luz artificial noche](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20varias%20fresas%20en%20recipiente%20luz%20artificial%20de%20noche%20JN.png)
 
+  Después de llevar a cabo estas pruebas, se pasó a introducir en el programa de detección varios añadidos para obtener más datos sobre estas detecciones y poder mejorar el programa. Entre estos nuevos cambios se encuentran la instrucción `cv2.destroyAllWindows()`, dado que antes de introducir este comando, al pulsar la letra 'q' se dejaba de captar lo que se podía ver por la cámara del ordenador, pero no se cerraba la ventana emergente 'object detection', a la que también se le cambió el nombre por 'strawberry detection', teniendo que que forzar su cierre, por lo que si posteriormente se quería volver a ejecutar el programa para realizar una nueva detección, aparecía el siguiente mensaje de error, por lo que había que volver a ejecutar todo el programa desde el inicio, de nuevo.  
+
+  ![Kernel Restarting](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/Kernel%20Restarting.png)
+  ![Dead kernel](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/Dead%20Kernel.png)
+  
+  También se introdujo en el código, el cálculo de los FPS (frame per second), es decir, la medida de la frecuencia de cuadros en el vídeo, ya que representa la cantidad de imágenes individuales que se muestran en un segundo, midiendo la velocidad de procesamiento de los cuadros. Este dato será útil para comparar entre el uso de varios modelos para la detección, ya que un FPS más alto indica que se están procesando más cuadros por segundo, lo que generalmente se considera deseable para aplicaciones en tiempo real.
+
+  ```
+  # Setup Time
+  startTime = 0
+  currentTime = time.time()
+  fps = 1/(currentTime - startTime)
+  startTime = currentTime
+  ```
+  Y finalmente para mostrarlo en la ventana emergente durante la captura de vídeo de la webcam ` cv2.putText(image_np_with_detections, "FPS: " + str(int(fps)), (20, 70), cv2.FONT_HERSHEY_PLAIN,2, (0,255,0), 2)` donde:
+  
+  * **'image_np_with_detections':** Es la imagen en la cual se escribirá el texto.
+
+  * **"FPS: " + str(int(fps))**: Es el texto que se mostrará en la imagen. En este caso, se mostrará el valor de FPS (cuadros por segundo) como una cadena de texto.
+
+  * **'(20, 70)'**: Son las coordenadas (x, y) del punto de inicio del texto en la imagen.
+
+  * **'cv2.FONT_HERSHEY_PLAIN'**: Es el estilo de fuente que se utilizará para el texto.
+
+  * **'2'**: Es el tamaño de la fuente.
+ 
+  * **'(0, 255, 0)'**: Es el color del texto en formato BGR (azul, verde, rojo). En este caso, el color es verde.
+
+  * **'2'**: Es el grosor del contorno del texto.
+
 * ### Conclusiones
