@@ -146,4 +146,22 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   * **'2'**: Es el grosor del contorno del texto.
 
+  A parte de esto, también se quiso encontrar el punto medio del recuadro de la primera detección, por lo que se utilizó el siguiente fragmento de código para el cálculo de las coordenadas centrales de esta primera detección:
+
+  ```
+  detection_boxes = detections['detection_boxes'][0]
+  ymin, xmin, ymax, xmax = detection_boxes
+
+  # Cálculo de las coordenadas centrales
+  x_center = int((xmin + xmax) * image_np.shape[1] / 2)
+  y_center = int((ymin + ymax) * image_np.shape[0] / 2)
+
+  print("Coordenadas centrales de la detección:")
+  print("x_center:", x_center)
+  print("y_center:", y_center)
+  ```
+  Para poder limpiar el resultado de las celdas de salida, y que no se acumulasen las coordenadas de diferentes intentos de detección, se añadieron las líneas `from IPython.display import clear_output` en la primera celda del bloque **8.Detect in Real-Time** y tras cerrar la ventana emergente después de detener la visualización a través de la cámara, el comando `clear_output()`, obteniendo como resultado lo siguiente:
+
+  ![Coordenadas centrales bbox](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Coordenadas%20centrales%20deteccion%20JN.png)
+
 * ### Conclusiones
