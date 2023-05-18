@@ -27,9 +27,10 @@ Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación 
 | Intel Core i7-10750H | NVIDIA GeForce GTX 1650 Ti |
 
 * [Enero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023)
-* [Feberero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023)
+* [Febrero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023)
 * [Marzo 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023)
 * [Abril 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023)
+* [Mayo 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023)
 
 
 ## Tutor
