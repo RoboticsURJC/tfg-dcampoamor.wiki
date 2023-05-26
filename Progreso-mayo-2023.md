@@ -172,4 +172,7 @@ __[SEMANA 23 (22/05/2023-28/05/2023)]
 
   Todos estos cambios se encuentran en el archivo [Ripe strawberry detection](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberry%20detection%20.ipynb), dado que el modelo de momento únicamente reconoce fresas maduras. 
 
+## Semana 23 (22/05/2023-28/05/2023)
+* ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
+
 * ### Conclusiones
