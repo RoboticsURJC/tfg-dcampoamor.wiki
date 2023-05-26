@@ -1,4 +1,4 @@
-![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202023.png)
+> ![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202023.png)
 
 __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-20-01052023-07052023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
@@ -185,6 +185,12 @@ __[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   
 
 ## Semana 23 (22/05/2023-28/05/2023)
-* ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
-
 * ### Conclusiones
+
+  De la recopilación de imágenes obtenidas de la ejecución del programa a lo largo del día, se pudieron obtener los siguientes resultados recogidos en el archivo [Comprobación mejora luz artificial](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Comprobacion%20mejora%20luz%20artificial.ods).
+
+  ![Grafica deteccion alta luminosidad my_ssd_mobnet](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Grafica%20deteccion%20alta%20luminosidad.png)
+
+  ![Grafica deteccion baja luminosidad my_ssd_mobnet](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Grafica%20deteccion%20baja%20luminosidad.png)
+
+
