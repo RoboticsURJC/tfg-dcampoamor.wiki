@@ -28,11 +28,9 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   - [Detección de varias fresas en un mismo recipiente con luz artificial y de noche](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-varias-fresas-en-un-mismo-recipiente-con-luz-artificial-de-noche)
 
-__[SEMANA 23 (22/05/2023-28/05/2023)]
+__[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-23-22052023-28052023)__
 
-* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados]
-
-
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-3)
 
 * [Conclusiones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#conclusiones)
 
@@ -62,11 +60,13 @@ __[SEMANA 23 (22/05/2023-28/05/2023)]
   * #### Detección de una única fresa con luz natural de día: 
 
     Se puede ver las pruebas en lo que respecta a este apartado en el [Vídeo de la detección de una fresa con luz natural de día.](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%20deteccion%20una%20fresa%20luz%20natural%20dia%20JN.mp4)
+
     ![Una fresa luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20una%20fresa%20luz%20natural%20dia%20JN.png)
 
   * #### Detección de varias fresas con luz natural de día: 
   
     Se puede ver las pruebas en lo que respecta a este apartado en [Vídeo de la detección de dos fresas con luz natural y de día](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%20deteccion%20dos%20fresas%20luz%20natural%20dia%20JN.mp4) y en el [Vídeo de la detección de varias fresas con luz natural y de día.](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%20deteccion%20varias%20fresas%20luz%20natural%20dia%20JN.mp4)
+
     ![Dos fresas luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20dos%20fresas%20luz%20natural%20dia%20JN.png)
 
     ![Varias fresas luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20varias%20fresas%20luz%20natural%20dia%20JN.png)
@@ -82,6 +82,7 @@ __[SEMANA 23 (22/05/2023-28/05/2023)]
   * #### Detección de una única fresa con luz artifical de día: 
 
     Se puede ver las pruebas en lo que respecta a este apartado en el [Vídeo de la detección de una fresa con luz artificial de día.](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%20deteccion%20una%20fresa%20luz%20artificial%20dia%20JN.mp4)
+
     ![Una fresa luz artificial dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20una%20fresa%20luz%20artificial%20dia%20JN.png)
 
   * #### Detección de varias fresas con luz artificial de día:
@@ -171,6 +172,17 @@ __[SEMANA 23 (22/05/2023-28/05/2023)]
   ![Coordenadas centrales bbox](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Coordenadas%20centrales%20deteccion%20JN.png)
 
   Todos estos cambios se encuentran en el archivo [Ripe strawberry detection](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberry%20detection%20.ipynb), dado que el modelo de momento únicamente reconoce fresas maduras. 
+
+  Para comprobar la aparente mejora del porcentaje de la detección con luz artificial frente a luz natural, se realizaron capturas de pantalla durante la ejecución del programa a lo largo del día, pudiendo diferenciar en la ejecución del mismo horas con alta luminosidad y con baja luminosidad, y definidas estas de la siguiente manera: 
+
+  | Alta luminosidad | Baja luminosidad |
+  |:----------------:|:----------------:|
+  | 9:00 h - 19:00 h |19:30 h - 21:30 h |
+
+  La bombilla utilizada para estas pruebas es una bombilla halógena de 12V y 20W. 
+  
+  Las imágenes obtenidas se encuentran en la carpeta [Comprobación de luz con el modelo my_ssd_mobnet.](https://github.com/RoboticsURJC/tfg-dcampoamor/tree/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet)
+  
 
 ## Semana 23 (22/05/2023-28/05/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados
