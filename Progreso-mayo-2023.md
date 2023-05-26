@@ -1,4 +1,4 @@
-> ![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202023.png)
+![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202023.png)
 
 __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-20-01052023-07052023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
@@ -192,5 +192,7 @@ __[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Grafica deteccion baja luminosidad my_ssd_mobnet](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Grafica%20deteccion%20baja%20luminosidad.png)
 
   Tal y como era de esperar, el porcentaje de detección con luz natural y alta luminosidad es superior a la detección con luz natural con baja luminosidad, mientras que se puede observar que para ambos casos de luminosidad, la detección utilizando luz artificial mejora el porcentaje de detección de fresas, suponiendo esta utilización un incremento mayor para los casos de baja luminosidad.
+
+  ![Tabla media deteccion alta luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Tabla%20media%20deteccion%20alta%20luminosidad.png) ![Tabla media deteccion baja luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Tabla%20media%20deteccion%20baja%20luminosidad.png)
 
 
