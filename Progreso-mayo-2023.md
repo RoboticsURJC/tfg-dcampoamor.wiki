@@ -28,6 +28,12 @@ __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   - [Detección de varias fresas en un mismo recipiente con luz artificial y de noche](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-varias-fresas-en-un-mismo-recipiente-con-luz-artificial-de-noche)
 
+__[SEMANA 23 (22/05/2023-28/05/2023)]
+
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados]
+
+
+
 * [Conclusiones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#conclusiones)
 
 ## Semana 20 (01/05/2023-07/05/2023)
