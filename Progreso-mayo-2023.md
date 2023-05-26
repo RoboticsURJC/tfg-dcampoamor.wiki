@@ -193,6 +193,4 @@ __[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Tal y como era de esperar, el porcentaje de detección con luz natural y alta luminosidad es superior a la detección con luz natural con baja luminosidad, mientras que se puede observar que para ambos casos de luminosidad, la detección utilizando luz artificial mejora el porcentaje de detección de fresas, suponiendo esta utilización un incremento mayor para los casos de baja luminosidad.
 
-  
-
 
