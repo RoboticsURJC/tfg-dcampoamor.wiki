@@ -20,7 +20,7 @@ __[SEMANA 21 (08/05/2023-14/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 22 (15/05/2023-21/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-22-15052023-21052023)__
 
-* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-2)
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (ssd mobilenet v2 320x320)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-2)
 
   - [Detección de una única fresa con luz artificial y de noche](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-varias-fresas-con-luz-artificial-de-noche)
 
@@ -32,7 +32,8 @@ __[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Conclusiones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#conclusiones)
 
-__[SEMANA 24 (29/05/2023-04/06/2023)]
+__[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-24-29032023-04062023)__
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 1024x1024)]
 
 ## Semana 20 (01/05/2023-07/05/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (ssd mobilenet v2 320x320)
@@ -202,3 +203,4 @@ __[SEMANA 24 (29/05/2023-04/06/2023)]
   ![Deteccion media con baja luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Deteccion%20media%20con%20baja%20luminosidad.png)
 
 ## Semana 24 (29/03/2023-04/06/2023)
+* ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 1024x1024)
