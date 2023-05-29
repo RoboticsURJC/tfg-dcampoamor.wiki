@@ -197,4 +197,4 @@ __[SEMANA 23 (22/05/2023-28/05/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Deteccion media alta luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Deteccion%20media%20con%20alta%20luminosidad.png)
 
-  ![Deteccion media con baja luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Deteccion%20media%20con%20baja%20luminosidad.png)
+  ![Deteccion media con baja luminosidad](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_ssd_mobnet/Grafica%20deteccion%20baja%20luminosidad.png)
