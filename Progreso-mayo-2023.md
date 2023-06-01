@@ -204,3 +204,13 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## Semana 24 (29/03/2023-04/06/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 1024x1024)
+
+  Se intentó entrenar otro modelo diferente con el algoritmo, siguiendo los mismos pasos que anteriormente, obteniendo los siguientes problemas:
+
+  ![Import Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/ImportError%20cannot%20import%20name%20string_int_label_map_pb2%20from%20object_detection%20protos.png)
+
+  Para solucionar esto, se ejecutó el comando `protoc object_detection/protos/*.proto --python_out=.` en la ubicación _/RealTimeObjectDetection/Tensorflow/models/research/object_detection_ y posteriormente, introducir el programa [string_int_label_map_pb2.py]() en el archivo __protos__ con la ubicación _/home/dcampoamor/RealTimeObjectDetection/Tensorflow/models/research/object_detection/protos._
+
+  El siguiente problema que se encontró al solucionar esto fue el siguiente:
+
+  ![Assertion Error](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/Assertion%20Error%20Found%20520%20Python%20objects%20that%20were%20not%20bound%20to%20checkpoint%20values.png)
