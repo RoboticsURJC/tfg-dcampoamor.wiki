@@ -223,8 +223,12 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   fine_tune_checkpoint_type: "detection"
   ```
+  ![pipeline faster rcnn resnet](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/pipeline_config%20faster%20rcnn%20resnet%20101.png)
+
   Y para solventar el problema del exceso del 10% de la memoria libre del sistema al llevar a cabo este cambio y volver a ejecutar el comando para entrenar el modelo, se cambió en el mismo archivo [pipeline.config](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_faster_rcnn_resnet101/pipeline.config) el tamaño del __batch_size__ de 4 a 2. 
 
   ![starting training](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/starting%20faster%20rcnn%20resnet101%20training.png)
+
+  ![end of training](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/faster%20rcnn%20resnet101%20training.png)
 
   
