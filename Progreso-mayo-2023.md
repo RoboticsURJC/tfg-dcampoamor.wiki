@@ -231,4 +231,6 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![end of training](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/faster%20rcnn%20resnet101%20training.png)
 
-  
+  Al continuar ejecutando el cuaderno de Jupyter [Ripe strawberries detection my_faster_rcnn_resnet101](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberries%20detection%20my_faster_rcnn_resnet101.ipynb) en el bloque __8. Detect in Real-Time__ se encuentra el siguiente error:
+
+  ![Name Error image](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20image%20is%20not%20defined.png)
