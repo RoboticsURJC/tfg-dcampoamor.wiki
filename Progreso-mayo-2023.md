@@ -1,4 +1,4 @@
-![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202023.png)
+![Progreso mayo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Mayo%202023.png)
 
 __[SEMANA 20 (01/05/2023-07/05/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#semana-20-01052023-07052023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (ssd mobilenet v2 320x320)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023/_edit#detecci%C3%B3n-de-objetos-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados)
@@ -233,4 +233,6 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Al continuar ejecutando el cuaderno de Jupyter [Ripe strawberries detection my_faster_rcnn_resnet101](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberries%20detection%20my_faster_rcnn_resnet101.ipynb) en el bloque __8. Detect in Real-Time__ se encuentra el siguiente error:
 
-  ![Name Error image](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/bugs/NameError%20image%20is%20not%20defined.png)
+  ![Name Error image](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/bugs/NameError%20image%20is%20not%20defined.png)
+
+  Debido a una copia previa al archivo definitivo de [Ripe strawberries detection my_ssd_mobnet.ipynb](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberry%20detection%20my_ssd_mobnet.ipynb), existían cambios que no se habían aplicado en el archivo [Ripe strawberries detection my_faster_rcnn_resnet101.ipynb](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberries%20detection%20my_faster_rcnn_resnet101.ipynb)
