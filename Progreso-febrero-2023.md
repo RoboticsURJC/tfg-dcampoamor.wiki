@@ -217,8 +217,8 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   Tal y como se hizo la primera vez, para poder congelar el modelo, se volvió a utilizar el comando correspondiente, siendo _model.ckpt-2877_ esta vez el último checkpoint disponible.
   Una vez congelado el modelo, se volvieron a utilizar las mismas imágenes de prueba que en la primera vez, obteniendo esta segunda un mejor resultado en cuanto a la detección y al % de acierto:
 
-  ![tigre_1_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_1_v2.jpeg)
-  ![tigre_2_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_2_v2.jpeg)
-  ![tigre_3_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_3_v2.jpeg)
-  ![tigre_4_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_4_v2.jpeg)
-  ![tigre_5_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tigre_5_v2.jpeg)
+  ![tigre_1_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/examples/TensorFlow/tigre_1_v2.jpeg)
+  ![tigre_2_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/examples/TensorFlow/tigre_2_v2.jpeg)
+  ![tigre_3_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/examples/TensorFlow/tigre_3_v2.jpeg)
+  ![tigre_4_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/examples/TensorFlow/tigre_4_v2.jpeg)
+  ![tigre_5_v2](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/examples/TensorFlow/tigre_5_v2.jpeg)
