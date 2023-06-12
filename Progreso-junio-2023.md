@@ -31,10 +31,6 @@ __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Y para solventar el problema del exceso del 10% de la memoria libre del sistema al llevar a cabo este cambio y volver a ejecutar el comando para entrenar el modelo, se cambió en el mismo archivo [pipeline.config](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_faster_rcnn_resnet101/pipeline.config) el tamaño del __batch_size__ de 4 a 2. 
 
-  ![starting training](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/starting%20faster%20rcnn%20resnet101%20training.png)
-
-  ![end of training](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/faster%20rcnn%20resnet101%20training.png)
-
   Al continuar ejecutando el cuaderno de Jupyter [Ripe strawberries detection my_faster_rcnn_resnet101](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberries%20detection%20my_faster_rcnn_resnet101.ipynb) en el bloque __8. Detect in Real-Time__ se encuentra el siguiente error:
 
   ![Name Error image](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/bugs/NameError%20image%20is%20not%20defined.png)
