@@ -1,10 +1,10 @@
 ![Progreso junio 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Junio%202023.jpeg)
 
-__[SEMANA 24 (29/05/2023-04/06/2023)]()__
+__[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#semana-24-29052023-04062023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-faster-rcnn-resnet101-v1-1024x1024)
 
-__[SEMANA 25 (12/06/2023-18/06/2023)]()
-* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)]
+__[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#semana-25--29062023-04062023)__
+* [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-faster-rcnn-resnet101-v1-640x640-1)
 
 ## Semana 24 (29/05/2023-04/06/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)
