@@ -41,5 +41,5 @@ __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Debido a una copia previa al archivo definitivo de [Ripe strawberries detection my_ssd_mobnet.ipynb](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberry%20detection%20my_ssd_mobnet.ipynb), existían cambios que no se habían aplicado en el archivo [Ripe strawberries detection my_faster_rcnn_resnet101.ipynb](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Ripe%20strawberries%20detection%20my_faster_rcnn_resnet101.ipynb)
 
-## Semana 25  (29/06/2023-04/06/2023)
+## Semana 25  (12/06/2023-18/06/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)
