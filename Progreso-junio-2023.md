@@ -6,7 +6,7 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#semana-25--29062023-04062023)__
 * [Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#detecci%C3%B3n-de-fresas-en-webcam-con-tensorflow-con-modelos-no-pre-entrenados-faster-rcnn-resnet101-v1-640x640-1)
 
-* [Elabración de la memoria]()
+* [Elabración de la memoria]( https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023#elaboraci%C3%B3n-de-la-memoria)
 
 ## Semana 24 (29/05/2023-04/06/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)
@@ -54,5 +54,6 @@ __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Elaboración de la memoria
 
+  De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo. 
     
   
