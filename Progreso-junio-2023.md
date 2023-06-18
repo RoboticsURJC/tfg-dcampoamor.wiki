@@ -47,4 +47,10 @@ __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![end of training](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/faster%20rcnn%20resnet101%20training.png)
 
   Además, en este vídeo, se puede observar que pese a haber cambiado únicamente el modelo para el entrenamiento, no se realizan recuadros sobre la fresa, siendo un problema esto, por lo que se revisará el archivo [pipeline.config](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/strawberry%20detection%20TF/RealTimeObjectDetection/Tensorflow/worspace/models/my_faster_rcnn_resnet101/pipeline.config) por si hubiera podido pasar por algún dato que no estuviese puesto como debería.
+
+  Se volvió a entrenar desde cero el modelo, para ver si algún proceso a seguir según el cuaderno de jupyter se pudiera haber hecho mal, provocando que no se detectasen las fresas posteriormente, pero se obtuvo el mismo resultado negativo que el explicado anteriormente.
+
+*## Elaboración de la memoria
+
+    
   
