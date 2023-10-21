@@ -11,7 +11,11 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Se realizaron las primeras pruebas para poder enviar a un brazo robótico de la marca Universal Robots y modelo UR5e a una posición en el espacio determinada por un sistema de visión externo.
 
-  Para ello se elaboró el programa de robot [visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.urp), que puede leerse también como [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.script) de la siguiente manera: 
+  Para ello se elaboró el programa de robot [visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.urp).
+
+  ![visionsimple program](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/visionsimple.jpeg)
+
+  Este programa puede leerse también como [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.script) de la siguiente manera: 
 
   ```
   def visionsimple():
