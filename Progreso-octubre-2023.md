@@ -54,15 +54,15 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
       $ 4 "Datos_Recibidos_Camara"
       $ 5 "'Esperar la foto realizada por la camara'"
       # 'Esperar la foto realizada por la camara'
-      $ 6 "x≔200"
-      global x=200
-      $ 7 "y≔400"
-      global y=400
+      $ 6 "x≔400"
+      global x=400
+      $ 7 "y≔200"
+      global y=200
       $ 8 "rz≔30"
       global rz=30
       $ 9 "Calcular_Posicion_Pick"
-      $ 10 "'# Convert mm to m and deg to rad'"
-      # '# Convert mm to m and deg to rad'
+      $ 10 "'# Convertir mm a m y grados a rad'"
+      # '# Convertir mm a m y grados a rad'
       $ 11 "pos_base_camara≔p[(x/1000), (y/1000), 0, 0, 0, d2r(rz)]"
       global pos_base_camara=p[(x/1000), (y/1000), 0, 0, 0, d2r(rz)]
       $ 12 "pos_pick≔pose_trans(punto_ref, pos_base_camara)"
