@@ -87,6 +87,8 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Se elaboró un programa [recibir_float_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.urp) en el simulador de UR (URSim) para poder comunicar mediante socket el robot con un servidor externo, como puede ser un sistema de visión. En este programa se abre el socket con el servidor, desde el robot se envía una cadena (str) para avisar de que existe comunicación mediante la palabra "listo", para posteriormente leer tres comas flotantes y poder guardarlas como variables antes de cerrar el socket.
 
+  ![recibir_float_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/recibir_float_socket.jpeg)
+
   El [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.script) puede leerse también como:
 
   ``` 
