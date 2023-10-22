@@ -77,7 +77,7 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Siendo la posición x=200, y=400, rz=30 la posición devuelta por el sistema de visión en su eje de coordenadas.
   
-  ![posetrans()](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/pose_trans.png)
+  ![pose_trans()](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/pose_trans.png)
 
   Este lenguaje de script de UR es el lenguaje de alto nivel desarrollado por la propia compañía, y basado en el lenguaje de script de Python, y es una alternativa a la realización de una estructura programada en la IGU (Interfaz Gŕafica de Usuario) Polyscope.
 
