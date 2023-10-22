@@ -3,6 +3,8 @@
 __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-26-16102023-22102023)__
 * [Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-y-programa-para-enviar-a-un-robot-ur-a-una-posici%C3%B3n-determinada-por-un-sistema-de-visi%C3%B3n-externo)
 
+* [Elaboración de un programa para enviar una cadena a un servidor y recibir por socket una lista de enteros]
+
 * [Elabración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria)
 
 
@@ -75,12 +77,92 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   end
   ```
 
-  Siendo la posición x=200, y=400, rz=30 la posición devuelta por el sistema de visión en su eje de coordenadas.
+  Siendo la posición x=400, y=200, rz=30 la posición devuelta por el sistema de visión en su eje de coordenadas.
   
   ![pose_trans()](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/pose_trans.png)
 
   Este lenguaje de script de UR es el lenguaje de alto nivel desarrollado por la propia compañía, y basado en el lenguaje de script de Python, y es una alternativa a la realización de una estructura programada en la IGU (Interfaz Gŕafica de Usuario) Polyscope.
 
+* ### Elaboración de un programa para enviar una cadena a un servidor y recibir por socket una lista de enteros
+
+  Se elaboró un programa [recibir_float_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.urp) en el simulador de UR (URSim) para poder comunicar mediante socket el robot con un servidor externo, como puede ser un sistema de visión. En este programa se abre el socket con el servidor, desde el robot se envía una cadena (str) para avisar de que existe comunicación mediante la palabra "listo", para posteriormente leer tres comas flotantes y poder guardarlas como variables antes de cerrar el socket.
+
+  El [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.script) puede leerse también como:
+
+  ``` 
+  def recibir_str_socket():
+    set_standard_analog_input_domain(0, 1)
+    set_standard_analog_input_domain(1, 1)
+    set_tool_analog_input_domain(0, 1)
+    set_tool_analog_input_domain(1, 1)
+    set_analog_outputdomain(0, 0)
+    set_analog_outputdomain(1, 0)
+    set_input_actions_to_default()
+    step_count_a80e0dc3_bb86_4461_88d5_a49db4213474 = 0.0
+    thread Step_Counter_Thread_b8642d5d_1019_4b67_be9e_cf80d39436ee():
+      while (True):
+        step_count_a80e0dc3_bb86_4461_88d5_a49db4213474 = step_count_a80e0dc3_bb86_4461_88d5_a49db4213474 + 1.0
+        sync()
+      end
+    end
+    run Step_Counter_Thread_b8642d5d_1019_4b67_be9e_cf80d39436ee()
+    set_safety_mode_transition_hardness(1)
+    set_tool_communication(False, 115200, 0, 1, 1.5, 3.5)
+    set_tool_output_mode(0)
+    set_tool_digital_output_mode(0, 1)
+    set_tool_digital_output_mode(1, 1)
+    set_tool_voltage(0)
+    set_gravity([0.0, 0.0, 9.82])
+    set_tcp(p[0.0,0.0,0.0,0.0,0.0,0.0])
+    set_target_payload(0.000000, [0.000000, 0.000000, 0.000000], [0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000])
+    $ 1 "BeforeStart"
+    $ 2 "conexion≔ False "
+    global conexion=  False  
+    $ 3 "datos≔[0,0,0,0]"
+    global datos=[0,0,0,0]
+    $ 4 "pos_pick≔p[0,0,0,0,0,0]"
+    global pos_pick=p[0,0,0,0,0,0]
+    while (True):
+      $ 5 "Robot Program"
+      $ 6 "Loop conexion≟ False "
+      while (conexion ==   False  ):
+        $ 7 "'Abrimos socket'"
+        # 'Abrimos socket'
+        $ 8 "conexion≔socket_open('172.16.17.10',50000)"
+        global conexion=socket_open("172.16.17.10",50000)
+        $ 9 "Wait: 0.01"
+        sleep(0.01)
+      end
+      $ 10 "'Enviamos la cadena str 'listo''"
+      # 'Enviamos la cadena str "listo"'
+      $ 11 "str≔'listo'"
+      global str="listo"
+      $ 12 "socket_send_string(str)"
+      socket_send_string(str)
+      $ 13 "Loop datos[0]≠3"
+      while (datos[0] != 3):
+        $ 14 "'Leemos las tres comas flotantes'"
+        # 'Leemos las tres comas flotantes'
+        $ 15 "datos≔socket_read_ascii_float(3)"
+        global datos=socket_read_ascii_float(3)
+        $ 16 "Wait: 0.5"
+        sleep(0.5)
+      end
+      $ 17 "'Guardamos las comas flotantes en variables'"
+      # 'Guardamos las comas flotantes en variables'
+      $ 18 "x≔datos[1]"
+      global x=datos[1]
+      $ 19 "y≔datos[2]"
+      global y=datos[2]
+      $ 20 "rz≔datos[3]"
+      global rz=datos[3]
+      $ 21 "socket_close()"
+      socket_close()
+      $ 22 "pos_pick≔p[x,y,0,0,0,rz]"
+      global pos_pick=p[x,y,0,0,0,rz]
+    end
+  end
+  ```
 * ### Elaboración de la memoria
 
   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo. 
