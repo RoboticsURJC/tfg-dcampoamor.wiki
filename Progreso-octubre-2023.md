@@ -3,7 +3,7 @@
 __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-26-16102023-22102023)__
 * [Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-y-programa-para-enviar-a-un-robot-ur-a-una-posici%C3%B3n-determinada-por-un-sistema-de-visi%C3%B3n-externo)
 
-* [Elaboración de un programa para enviar una cadena a un servidor y recibir por socket una lista de enteros]
+* [Elaboración de un programa para enviar una cadena a un servidor y recibir por socket una lista de enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-un-programa-para-enviar-una-cadena-a-un-servidor-y-recibir-por-socket-una-lista-de-enteros)
 
 * [Elabración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria)
 
