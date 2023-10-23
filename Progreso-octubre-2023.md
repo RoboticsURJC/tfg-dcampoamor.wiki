@@ -176,3 +176,6 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo. 
 
 ## Semana 27 (23/10/2023-29/10/2023)
+* ### Pruebas de conexión Servidor-Robot
+
+* ### Elaboración de la memoria
