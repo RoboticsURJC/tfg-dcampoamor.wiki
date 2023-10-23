@@ -178,4 +178,25 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 ## Semana 27 (23/10/2023-29/10/2023)
 * ### Pruebas de conexión Servidor-Robot
 
+  Para poder llevar a cabo la comunicación entre el ordenador y el robot, y ejecutar y probar los programas de UR anteriormente mencionados, se llevaron a cabo pruebas de conectividad entre los dos dispositivos, que previamente se habían conectado a la misma red.
+
+  Para ello, se le adjudicó al robot la siguiente configuración detallada de red:
+
+  | Dirección estática  IP |      Máscara de subred       |
+  | :---------------------:| :--------------------------: |
+  |     192.168.1.232      |        255.255.255.0         |
+
+  Utilizaremos una dirección DHCP (Dynamic Host Configuration Protocol, en español Protocolo de Configuración Dinámica de Host), es decir, un protocolo de red para asignar de manera automática y dinámica direcciones IP y otros parámetros de configuración de red en nuestro ordenador, y desde el símbolo de sistema o cmd escribiremos el siguiente comando:
+
+  `ping 192.168.1.232`
+
+   Siendo la dirección IP la del robot con el que queremos comunicar el PC. El comando "ping" envía una serie de paquetes de datos a la dirección especificada y muestra información sobre la conectividad entre el ordenador y el destino. La salida del comando "ping" proporcionará información sobre el número de paquetes enviados, recibidos y perdidos, así como el tiempo que tarda cada paquete en viajar desde el PC al destino y regresar, permitiendo evaluar la calidad de la conexión.
+
+   ![ping cmd](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Ping%20cmd.png)
+
+   En este caso, todos los paquetes son recibidos sin pérdida y el tiempo de ida y vuelta (latencia) es bajo, esto indica una buena conectividad con el destino. Si algunos paquetes se pierden o la latencia es alta, puede indicar problemas de conectividad o congestión de red.
+
+
 * ### Elaboración de la memoria
+
+  De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
