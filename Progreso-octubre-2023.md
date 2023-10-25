@@ -12,7 +12,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de conexión Servidor-Robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-conexi%C3%B3n-servidor-robot)
 
-* [Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros]()
+* [Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-para-enviar-una-cadena-a-un-servidor-y-recibir-por-socket-una-lista-de-enteros)
 
 * [Elabración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
@@ -199,6 +199,16 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
    En este caso, todos los paquetes son recibidos sin pérdida y el tiempo de ida y vuelta (latencia) es bajo, esto indica una buena conectividad con el destino. Si algunos paquetes se pierden o la latencia es alta, puede indicar problemas de conectividad o congestión de red.
 
 * ### Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros
+
+  Tras elaborar los programas de robot, se procedió a probarlos con un resultado satisfactorio.
+  Para el envío de una cadena de caracteres (str) se acotó el programa [recibir_float_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.urp) para corroborar que únicamente se enviase la cadena "listo" del UR al servidor mediante socket correctamente, mediante el programa [enviar_str_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/enviar_str_socket.urp) y su [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/enviar_str_socket.script).
+ 
+  ![enviar_str_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/enviar_str_socket.jpeg)
+
+  En el vídeo [enviar_str_socket.gif] puede verse el proceso en el que se lleva a cabo la comunicación robot-servidor y se recibe la cadena str "listo" que se envía a través del programa de robot.
+
+  Tras comprobar esto, 
+  
 
 * ### Elaboración de la memoria
 
