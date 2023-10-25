@@ -12,6 +12,8 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de conexión Servidor-Robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-conexi%C3%B3n-servidor-robot)
 
+* [Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros]()
+
 * [Elabración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
 ## Semana 26 (16/10/2023-22/10/2023)
@@ -196,6 +198,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
    En este caso, todos los paquetes son recibidos sin pérdida y el tiempo de ida y vuelta (latencia) es bajo, esto indica una buena conectividad con el destino. Si algunos paquetes se pierden o la latencia es alta, puede indicar problemas de conectividad o congestión de red.
 
+* ### Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros
 
 * ### Elaboración de la memoria
 
