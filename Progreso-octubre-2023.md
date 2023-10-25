@@ -205,7 +205,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
  
   ![enviar_str_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/enviar_str_socket.jpeg)
 
-  En el vídeo [enviar_str_socket.gif] puede verse el proceso en el que se lleva a cabo la comunicación robot-servidor y se recibe la cadena str "listo" que se envía a través del programa de robot.
+  En el vídeo [enviar_str_socket.gif](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/enviar_str_socket.gif) puede verse el proceso en el que se lleva a cabo la comunicación robot-servidor y se recibe la cadena str "listo" que se envía a través del programa de robot.
 
   Tras comprobar esto, 
   
