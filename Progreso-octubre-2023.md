@@ -207,7 +207,9 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   En el vídeo [enviar_str_socket.gif](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/enviar_str_socket.gif) puede verse el proceso en el que se lleva a cabo la comunicación robot-servidor y se recibe la cadena str "listo" que se envía a través del programa de robot.
 
-  Tras comprobar esto, 
+  Tras comprobar esto, se procedió a ejecutar el programa entero [recibir_float_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/recibir_float_socket.urp). El resultado en el cual se ve como se envía la cadena str "listo" al servidor, y posteriormente el robot recibe un vector de enteros de tres componentes introducido a mano, para asignarlas a las variables x,y,rz que conforman la pos_pick del objeto puede verse en el vídeo [recibir_cadena_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/recibir_cadena_socket.gif)
+
+  ![recibir_cadena_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/recibir_cadena_socket.jpeg)
   
 
 * ### Elaboración de la memoria
