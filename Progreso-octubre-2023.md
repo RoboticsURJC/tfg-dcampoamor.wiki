@@ -213,6 +213,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![recibir_cadena_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/recibir_cadena_socket.jpeg)
   
+* ### Elaboración de un programa en python para guardar varias posiciones de objeto en una lista
 
 * ### Elaboración de la memoria
 
