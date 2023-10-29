@@ -14,7 +14,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-para-enviar-una-cadena-a-un-servidor-y-recibir-por-socket-una-lista-de-enteros)
 
-* [Elaboración de un programa en python para guardar varias posiciones de objeto en una lista]
+* [Elaboración de un programa en python para guardar varias posiciones de objeto en una lista](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-un-programa-en-python-para-guardar-varias-posiciones-de-objeto-en-una-lista)
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
@@ -214,6 +214,8 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![recibir_cadena_socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/recibir_cadena_socket.jpeg)
   
 * ### Elaboración de un programa en python para guardar varias posiciones de objeto en una lista
+
+  Ya que el programa de detección de fresas, es probable que detecte más de una fresa a la vez, tal y como se pudo comprobar anteriormente, y por tanto, habrá que gestionar las coordenadas de todas las fresas detectadas para que, posteriormente, el brazo robótico vaya una por una a cada una de estas coordenadas a recoger la fruta. Para ello se elaboró el programa [lista_pos.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/lista_pos.py) que recoge las coordenadas x e y (suponiendo z constante) donde se piden de manera manual al usuario las coordenadas de varias posiciones (estas posiciones que se piden de manera manual, deberán ser las que se detecten por la cámara) y en las que se simula como el brazo robótico, a medida que va yendo a cada una de estas posiciones. se van borrando de la lista. Esto se puede ver en el [vídeo lista_pos.gif](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/lista_pos.gif).
 
 * ### Elaboración de la memoria
 
