@@ -14,7 +14,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de código para enviar una cadena a un servidor y recibir por socket una lista de enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-para-enviar-una-cadena-a-un-servidor-y-recibir-por-socket-una-lista-de-enteros)
 
-* [Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo]
+* [Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-c%C3%B3digo-y-programa-para-enviar-a-un-robot-ur-a-una-posici%C3%B3n-determinada-por-un-sistema-de-visi%C3%B3n-externo-1)
 
 * [Elaboración de un programa en python para guardar varias posiciones de objeto en una lista](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-un-programa-en-python-para-guardar-varias-posiciones-de-objeto-en-una-lista)
 
@@ -217,6 +217,12 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo 
 
+  Continuando con las primeras pruebas para poder enviar a un brazo robótico a una posición en el espacio determinada por un sistema de visión externo, mediante el programa de robot [visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.urp), se añadieron al programa las líneas necesarias para poder abrir la comunicación con el servidor, leer los datos del socket, que se introducen de manera manual, calcular la posición **pos_pick**, que es la posición de cogida del objeto, e ir a esta posición en el programa [prueba_visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/prueba_visionsimple.urp) y su [script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/prueba_visionsimple.script).
+
+  ![prueba_visionsimple_1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/prueba_visionsimple_1.jpeg)
+  ![prueba_visionsimple_2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/prueba_visionsimple_2.jpeg)
+
+  La ejecución de este programa puede verse en el [vídeo prueba_visionsimple.gif](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/prueba_visionsimple.gif).
 
 
 * ### Elaboración de un programa en python para guardar varias posiciones de objeto en una lista
