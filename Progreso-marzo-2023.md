@@ -1,12 +1,12 @@
 ![Portada marzo 2023](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Marzo%202023.png)
 
-__[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-13-27022023-5032023)__
-* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
+__[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#semana-13-27022023-5032023)__
+* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
 
-__[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-14-13022023-19032023)__
+__[SEMANA 14 (13/03/2023-19/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#semana-14-13022023-19032023)__
 * [Detección de fresas en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#detecci%C3%B3n-de-fresas-en-im%C3%A1genes-con-tensorflow)
 
-__[SEMANA 15 (20/03/2023-26/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023/_edit#semana-15-20032023-26032023)__
+__[SEMANA 15 (20/03/2023-26/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023#semana-15-20032023-26032023)__
 * [Gráfica de la pérdida y la precisión del modelo en función de los pasos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023/_edit#gr%C3%A1fica-de-la-p%C3%A9rdida-y-la-precisi%C3%B3n-del-modelo-en-funci%C3%B3n-de-los-pasos)
  
 
