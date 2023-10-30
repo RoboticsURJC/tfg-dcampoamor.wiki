@@ -2,7 +2,7 @@
 
 ## Índice 
 
-__[SEMANA 1 (14/11/2022-20/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#semana-1-14112022-20112022)__
+__[SEMANA 1 (14/11/2022-20/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022#semana-1-14112022-20112022)__
 
 * [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#lecturas-realizadas)
 * [Instalación Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#instalaci%C3%B3n-ubuntu)
