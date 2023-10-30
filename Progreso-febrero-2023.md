@@ -2,23 +2,23 @@
 
 # Índice 
 
-__[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-10-1022023-5022023)__
+__[SEMANA 10 (1/02/2023-5/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#semana-10-1022023-5022023)__
 
-* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
-__[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-6022023-12022023)__
+__[SEMANA 11 (6/02/2023-12/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#semana-11-6022023-12022023)__
 
 * [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
 
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow)
 
-__[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-11-13022023-19022023)__
+__[SEMANA 12 (13/02/2023-19/02/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#semana-12-13022023-19022023)__
 
 * [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-1)
 
-__[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#semana-12-20022023-26022023)__
+__[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#semana-13-27022023-5032023)__
 
-* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023/_edit#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-2)
+* [Detección de objetos en imágenes con TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2023#detecci%C3%B3n-de-objetos-en-im%C3%A1genes-con-tensorflow-2)
 
 ## Semana 10 (1/02/2023-5/02/2023)
 
