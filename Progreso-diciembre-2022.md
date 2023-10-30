@@ -4,16 +4,16 @@
 
 __[SEMANA 3 (5/12/2022-11/12/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#semana-3-5122022-11122022)__
 
-* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#lecturas-realizadas)
+* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#lecturas-realizadas)
 
 __[SEMANA 4 (12/12/2022-18/12/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#semana-4-12122022-18122022)__
 
-* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#lecturas-realizadas-1)
+* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#lecturas-realizadas-1)
 
 __[SEMANA 5 (19/12/2022-25/12/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#semana-5-19122022-25122022)__
 
-* [Aprendizaje sobre GitHub y puesta en marcha](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#aprendizaje-sobre-github-y-puesta-en-marcha)
-* [Actualización de Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#actualizaci%C3%B3n-de-ubuntu)
+* [Aprendizaje sobre GitHub y puesta en marcha](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#aprendizaje-sobre-github-y-puesta-en-marcha)
+* [Actualización de Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022#actualizaci%C3%B3n-de-ubuntu)
 
 ## Semana 3 (5/12/2022-11/12/2022)
 <p> Junto a la lectura de varios artículos, se procedió a la búsqueda de más artículos que se consideraron que podían tener relevancia para este trabajo. </p> 
