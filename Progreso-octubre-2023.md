@@ -8,7 +8,7 @@ __[SEMANA 26 (16/10/2023-22/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria)
 
-__[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-26-16102023-22102023)__
+__[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-27-23102023-29102023)__
 
 * [Pruebas de conexión Servidor-Robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-conexi%C3%B3n-servidor-robot)
 
