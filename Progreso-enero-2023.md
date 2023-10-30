@@ -2,26 +2,26 @@
 
 # Índice 
 
-__[SEMANA 6 (2/01/2023-8/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/_new#semana-6-2012023-8012023)__
+__[SEMANA 6 (2/01/2023-8/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#semana-6-2012023-8012023)__
 
-* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#lecturas-realizadas)
+* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#lecturas-realizadas)
 
-* [Búsqueda de información sobre Tensorflow y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-tensorflow-y-pytorch)
+* [Búsqueda de información sobre Tensorflow y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-tensorflow-y-pytorch)
 
-__[SEMANA 7 (9/01/2023-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-7-9012023-15012023)__
+__[SEMANA 7 (9/01/2023-15/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#semana-7-9012023-15012023)__
 
-* [Búsqueda de información sobre YOLO (You Only Look Once)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-yolo-you-only-look-once)
+* [Búsqueda de información sobre YOLO (You Only Look Once)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#b%C3%BAsqueda-de-informaci%C3%B3n-sobre-yolo-you-only-look-once)
 
-* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#lecturas-realizadas-1)
+* [Lecturas realizadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#lecturas-realizadas-1)
 
-* [Detección de objetos con YOLO y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-pytorch)
+* [Detección de objetos con YOLO y Pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#detecci%C3%B3n-de-objetos-con-yolo-y-pytorch)
 
-__[SEMANA 8 (16/01/2023-22/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-8-16012023-22012023)__
+__[SEMANA 8 (16/01/2023-22/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#semana-8-16012023-22012023)__
 
-* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow)
 
-__[SEMANA 9 (23/01/2023-29/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#semana-9-23012023-29012023)__
-* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023/_edit#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
+__[SEMANA 9 (23/01/2023-29/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#semana-9-23012023-29012023)__
+* [Deteccción de objetos con YOLO y TensorFlow](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023#detecci%C3%B3n-de-objetos-con-yolo-y-tensorflow-1)
 
 ## Semana 6 (2/01/2023-8/01/2023)
 * #### Lecturas realizadas
