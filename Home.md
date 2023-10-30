@@ -31,6 +31,8 @@ Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación 
 * [Marzo 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2023)
 * [Abril 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2023)
 * [Mayo 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023)
+* [Junio 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023)
+* [Octubre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023)
 
 
 ## Tutor
