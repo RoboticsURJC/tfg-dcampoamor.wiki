@@ -8,7 +8,7 @@ __[SEMANA 1 (14/11/2022-20/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoa
 * [Instalación Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#instalaci%C3%B3n-ubuntu)
 * [Problemas encontrados](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#problemas-encontrados)
 
-__[SEMANA 2 (21/11/2022-27/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022/_edit#semana-2-21112022-27112022)__
+__[SEMANA 2 (21/11/2022-27/11/2022)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022#semana-2-21112022-27112022)__
 
 ## Semana 1 (14/11/2022-20/11/2022)
 <p> La primera semana se dedicó principalmente a la búsqueda de artículos y bibliografía que pudiera ser útil y que terminase de ayudarme a la hora de elegir el aspecto concreto relacionado con la robótica agrícola en la que poder desarrollar este trabajo de fin de grado. Así mismo, también se dedicó en la búsqueda de información y la familiarización con varias herramientas necesarias para este trabajo y que desconocía de antemano.</p>
