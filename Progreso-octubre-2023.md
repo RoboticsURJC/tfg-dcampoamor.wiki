@@ -20,9 +20,9 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
-__[SEMANA 28 (30/10/2023-05/11/2023)]()__
+__[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-28-30102023-05112023)__
 
-* [Elaboración de la memoria]
+* [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-2)
 
 ## Semana 26 (16/10/2023-22/10/2023)
 * ### Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo
