@@ -1,0 +1,1 @@
+![Progreso noviembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Noviembre%202023.png)
