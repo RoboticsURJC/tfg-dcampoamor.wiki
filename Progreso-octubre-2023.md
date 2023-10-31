@@ -20,6 +20,10 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
+__[SEMANA 28 (30/10/2023-05/11/2023)]()__
+
+* [Elaboración de la memoria]
+
 ## Semana 26 (16/10/2023-22/10/2023)
 * ### Pruebas de código y programa para enviar a un robot UR a una posición determinada por un sistema de visión externo
 
@@ -228,6 +232,12 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Elaboración de un programa en python para guardar varias posiciones de objeto en una lista
 
   Ya que el programa de detección de fresas, es probable que detecte más de una fresa a la vez, tal y como se pudo comprobar anteriormente, y por tanto, habrá que gestionar las coordenadas de todas las fresas detectadas para que, posteriormente, el brazo robótico vaya una por una a cada una de estas coordenadas a recoger la fruta. Para ello se elaboró el programa [lista_pos.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/lista_pos.py) que recoge las coordenadas x e y (suponiendo z constante) donde se piden de manera manual al usuario las coordenadas de varias posiciones (estas posiciones que se piden de manera manual, deberán ser las que se detecten por la cámara) y en las que se simula como el brazo robótico, a medida que va yendo a cada una de estas posiciones. se van borrando de la lista. Esto se puede ver en el [vídeo lista_pos.gif](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/lista_pos.gif).
+
+* ### Elaboración de la memoria
+
+  De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+
+## Semana 28 (30/10/2023-05/11/2023)
 
 * ### Elaboración de la memoria
 
