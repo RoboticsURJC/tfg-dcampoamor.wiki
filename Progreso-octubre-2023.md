@@ -248,13 +248,10 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Para ello se tomó como referencia y ayuda los repositorios [Real Time Emotion Detection for Low Cost Robot in ROS](https://github.com/jamarma/emotion_detection_ros#real-time-emotion-detection-for-low-cost-robot-in-ros) y [Detección de objetos en vídeo](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video).
 
   Para tener en orden nuestras paqueterias de python creamos el ambiente "deteccionobj" el cual tiene la version 3.6 de python.
-
   ```
   conda create -n deteccionobj python=3.6
   ```
-
   Activamos el ambiente deteccionobj para asegurarnos que estemos en el ambiente correcto al momento de hacer la instalación de todas las paqueterias necesarias.
-
   ```
   conda activate deteccionobj
   ```
