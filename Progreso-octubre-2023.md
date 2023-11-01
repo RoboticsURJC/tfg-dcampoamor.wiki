@@ -22,9 +22,9 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-28-30102023-05112023)__
 
-* [Detección de imágenes por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-im%C3%A1genes-por-python)
+* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-im%C3%A1genes-por-python)
 
-* [Pruebas de uso de la cámara Kinect en Ubuntu(https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-uso-de-la-c%C3%A1mara-kinect-en-ubuntu)
+* [Pruebas de uso de la cámara Kinect en Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-uso-de-la-c%C3%A1mara-kinect-en-ubuntu)
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-2)
 
@@ -243,7 +243,7 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## Semana 28 (30/10/2023-05/11/2023)
 
-* ### Detección de imágenes por python
+* ### Detección de objetos por python
 
   Debido a que a tras la detección de las posiciones de las frutas mediante el programa de Jupyter Notebook, no se puede trabajar directamente con ellas y enviarlas al robot, ya que Jupyter Notebook está basado en web, por lo que haría falta un servidor web intermediario, como por ejemplo [Django](https://www.djangoproject.com), se intentó llevar a cabo la detección mediante python, para que de este modo, se pudieran enviar al brazo robótico directamente las coordenadas, al estar trabajando en local, y tener todo el código unificado.
 
@@ -275,6 +275,8 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![installed certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/installed%20certifi.png)
 
 * ### Pruebas de uso de la cámara Kinect en Ubuntu
+
+  Paralelamente a las pruebas para la detección de objetos mediante python
 
 * ### Elaboración de la memoria
 
