@@ -310,10 +310,6 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ```
   cmake ..
-  ```
-  Para después ejecutar: 
-
-  ```
   make
   ```
   Finalmente, se ejecutarán las siguientes instrucciones para finalizar la instalación del paquete:
@@ -322,7 +318,58 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   sudo make install
   sudo ldconfig /usr/local/lib64/
   ```
+  Para ejecutar los ejemplos que contiene el paquete, se tendrá que acceder a la carpeta "examples".
 
+  Una vez allí, se probará a ejecutar el glview, ejemplo en el que podremos obtener la imagen a color y en otro cuadro el diagrama de profundidad, además en este ejemplo se puede mover el motor hacia arriba y hacia abajo con las teclas w y x respectivamente; con la tecla s podemos centrar el motor en la posición normal. Ademas con las números del 0 al 6 podemos variar el color del LED del Kinect.
+
+  ```
+  cd examples
+  ./glview.c
+  ```
+  Al ejecutar esto, se obtiene el mensaje "Permiso denegado", este error se debe a que se está intentando ejecutar un archivo fuente (en este caso, glview.c), en lugar de un archivo ejecutable. 
+
+  ![glview permiso denegado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20Permiso%20denegado.png)
+
+  Para compilar y ejecutar un programa C, se debe compilar el código fuente en un archivo ejecutable antes de ejecutarlo:
+
+  **1. Compilar el programa:** Primero, se debe compilar el archivo fuente glview.c en un archivo ejecutable. Se puede hacer utilizando el compilador de C, por ejemplo, GCC.
+
+  ```
+  gcc -o glview glview.c -lfreenect
+  ```
+  Sin embargo, al ejecutar este comando se obtuvo el siguiente fallo:
+
+  ![fallo compilacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20fallo%20compilacion.png)
+
+  Este error indica que la constante FREENECT_AUTO_FLICKER no está definida en el programa glview.c. En su lugar, sugiere FREENECT_AUTO_EXPOSURE como una opción similar. Esto puede deberse a diferencias en las versiones de libfreenect o a cambios en la API de libfreenect, por lo que, en un editor de texto se busca la línea que contiene la referencia a FREENECT_AUTO_FLICKER y se reemplaza esa constante con FREENECT_AUTO_EXPOSURE.
+
+  Tras este cambio, se intentó ejecutar de nuevo el comando anteriormente mencionado, obteniendo el error: 
+
+  ![Falta de definiciones](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20falta%20definicion.png)
+
+  Esto es debido a la falta de definiciones de funciones y bibliotecas relacionadas con OpenGL. Para compilar un programa que utiliza OpenGL, se debe enlazar adecuadamente con las bibliotecas de OpenGL. Esto se hace agregando las opciones de enlace correctas al comando gcc.
+
+  Para solucionar este problema, puedes usar el siguiente comando de compilación:
+
+  ```
+  gcc -o glview glview.c -lfreenect -lGL -lGLU -lglut -lm
+  ```
+  Este comando agrega las siguientes opciones de enlace:
+
+   * lGL: Enlaza con la biblioteca principal de OpenGL.
+   * lGLU: Enlaza con la biblioteca OpenGL Utility (GLU) que proporciona funciones útiles para OpenGL.
+   * lglut: Enlaza con la biblioteca GLUT, que es una biblioteca para crear ventanas y gestionar eventos de teclado y ratón en aplicaciones gráficas.
+   * lm: Enlaza con la biblioteca matemática, que proporciona funciones matemáticas como sqrt y atan2.
+
+  **2. Otorgar permisos de ejecución:**  Una vez teniendo el archivo ejecutable, hay que otorgar permisos para ejecutarlo. Se puede hacer con el siguiente comando:
+
+  ```
+  chmod +x glview
+  ```
+  **3. Ejecutar el programa:** 
+  ```
+  ./glview
+  ```
 
 * ### Elaboración de la memoria
 
