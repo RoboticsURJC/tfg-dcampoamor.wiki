@@ -21,6 +21,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
 __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-28-30102023-05112023)__
+* [Detección de imágenes por python]
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-2)
 
@@ -238,6 +239,23 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
 
 ## Semana 28 (30/10/2023-05/11/2023)
+
+* ### Detección de imágenes por python
+
+  Debido a que a tras la detección de las posiciones de las frutas mediante el programa de Jupyter Notebook, no se puede trabajar directamente con ellas y enviarlas al robot, ya que Jupyter Notebook está basado en web, por lo que haría falta un servidor web intermediario, como por ejemplo [Django](https://www.djangoproject.com), se intentó llevar a cabo la detección mediante python, para que de este modo, se pudieran enviar al brazo robótico directamente las coordenadas, al estar trabajando en local, y tener todo el código unificado.
+
+  Para ello se tomó como referencia y ayuda los repositorios [Real Time Emotion Detection for Low Cost Robot in ROS](https://github.com/jamarma/emotion_detection_ros#real-time-emotion-detection-for-low-cost-robot-in-ros) y [Detección de objetos en vídeo](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video).
+
+  Para tener en orden nuestras paqueterias de python creamos el ambiente "deteccionobj" el cual tiene la version 3.6 de python.
+
+   ```conda create -n deteccionobj python=3.6```
+
+  Activamos el ambiente deteccionobj para asegurarnos que estemos en el ambiente correcto al momento de hacer la instalación de todas las paqueterias necesarias.
+
+   ```conda activate deteccionobj```
+
+   
+  
 
 * ### Elaboración de la memoria
 
