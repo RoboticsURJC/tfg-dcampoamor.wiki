@@ -22,7 +22,7 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-28-30102023-05112023)__
 
-* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-im%C3%A1genes-por-python)
+* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-objetos-por-python)
 
 * [Pruebas de uso de la cámara Kinect en Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-uso-de-la-c%C3%A1mara-kinect-en-ubuntu)
 
@@ -276,7 +276,53 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Pruebas de uso de la cámara Kinect en Ubuntu
 
-  Paralelamente a las pruebas para la detección de objetos mediante python
+  Paralelamente a las pruebas para la detección de objetos mediante python, se llevó a cabo la instalación de la cámara Kinect en Linux.
+
+  Para ello, primero se instalaron las siguientes librerías:
+    
+    - git-core
+    - cmake 
+    - libglut3-dev 
+    - pkg-config 
+    - build-essential 
+    - libxmu-dev 
+    - libxi-dev 
+    - libusb-1.0-0-dev
+    - gcc
+    - g++
+
+  Después de haber instalado estas librerías, es necesario clonar el repositorio [libfreenect](https://github.com/OpenKinect/libfreenect) de [OpenKinect](https://github.com/OpenKinect).
+
+  ```
+  git clone https://github.com/OpenKinect/libfreenect.git
+  ```
+  Después de haber clonado este repositorio, accederemos a la carpeta que se creó "libfreenect" donde se encuentra el paquete freenect.
+
+  ```
+  cd libfreenect
+  ```
+  En esta carpeta, se creará otra carpeta llamada "build", para posteriormente dirigirse a ella.
+  ```
+  mkdir build
+  cd build
+  ```
+  Para compilar todos los archivos que contiene el paquete, se utilizará el comando CMake:
+
+  ```
+  cmake ..
+  ```
+  Para después ejecutar: 
+
+  ```
+  make
+  ```
+  Finalmente, se ejecutarán las siguientes instrucciones para finalizar la instalación del paquete:
+
+  ```
+  sudo make install
+  sudo ldconfig /usr/local/lib64/
+  ```
+
 
 * ### Elaboración de la memoria
 
