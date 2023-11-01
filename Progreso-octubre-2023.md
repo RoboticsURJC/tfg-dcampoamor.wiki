@@ -370,6 +370,9 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   ./glview
   ```
+  ![ejecutar](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20ejecutar.png)
+  ![controles](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20controles.png)
+  
 
 * ### Elaboración de la memoria
 
