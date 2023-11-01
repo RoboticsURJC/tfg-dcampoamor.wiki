@@ -21,7 +21,8 @@ __[SEMANA 27 (23/10/2023-29/10/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-1)
 
 __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#semana-28-30102023-05112023)__
-* [Detección de imágenes por python]
+
+* [Detección de imágenes por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-im%C3%A1genes-por-python)
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-2)
 
@@ -248,14 +249,31 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para tener en orden nuestras paqueterias de python creamos el ambiente "deteccionobj" el cual tiene la version 3.6 de python.
 
-   ```conda create -n deteccionobj python=3.6```
+  ```
+  conda create -n deteccionobj python=3.6
+  ```
 
   Activamos el ambiente deteccionobj para asegurarnos que estemos en el ambiente correcto al momento de hacer la instalación de todas las paqueterias necesarias.
 
-   ```conda activate deteccionobj```
+  ```
+  conda activate deteccionobj
+  ```
+  Estando dentro de nuestro ambiente y habiendo clonado el repositorio [Detección de objetos en vídeo](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video) se instalarán todas las paqueterías necesarias para correr nuestro detector de objetos en vídeo, la lista de los paquetes y versiones a instalar están dentro del archivo requirements.txt por lo cual instalaremos haciendo referencia a ese archivo.
 
-   
-  
+  ```
+  pip install -r requirements.txt
+  ```
+  Al instalar este archivo, apareció el siguiente error:
+
+  ![ERROR cannot uninstall certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Cannot%20uninstall%20certifi.png)
+
+  No pudiendo desinstalar la versión de certifi para poder instalar una más reciente, por lo que se solucionó con el comando:
+
+  ```
+  pip install --ignore-installed certifi
+  ```
+
+  ![installed certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/installed%20certifi.png)
 
 * ### Elaboración de la memoria
 
