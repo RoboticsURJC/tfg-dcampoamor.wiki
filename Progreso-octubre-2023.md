@@ -24,7 +24,7 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de imágenes por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-im%C3%A1genes-por-python)
 
-* [Pruebas de uso de la cámara Kinect en Ubuntu]
+* [Pruebas de uso de la cámara Kinect en Ubuntu(https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-uso-de-la-c%C3%A1mara-kinect-en-ubuntu)
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#elaboraci%C3%B3n-de-la-memoria-2)
 
