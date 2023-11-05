@@ -1,10 +1,149 @@
 ![Progreso noviembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Noviembre%202023.png)
 
 __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#semana-28-30102023-05112023)__
+
+* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#detecci%C3%B3n-de-objetos-por-python)
+
+* [Pruebas de uso de la cámara Kinect en Ubuntu](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023#pruebas-de-uso-de-la-c%C3%A1mara-kinect-en-ubuntu)
+
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
 
 ## Semana 28 (30/10/2023-05/11/2023)
+
+* ### Detección de objetos por python
+
+  Debido a que a tras la detección de las posiciones de las frutas mediante el programa de Jupyter Notebook, no se puede trabajar directamente con ellas y enviarlas al robot, ya que Jupyter Notebook está basado en web, por lo que haría falta un servidor web intermediario, como por ejemplo [Django](https://www.djangoproject.com), se intentó llevar a cabo la detección mediante python, para que de este modo, se pudieran enviar al brazo robótico directamente las coordenadas, al estar trabajando en local, y tener todo el código unificado.
+
+  Para ello se tomó como referencia y ayuda los repositorios [Real Time Emotion Detection for Low Cost Robot in ROS](https://github.com/jamarma/emotion_detection_ros#real-time-emotion-detection-for-low-cost-robot-in-ros) y [Detección de objetos en vídeo](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video).
+
+  Para tener en orden nuestras paqueterias de python creamos el ambiente "deteccionobj" el cual tiene la version 3.6 de python.
+  ```
+  conda create -n deteccionobj python=3.6
+  ```
+  Activamos el ambiente deteccionobj para asegurarnos que estemos en el ambiente correcto al momento de hacer la instalación de todas las paqueterias necesarias.
+  ```
+  conda activate deteccionobj
+  ```
+  Estando dentro de nuestro ambiente y habiendo clonado el repositorio [Detección de objetos en vídeo](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video) se instalarán todas las paqueterías necesarias para correr nuestro detector de objetos en vídeo, la lista de los paquetes y versiones a instalar están dentro del archivo requirements.txt por lo cual instalaremos haciendo referencia a ese archivo.
+
+  ```
+  pip install -r requirements.txt
+  ```
+  Al instalar este archivo, apareció el siguiente error:
+
+  ![ERROR cannot uninstall certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Cannot%20uninstall%20certifi.png)
+
+  No pudiendo desinstalar la versión de certifi para poder instalar una más reciente, por lo que se solucionó con el comando:
+
+  ```
+  pip install --ignore-installed certifi
+  ```
+
+  ![installed certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/installed%20certifi.png)
+
+* ### Pruebas de uso de la cámara Kinect en Ubuntu
+
+  Paralelamente a las pruebas para la detección de objetos mediante python, se llevó a cabo la instalación de la cámara Kinect en Linux.
+
+  Para ello, primero se instalaron las siguientes librerías:
+    
+    - git-core
+    - cmake 
+    - libglut3-dev 
+    - pkg-config 
+    - build-essential 
+    - libxmu-dev 
+    - libxi-dev 
+    - libusb-1.0-0-dev
+    - gcc
+    - g++
+
+  Después de haber instalado estas librerías, es necesario clonar el repositorio [libfreenect](https://github.com/OpenKinect/libfreenect) de [OpenKinect](https://github.com/OpenKinect).
+
+  ```
+  git clone https://github.com/OpenKinect/libfreenect.git
+  ```
+  Después de haber clonado este repositorio, accederemos a la carpeta que se creó "libfreenect" donde se encuentra el paquete freenect.
+
+  ```
+  cd libfreenect
+  ```
+  En esta carpeta, se creará otra carpeta llamada "build", para posteriormente dirigirse a ella.
+  ```
+  mkdir build
+  cd build
+  ```
+  Para compilar todos los archivos que contiene el paquete, se utilizará el comando CMake:
+
+  ```
+  cmake ..
+  make
+  ```
+  Finalmente, se ejecutarán las siguientes instrucciones para finalizar la instalación del paquete:
+
+  ```
+  sudo make install
+  sudo ldconfig /usr/local/lib64/
+  ```
+  Para ejecutar los ejemplos que contiene el paquete, se tendrá que acceder a la carpeta "examples".
+
+  Una vez allí, se probará a ejecutar el glview, ejemplo en el que podremos obtener la imagen a color y en otro cuadro el diagrama de profundidad, además en este ejemplo se puede mover el motor hacia arriba y hacia abajo con las teclas w y x respectivamente; con la tecla s podemos centrar el motor en la posición normal. Ademas con las números del 0 al 6 podemos variar el color del LED del Kinect.
+
+  ```
+  cd examples
+  ./glview.c
+  ```
+  Al ejecutar esto, se obtiene el mensaje "Permiso denegado", este error se debe a que se está intentando ejecutar un archivo fuente (en este caso, glview.c), en lugar de un archivo ejecutable. 
+
+  ![glview permiso denegado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20Permiso%20denegado.png)
+
+  Para compilar y ejecutar un programa C, se debe compilar el código fuente en un archivo ejecutable antes de ejecutarlo:
+
+  **1. Compilar el programa:** Primero, se debe compilar el archivo fuente glview.c en un archivo ejecutable. Se puede hacer utilizando el compilador de C, por ejemplo, GCC.
+
+  ```
+  gcc -o glview glview.c -lfreenect
+  ```
+  Sin embargo, al ejecutar este comando se obtuvo el siguiente fallo:
+
+  ![fallo compilacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20fallo%20compilacion.png)
+
+  Este error indica que la constante FREENECT_AUTO_FLICKER no está definida en el programa glview.c. En su lugar, sugiere FREENECT_AUTO_EXPOSURE como una opción similar. Esto puede deberse a diferencias en las versiones de libfreenect o a cambios en la API de libfreenect, por lo que, en un editor de texto se busca la línea que contiene la referencia a FREENECT_AUTO_FLICKER y se reemplaza esa constante con FREENECT_AUTO_EXPOSURE.
+
+  Tras este cambio, se intentó ejecutar de nuevo el comando anteriormente mencionado, obteniendo el error: 
+
+  ![Falta de definiciones](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20falta%20definicion.png)
+
+  Esto es debido a la falta de definiciones de funciones y bibliotecas relacionadas con OpenGL. Para compilar un programa que utiliza OpenGL, se debe enlazar adecuadamente con las bibliotecas de OpenGL. Esto se hace agregando las opciones de enlace correctas al comando gcc.
+
+  Para solucionar este problema, puedes usar el siguiente comando de compilación:
+
+  ```
+  gcc -o glview glview.c -lfreenect -lGL -lGLU -lglut -lm
+  ```
+  Este comando agrega las siguientes opciones de enlace:
+
+   * lGL: Enlaza con la biblioteca principal de OpenGL.
+   * lGLU: Enlaza con la biblioteca OpenGL Utility (GLU) que proporciona funciones útiles para OpenGL.
+   * lglut: Enlaza con la biblioteca GLUT, que es una biblioteca para crear ventanas y gestionar eventos de teclado y ratón en aplicaciones gráficas.
+   * lm: Enlaza con la biblioteca matemática, que proporciona funciones matemáticas como sqrt y atan2.
+
+  **2. Otorgar permisos de ejecución:**  Una vez teniendo el archivo ejecutable, hay que otorgar permisos para ejecutarlo. Se puede hacer con el siguiente comando:
+
+  ```
+  chmod +x glview
+  ```
+  **3. Ejecutar el programa:** 
+  ```
+  ./glview
+  ```
+  ![ejecutar](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20ejecutar.png)
+  ![controles](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20controles.png)
+  
+  El vídeo de la prueba se puede encontra en [Prueba Kinect.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20Kinect.mp4)   
+
+  ![prueba camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20Kinect.png)
 
 * ### Elaboración de la memoria
 
