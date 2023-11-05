@@ -373,6 +373,7 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![ejecutar](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20ejecutar.png)
   ![controles](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/glview%20controles.png)
   
+  El vídeo de la prueba se puede encontra en [Prueba Kinect.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20Kinect.mp4)   
 
 * ### Elaboración de la memoria
 
