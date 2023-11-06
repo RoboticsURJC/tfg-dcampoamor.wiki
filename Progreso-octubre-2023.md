@@ -274,6 +274,27 @@ __[SEMANA 28 (30/10/2023-05/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![installed certifi](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/installed%20certifi.png)
 
+  Se volvió a intentar ejecutar el programa [deteccion_video.py](https://github.com/puigalex/deteccion-objetos-video/blob/master/deteccion_video.py) varias veces, obteniendo problemas ModuleNotFoundError, por lo que se tuvieron que instalar varios módulos:
+
+  ![ModuleNotFoundError No module named torch](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20%20No%20module%20named%20torch.png)
+
+  ```
+  pip install torch torchvision torchaudio
+  ```
+  ![ModuleNotFoundError No module named matplotlib](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20No%20module%20named%20matplotlib.png)
+
+  ```
+  pip install matplotlib
+  ```
+  ![ModuleNotFoundError No module named cv2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20No%20module%20named%20cv2.png)
+
+  ```
+  pip install opencv-python
+  ```
+  Sin embargo, al volver a ejecutar el programa tras instalar estos módulos, se obtuvo lo siguiente:
+
+  ![cv2 error](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/cv2%20error%20cant%20parse.png)
+
 * ### Pruebas de uso de la cámara Kinect en Ubuntu
 
   Paralelamente a las pruebas para la detección de objetos mediante python, se llevó a cabo la instalación de la cámara Kinect en Linux.
