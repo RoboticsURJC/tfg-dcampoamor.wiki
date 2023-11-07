@@ -178,3 +178,10 @@ __[SEMANA 29 (06/10/2023-12/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 ## Semana 29 (06/10/2023-12/11/2023)
 
 * ### Detección de objetos por python
+  
+  Para solucionar el cv2.error, se modificó el programa [deteccion_video.py](https://github.com/puigalex/deteccion-objetos-video/blob/master/deteccion_video.py), más concretamente la iteración a través de las detecciones encontradas en la variable `detections, siendo cada `detection` un objeto detectado en la imagen, en la que se declararon como enteros las coordenadas x1, y1, x2, y2.
+  
+  ![Declaracion enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Declaracion%20enteros%20coordenadas.png)
+
+  
+
