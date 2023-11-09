@@ -183,5 +183,10 @@ __[SEMANA 29 (06/10/2023-12/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   
   ![Declaracion enteros](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Declaracion%20enteros%20coordenadas.png)
 
-  
+  Además, se añadieron varias líneas más para calcular y mostrar por pantalla las coordenadas centrales de la detección.
 
+  ![For detection in detections](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/For%20detection%20in%20detections.png)
+
+  Finalmente, se ejecutó el programa, siendo el resultado el se muestra en el vídeo [Prueba deteccionobj.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Prueba%20deteccionobj.mp4).
+
+  ![Detecciones prueba deteccion_video.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/Detecciones%20prueba%20deteccion_video.png)
