@@ -205,3 +205,10 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Después de conseguir ejecutar el programa de detección de objetos basado en el proyecto [PyTorch-YOLOv3](https://github.com/eriklindernoren/PyTorch-YOLOv3) para correr detección de objetos sobre video, y que utiliza [YOLO](https://pjreddie.com/darknet/yolo/)(You Only Look Once) como modelo para generar detecciones, debido a que este modelo se encuentra por defecto pre entrenado para detectar 80 objetos distintos, los cuales se encuentran recogidos en la lista [data/coco.names](https://github.com/puigalex/deteccion-objetos-video/blob/master/data/coco.names), se intentó variar el programa [deteccion_video_webcam.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/deteccion_video_webcam.py) para que las coordenadas centrales de los recuadros de los objetos detectados por el modelo, se guardasen en una lista dinámica, para poder guardar todas las posiciones que se detecten en el momento, para el posterior envío de estas al robot.
 
+  Para ello, se inicializó una lista `l_pos` para que posteriormente, tras el cálculo dentral de las coordenadas del recuadro, se añadieran estas coordendas a la lista, tal y como se muestra en el fragmento del código siguiente:
+
+  ![deteccion_video.py lista dinamica.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video.py%20lista%20dinamica.png)
+   
+  El resultado una vez ejecutado el programa, es el siguiente:
+
+  ![Deteccion y lista dinámica.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Deteccion%20y%20lista%20din%C3%A1mica.png)
