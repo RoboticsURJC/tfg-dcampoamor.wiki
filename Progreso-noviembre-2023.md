@@ -14,9 +14,9 @@ __[SEMANA 29 (06/10/2023-12/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
-__[SEMANA 30 (13/10/2023-19/11/2023)]()__
+__[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#semana-30-13102023-19112023)__
 
-* [Variaciones en programa para la detección de objetos por python]()
+* [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python)
 
 
 ## Semana 28 (30/10/2023-05/11/2023)
