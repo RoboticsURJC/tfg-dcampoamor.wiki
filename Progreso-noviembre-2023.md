@@ -12,10 +12,14 @@ __[SEMANA 29 (06/10/2023-12/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#detecci%C3%B3n-de-objetos-por-python-1)
 
+* [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#elaboraci%C3%B3n-de-la-memoria)
+
+__[SEMANA 30 (13/10/2023-19/11/2023)]()__
+
+* [Variaciones en programa para la detección de objetos por python]()
 
 
 ## Semana 28 (30/10/2023-05/11/2023)
-
 * ### Detección de objetos por python
 
   Debido a que a tras la detección de las posiciones de las frutas mediante el programa de Jupyter Notebook, no se puede trabajar directamente con ellas y enviarlas al robot, ya que Jupyter Notebook está basado en web, por lo que haría falta un servidor web intermediario, como por ejemplo [Django](https://www.djangoproject.com), se intentó llevar a cabo la detección mediante python, para que de este modo, se pudieran enviar al brazo robótico directamente las coordenadas, al estar trabajando en local, y tener todo el código unificado.
@@ -190,3 +194,11 @@ __[SEMANA 29 (06/10/2023-12/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Finalmente, se ejecutó el programa, siendo el resultado el se muestra en el vídeo [Prueba deteccionobj.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Prueba%20deteccionobj.mp4).
 
   ![Detecciones prueba deteccion_video.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/Detecciones%20prueba%20deteccion_video.png)
+
+* ### Elaboración de la memoria
+
+  De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+
+
+## Semana 30 (13/10/2023-19/11/2023)
+* ## Variaciones en programa para la detección de objetos por python
