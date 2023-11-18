@@ -179,11 +179,11 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
   | :-------------------------------:| :-------------------------------:|  :-----------------------:|
   |               594                |               218                |             812           |
   
-  ![Imagenes totales](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20totales%20xlsm.png)
+  ![Imagenes totales](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20totales%20xlsm.png)
    
   Entre las imágenes utilizadas para el entrenamiento del modelo podemos observar que se utilizan diversos tamaños de imagen, pero las que más se repiten son las imágenes de 500x333, 500x375, 500x500 y 500x334 píxeles.
 
-  ![Imagenes entrenamiento](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20entrenamiento%20xlsm.png)
+  ![Imagenes entrenamiento](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20entrenamiento%20xlsm.png)
 
   | Píxeles (width x height) | Número de imágenes |   
   | :-----------------------:| :-----------------:|
