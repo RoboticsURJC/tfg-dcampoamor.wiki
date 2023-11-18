@@ -194,7 +194,7 @@ __[SEMANA 13 (27/02/2023-5/03/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Para las imágenes utilizadas como dato de prueba, se utilizaron otras 218 imágenes diferentes a las utilizadas para el entrenamiento, siendo esta la distribución de las imágenes en función de sus píxeles:
 
-  ![Imagenes test](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20test%20xlsm.png)
+  ![Imagenes test](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/tensorflow/Imagenes%20test%20xlsm.png)
 
   | Píxeles (width x height) | Número de imágenes |   
   | :-----------------------:| :-----------------:|
