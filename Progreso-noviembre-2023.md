@@ -218,7 +218,7 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para entrenamiento de un modelo con la clase **"Fresa"** y no utilizar las 80 clases que vienen por defecto, se siguieron los siguientes pasos:
 
-  Se etiquetaron algunas imágenes de fresas con el formato VOC mediante el programa [labelImg](https://github.com/HumanSignal/labelImg), guardando las imágenes etiquetadas en el directorio **data/custom/images **mientras que las etiquetas/metadata de las imágenes se guardaron en **data/custom/labels**, existiendo por cada imagen.jpg un imagen.txt tras guardar la imagen etiquetada a través de [labelImg](https://github.com/HumanSignal/labelImg). 
+  Se etiquetaron algunas imágenes de fresas con el formato VOC mediante el programa [labelImg](https://github.com/HumanSignal/labelImg), guardando las imágenes etiquetadas en el directorio **data/custom/images ** mientras que las etiquetas/metadata de las imágenes se guardaron en **data/custom/labels**, existiendo por cada imagen.jpg un imagen.txt tras guardar la imagen etiquetada a través de [labelImg](https://github.com/HumanSignal/labelImg). 
 
   Desde la carpeta config correremos el archivo create_custom_model para generar un archivo .cfg el cual contiene información sobre la red neuronal para correr las detecciones.
 
@@ -245,3 +245,12 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   python train.py --model_def config/yolov3-custom.cfg --data_config config/custom.data --pretrained_weights weights/darknet53.conv.74 --batch_size 2
   ```
+  Una vez ejecutado el comando para entrenar el modelo, se obtuvieron los siguientes problemas:
+  ![ModuleNotFoundError No module named tensorflow](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20No%20module%20named%20tensorflow.png) 
+
+  El error indicaba que el módulo tensorflow no estaba instalado en el entorno de Python, siendo esta una biblioteca de aprendizaje automático necesaria para el script train.py, por lo que se instaló TensorFlow utilizando el comando:
+
+  ```
+  pip install tensorflow
+  ```
+  
