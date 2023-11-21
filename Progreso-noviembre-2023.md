@@ -18,6 +18,7 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python)
 
+* [Detección de objetos por python]()
 
 ## Semana 28 (30/10/2023-05/11/2023)
 * ### Detección de objetos por python
@@ -212,3 +213,5 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   El resultado una vez ejecutado el programa, es el siguiente:
 
   ![Deteccion y lista dinámica.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Deteccion%20y%20lista%20din%C3%A1mica.png)
+
+* ### Detección de objetos por python
