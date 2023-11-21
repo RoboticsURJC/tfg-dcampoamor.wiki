@@ -18,7 +18,7 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python)
 
-* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
+* [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#detecci%C3%B3n-de-objetos-por-python-2)
 
 ## Semana 28 (30/10/2023-05/11/2023)
 * ### Detección de objetos por python
@@ -215,3 +215,33 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Deteccion y lista dinámica.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Deteccion%20y%20lista%20din%C3%A1mica.png)
 
 * ### Detección de objetos por python
+
+  Para entrenamiento de un modelo con la clase **"Fresa"** y no utilizar las 80 clases que vienen por defecto, se siguieron los siguientes pasos:
+
+  Se etiquetaron algunas imágenes de fresas con el formato VOC mediante el programa [labelImg](https://github.com/HumanSignal/labelImg), guardando las imágenes etiquetadas en el directorio **data/custom/images **mientras que las etiquetas/metadata de las imágenes se guardaron en **data/custom/labels**, existiendo por cada imagen.jpg un imagen.txt tras guardar la imagen etiquetada a través de [labelImg](https://github.com/HumanSignal/labelImg). 
+
+  Desde la carpeta config correremos el archivo create_custom_model para generar un archivo .cfg el cual contiene información sobre la red neuronal para correr las detecciones.
+
+  ```
+  cd config
+  bash create_custom_model.sh <Numero_de_clases_a_detectar>
+  cd ..
+  ```
+  Descargamos la estructura de pesos de YOLO para poder hacer transfer learning sobre esos pesos:
+  ```
+  cd weights
+  bash download_darknet.sh
+  cd ..
+  ```
+  El archivo `data/custom/classes.names `debe contener el nombre de las clases, como fueron etiquetadas, un renglon por clase.
+
+  Los archivos `data/custom/valid.txt` y `data/custom/train.txt` deben contener la dirección donde se encuentran cada una de las imágenes. Estos se pueden generar con el siguiente comando (estando las imagenes ya dentro de `data/custom/images`)
+
+  ```
+  python split_train_val.py
+  ```
+  Finalmente se probó a llevar a cabo el entrenamiento:
+
+  ```
+  python train.py --model_def config/yolov3-custom.cfg --data_config config/custom.data --pretrained_weights weights/darknet53.conv.74 --batch_size 2
+  ```
