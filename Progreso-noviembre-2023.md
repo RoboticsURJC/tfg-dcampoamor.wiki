@@ -253,4 +253,15 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   pip install tensorflow
   ```
-  
+
+  Tras esto se volvió a intentar entrenar el modelo, obteniendo de nuevo varios mensajes de error:
+
+  ![ModuleNotFoundError No module named terminaltables](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ModuleNotFoundError%20No%20module%20named%20terminaltables.png)
+  Siendo este error debido a que el módulo terminaltables no estaba instalado en el entorno de Python. Este módulo se utiliza para la presentación de tablas en la salida de la terminal. Puedes instalar terminaltables se ejecutó el siguiente comando:
+
+  ```
+  pip install terminaltables
+  ```
+  ![AttributeError module has no attribute FileWriter](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20has%20no%20attribute%20FileWriter.png)
+
+  El error indicaba que había un problema con la importación de `tf.summary.FileWriter` en el script que podría deberse a cambios en la API de TensorFlow, ya que la forma correcta de crear un `FileWriter` ha cambiado en versiones más recientes. Para solucionar este problema, se modificó la línea en el script `logger.py` que crea el objeto `FileWriter`. En lugar de utilizar `tf.summary.FileWriter`, se utilizó `tf.summary.create_file_writer`. 
