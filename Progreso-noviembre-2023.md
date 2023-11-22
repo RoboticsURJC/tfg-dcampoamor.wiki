@@ -265,3 +265,9 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![AttributeError module has no attribute FileWriter](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20module%20has%20no%20attribute%20FileWriter.png)
 
   El error indicaba que había un problema con la importación de `tf.summary.FileWriter` en el script que podría deberse a cambios en la API de TensorFlow, ya que la forma correcta de crear un `FileWriter` ha cambiado en versiones más recientes. Para solucionar este problema, se modificó la línea en el script `logger.py` que crea el objeto `FileWriter`. En lugar de utilizar `tf.summary.FileWriter`, se utilizó `tf.summary.create_file_writer`. 
+
+  ![FileNotFoundError No such file directory train](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/FileNotFoundError%20No%20such%20file%20or%20directory%20train.png)
+  
+  Este error se dió, ya que, al crear los archivos `data/custom/valid.txt` y `data/custom/train.txt`, no se crearon con ese nombre, si no que se añadió un 2, incurriendo en este tipo de error.
+
+  ![Data](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Data%20custom.png)
