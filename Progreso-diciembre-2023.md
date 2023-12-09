@@ -19,7 +19,9 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Proceso entrenamiento](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Proceso%20entrenamiento.png)
 
-  Hay que tener en cuenta que habrá que volver a cambiar de nombre a los archivos `data/custom/valid.txt` y `data/custom/train.txt` cuando estos se generen.
+  Hay que tener en cuenta que habrá que volver a cambiar de nombre a los archivos `data/custom/valid.txt` y `data/custom/train.txt` cuando estos se generen, y que en el archivo `/config/custom.data` habrá que intriducir el número de clases a detectar (en este caso 1).
+
+  ![custom.data](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/custom%20data.png)
 
   Al intentar llevar a cabo el entrenamiento tras esto mediante el comando:
 
@@ -38,4 +40,11 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Tras este cambio, se llevó a cabo el entrenamiento de manera satisfactoria.
 
   ![Fin entrenamiento](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Fin%20entrenamiento.png)
- 
+
+  Para el entrenamiento de este modelo se utilizó Darknet-53, una arquitectura de red neuronal convolucional utilizada en el framework Darknet, y más concretamente `darknet53.conv.74`, que hace referencia a las primeras 74 capas del modelo Darknet-53 preentrenado en pesos convolucionales, como parte de la inicialización de pesos para acelerar el proceso de entrenamiento y no entrenar YOLO desde cero.
+
+  En el comando para el entrenamiento del modelo, en el apartado `batch_size` se introduce el número de imágenes que se va a querer pasar en cada una de las iteraciones de la red neuronal, para este caso, al estar entrenando el modelo con una tarjeta gráfica algo limitada, se decició pasar de dos imágenes en dos imágenes.
+
+  Al terminar una época el entrenamiento, es decir, cada vez que el modelo ha visto y ha sido actualizado con todos los ejemplos de entrenamiento una vez, se genera un checkpoint en la carpeta `checkpoints` con los pesos de la red neuronal en ese punto en específico. Al estar configurado por defecto para que se entrene por 100 épocas, habrá 100 checkpoints al terminar el entrenamiento.
+
+  ![checkpoints](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/checkpoints.png)
