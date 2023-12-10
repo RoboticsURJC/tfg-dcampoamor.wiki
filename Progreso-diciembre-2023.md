@@ -48,3 +48,11 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   Al terminar una época el entrenamiento, es decir, cada vez que el modelo ha visto y ha sido actualizado con todos los ejemplos de entrenamiento una vez, se genera un checkpoint en la carpeta `checkpoints` con los pesos de la red neuronal en ese punto en específico. Al estar configurado por defecto para que se entrene por 100 épocas, habrá 100 checkpoints al terminar el entrenamiento.
 
   ![checkpoints](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/checkpoints.png)
+
+  Con esto, ya tenemos el modelo entrenado para detectar objetos, por lo que lo único que queda por hacer es correr la detección en vídeo con nuestras clases mediante el comando:
+
+  ```
+  python deteccion_video.py --model_def config/yolov3-custom.cfg --checkpoint_model checkpoints/yolov3_ckpt_99.pth --class_path data/custom/classes.names  --weights_path checkpoints/yolov3_ckpt_99.pth  --conf_thres 0.85
+  ```
+
+  En donde se utiliza el último checkpoint generado (yolov3_ckpt_99.pth), el nombre de las clases que va a tener que detectar, y que previamente hemos definido en el archivo `classes.names` , y el "threshold" o umbral, que por defecto se encuentra en 0.85, que se utiliza para decidir si una predicción de objeto es lo suficientemente confiable para ser considerada como una detección válida, y que en este caso se sitúa en el 85%.  
