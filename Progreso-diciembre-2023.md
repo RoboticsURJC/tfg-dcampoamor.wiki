@@ -65,4 +65,12 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Al haber utilizado un dataset de pocas imágenes, es comprensible que en el segundo caso de detección no todas las fresas se lleguen a detectar o que puedan existir fallos de detección y se reconozcan momentáneamente objetos que no son fresas como tales, aunque también hay que tener en cuenta factores como el brillo de la pantalla del móvil en la que se muestran, el reflejo que esta pantalla pueda reflejar o las condiciones de luz de la habitación en las que se lleva a cabo esta prueba.
 
+  Se cambió tanto el grosor del nombre de la clase a detectar como el threshold en OpenCV, ajustando el último argumento en las funciones `cv2.putText()` para que pudieran ser más legibles.
+
+  ![Grosor nombre clase OpenCV](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Grosor%20nombre%20clase%20OpenCV.png)
+
+  ![deteccion_video fresa con foto grosor cambiado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video%20fresa%20con%20foto%20grosor%20cambiado.png)
+
+  
+
  
