@@ -4,9 +4,9 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#detecci%C3%B3n-de-objetos-por-python)
 
-__[SEMANA 32 (11/12/2023-17/12/2023)]()__
+__[SEMANA 32 (11/12/2023-17/12/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#semana-32-11122023-17122023)__
 
-* [Elaboración de la memoria]()
+* [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
 ## Semana 31 (04/12/2023-10/12/2023)
 * ### Detección de objetos por python
