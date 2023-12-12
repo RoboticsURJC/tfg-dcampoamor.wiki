@@ -4,6 +4,10 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#detecci%C3%B3n-de-objetos-por-python)
 
+__[SEMANA 32 (11/12/2023-17/12/2023)]()__
+
+* [Elaboración de la memoria]()
+
 ## Semana 31 (04/12/2023-10/12/2023)
 * ### Detección de objetos por python
 
@@ -71,6 +75,7 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![deteccion_video fresa con foto grosor cambiado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video%20fresa%20con%20foto%20grosor%20cambiado.png)
 
-  
-
+## Semana 32 (11/12/2023-17/12/2023)
+* ### Elaboración de la memoria
+   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
