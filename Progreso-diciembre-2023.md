@@ -6,6 +6,8 @@ __[SEMANA 31 (04/12/2023-10/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 32 (11/12/2023-17/12/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#semana-32-11122023-17122023)__
 
+* [Elaboración de un programa de robot para alinear el robot con un plano]() 
+
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
 ## Semana 31 (04/12/2023-10/12/2023)
@@ -76,6 +78,17 @@ __[SEMANA 32 (11/12/2023-17/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![deteccion_video fresa con foto grosor cambiado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video%20fresa%20con%20foto%20grosor%20cambiado.png)
 
 ## Semana 32 (11/12/2023-17/12/2023)
+* ### Elaboración de un programa de robot para alinear el robot con un plano
+
+  Para poder alinear el robot para que quede paralelo al plano base, o alguna otra configuración de alineación requerida, se debe calcular la posición de destino aplicando las rotaciones deseadas.
+
+  A la hora de editar estas rotaciones, deben estar en el sistema de referencia “RPY”. Para ello se utilizan las funciones rotvec2rpy() y rpy2rotvec() para convertir de un sistema a otro, ya que el robot por defecto utiliza el sistema “vector de rotación”.
+  
+  ![script alinearRobot](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/script%20alinearRobot.jpeg)
+  ![programa alinearRobot](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/programa%20alinearRobot.jpeg)
+
+  La simulación de este programa [Alinear en base.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/Alinear%20en%20base.urp), en el que se utiliza el script [alinearRobot.script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/alinearrobot.script) puede verse en el [Alinear en base.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Alinear%20en%20base.mp4).
+
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
