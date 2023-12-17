@@ -89,6 +89,11 @@ __[SEMANA 32 (11/12/2023-17/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   La simulación de este programa [Alinear en base.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/Alinear%20en%20base.urp), en el que se utiliza el script [alinearRobot.script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/alinearrobot.script) puede verse en el [Alinear en base.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Alinear%20en%20base.mp4).
 
+  Para poder alinear el robot con un plano vertical para poder partir desde ahí a recolectar las fresas se modificaron algunos parámetros del script [alinearRobot.script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/alinearrobot.script) tal y como se muestra en el vídeo [Alinear en plano vertical](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Alinear%20en%20plano%20vertical.mp4).
+
+  ![Robot alineado en plano vertical 1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Robot%20alineado%20en%20plano%20vertical%201.png)
+  ![Robot alineado en plano vertical 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Robot%20alineado%20en%20plano%20vertical%202.png)
+
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
