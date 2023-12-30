@@ -10,9 +10,9 @@ __[SEMANA 32 (11/12/2023-17/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
-__[SEMANA 33 (25/12/2023-31/12/2023)]()__
+__[SEMANA 33 (25/12/2023-31/12/2023)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#semana-33-25122023-31122023)__
 
-* [Entrenamiento del modelo con mayor dataset]()
+* [Entrenamiento del modelo con mayor dataset](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#entrenamiento-del-modelo-con-mayor-dataset)
  
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023#elaboraci%C3%B3n-de-la-memoria)
 
@@ -104,6 +104,22 @@ __[SEMANA 33 (25/12/2023-31/12/2023)]()__
 
 ## Semana 33 (25/12/2023-31/12/2023)
 * ### Entrenamiento del modelo con mayor dataset
+  Se etiquetaron más imágenes hasta llegar a las 1000, para poder llevar a cabo un entrenamiento del modelo mejor, teniendo una mayor precisión en sus detecciones, y de este modo poder evitar que puedan existir fallos de detección y se reconozcan momentáneamente objetos que no son fresas como tales. 
+
+  ![custom images](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/custom%20images.png)
+  ![custom labels](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/custom%20labels.png)
+
+  Se repitieron los pasos para volver a entrenar el modelo con el dataset actual, teniendo en cuenta que al haber etiquetado imágenes nuevas,   obteniendo un error tipo _IndexError: index 0 is out of range_ , lo que indicaba que existía un problema con el archivo **yolov3-custom.cfg**, por lo que se borró y se volvió a repetir crear de la siguiente manera:
+
+  ```
+  bash create_custom_model 1
+  ```
+  Una vez solucionado esto, se ejecutó el siguiente comando en la carpeta `deteccionobj/deteccion-objetos-video`:
+
+  ```
+  python split_train_val.py
+  ```
+  Por lo que los archivos `data/custom/valid2.txt` y `data/custom/train2.txt` que se crearán serán nuevos, correspondiendo al estado actual del dataset, y por tanto teniendo que eliminar los archivos `data/custom/valid.txt` y `data/custom/train.txt` y renombrar los creados de esa misma forma.
 
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
