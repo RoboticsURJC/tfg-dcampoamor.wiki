@@ -101,4 +101,10 @@ __[SEMANA 33 (25/12/2023-31/12/2023)]()__
 
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+
+## Semana 33 (25/12/2023-31/12/2023)
+* ### Entrenamiento del modelo con mayor dataset
+
+* ### Elaboración de la memoria
+   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
