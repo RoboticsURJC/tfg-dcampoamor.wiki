@@ -121,6 +121,9 @@ __[SEMANA 33 (25/12/2023-31/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   Por lo que los archivos `data/custom/valid2.txt` y `data/custom/train2.txt` que se crearán serán nuevos, correspondiendo al estado actual del dataset, y por tanto teniendo que eliminar los archivos `data/custom/valid.txt` y `data/custom/train.txt` y renombrar los creados de esa misma forma.
 
+  Tras este cambio, se llevó a cabo el entrenamiento de manera satisfactoria:
+  ![Fin entrenamiento 1000 imgs](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Fin%20entrenamiento%201000%20imagenes.png)
+
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
