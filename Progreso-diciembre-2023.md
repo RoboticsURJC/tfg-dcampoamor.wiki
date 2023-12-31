@@ -109,7 +109,7 @@ __[SEMANA 33 (25/12/2023-31/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![custom images](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/custom%20images.png)
   ![custom labels](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/custom%20labels.png)
 
-  Se repitieron los pasos para volver a entrenar el modelo con el dataset actual, teniendo en cuenta que al haber etiquetado imágenes nuevas,   obteniendo un error tipo _IndexError: index 0 is out of range_ , lo que indicaba que existía un problema con el archivo **yolov3-custom.cfg**, por lo que se borró y se volvió a repetir crear de la siguiente manera:
+  Se repitieron los pasos para volver a entrenar el modelo con el dataset actual, teniendo en cuenta que al haber etiquetado imágenes nuevas,   obteniendo un error tipo _IndexError: index 0 is out of range_ , lo que indicaba que existía un problema con el archivo **yolov3-custom.cfg**, por lo que se borró y se volvió a crear de la siguiente manera:
 
   ```
   bash create_custom_model 1
