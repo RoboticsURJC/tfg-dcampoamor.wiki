@@ -125,5 +125,5 @@ __[SEMANA 33 (25/12/2023-31/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Fin entrenamiento 1000 imgs](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Fin%20entrenamiento%201000%20imagenes.png)
 
 * ### Elaboración de la memoria
-   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+  De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
  
