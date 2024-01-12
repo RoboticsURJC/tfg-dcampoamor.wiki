@@ -5,9 +5,9 @@ __[SEMANA 34 (01/01/2024-07/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Modificación del código de detección para evitar detecciones duplicadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#modificaci%C3%B3n-del-c%C3%B3digo-de-detecci%C3%B3n-para-evitar-detecciones-duplicadas)
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#elaboraci%C3%B3n-de-la-memoria) 
 
-__[SEMANA 35 (08/01/2024-14/01/2024)]()__
+__[SEMANA 35 (08/01/2024-14/01/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-35-08012024-14012024)__
 
-* [Lectura sobre proyección de imágenes e hipótesis suelo]
+* [Lectura sobre proyección de imágenes e hipótesis suelo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#lectura-sobre-proyecci%C3%B3n-de-im%C3%A1genes-e-hip%C3%B3tesis-suelo)
 
 
 ## Semana 34 (01/01/2024-07/01/2024)
