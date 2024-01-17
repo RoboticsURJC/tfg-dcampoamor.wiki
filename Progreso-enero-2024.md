@@ -38,7 +38,7 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 36 (15/01/2024-21/01/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos
   
-  La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot vision/tree/master/piCamCalibrator). 
+  La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot-vision/tree/master/piCamCalibrator). 
 
 
 
