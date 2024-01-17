@@ -40,6 +40,10 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
   La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot-vision/tree/master/piCamCalibrator). 
 
+  Este programa coge las 20 imagenes de tablero de ajedrez tomadas por la cámara previamente, y que se encuentran en la carpeta "chess_board".    
+En estas imagenes, el algoritmo encuentra las esquinas y finalmente devuelve la matriz de parametros intrinsecos de la cámara en cuestión.
+
+  
 
 
 
