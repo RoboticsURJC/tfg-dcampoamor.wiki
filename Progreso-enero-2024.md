@@ -15,6 +15,7 @@ __[SEMANA 36 (15/01/2024-21/01/2024)]()__
 
 * [Estudio de la velocidad de fotogramas de diferentes cámaras]
 
+
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
   Se utilizó en el código de detección de objetos, el fragmento de código que se elaboró para que las coordenadas centrales de los recuadros de los objetos detectados por el modelo se guardasen en una lista dinámica, con el uso de la lista [data/coco.names](https://github.com/puigalex/deteccion-objetos-video/blob/master/data/coco.names) que recogía los 80 objetos distintos pre entrenados que detecta el modelo [YOLO](https://pjreddie.com/darknet/yolo/)(You Only Look Once) y cuyo desarrollo se recoge en [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python) del [Progreso de noviembre 2023.](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
@@ -33,3 +34,8 @@ __[SEMANA 36 (15/01/2024-21/01/2024)]()__
 ## SEMANA 35 (08/01/2024-14/01/2024)
 * ### Lectura sobre proyección de imágenes e hipótesis suelo
   Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la proyección de un punto en un plano al espacio y sobre la hipótesis suelo.
+
+## SEMANA 36(15/01/2024-21/01/2024)
+* ### Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos
+
+* ### Estudio de la velocidad de fotogramas de diferentes cámaras
