@@ -7,7 +7,7 @@ __[SEMANA 34 (01/01/2024-07/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 35 (08/01/2024-14/01/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-35-08012024-14012024)__
 
-* [Lectura sobre proyección de imágenes e hipótesis suelo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#lectura-sobre-proyecci%C3%B3n-de-im%C3%A1genes-e-hip%C3%B3tesis-suelo)
+* [Lectura sobre proyección y retroproyección de píxeles en imágenes e hipótesis suelo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#lectura-sobre-proyecci%C3%B3n-de-im%C3%A1genes-e-hip%C3%B3tesis-suelo)
 
 __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-3615012024-21012024)__
 
@@ -32,10 +32,15 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 
 ## SEMANA 35 (08/01/2024-14/01/2024)
-* ### Lectura sobre proyección de imágenes e hipótesis suelo
-  Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la proyección de un punto en un plano al espacio y sobre la hipótesis suelo.
+* ### Lectura sobre proyección y retroproyección de píxeles en imágenes e hipótesis suelo
+  Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la retroproyección de puntos 3D a píxeles y sobre la hipótesis suelo.
 
-## SEMANA 36(15/01/2024-21/01/2024)
+## SEMANA 36 (15/01/2024-21/01/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos
+  
+  La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot vision/tree/master/piCamCalibrator). 
+
+
+
 
 * ### Estudio de la velocidad de fotogramas de diferentes cámaras
