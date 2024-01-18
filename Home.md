@@ -17,6 +17,7 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 * [Noviembre 2022](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2022)
 * [Diciembre 2022](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2022)
 * [Enero 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2023)
+* [Enero 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-35-08012024-14012024)
 
 **Réplica y desarrollo de la aplicación y la memoria:** <br>
 
@@ -33,7 +34,9 @@ Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación 
 * [Mayo 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2023)
 * [Junio 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023)
 * [Octubre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023)
-
+* [Noviembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
+* [Diciembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023)
+* [Enero 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024)
 
 ## Tutor
 Julio Vega ([jmvega](https://github.com/jmvega))
