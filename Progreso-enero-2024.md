@@ -33,7 +33,7 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 35 (08/01/2024-14/01/2024)
 * ### Lectura sobre proyección y retroproyección de píxeles en imágenes e hipótesis suelo
-  Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la retroproyección de puntos 3D a píxeles y sobre la hipótesis suelo.
+  Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la retroproyección para estimar la posición tridimensional de puntos en el espacio a partir de sus proyecciones en imágenes bidimensionales y sobre la hipótesis suelo.
 
 ## SEMANA 36 (15/01/2024-21/01/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
