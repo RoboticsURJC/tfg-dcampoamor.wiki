@@ -36,12 +36,13 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Se leyeron los documentos [Open Vision System for Low-Cost Robotics Education.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Open%20Vision%20System%20for%20Low-Cost%20Robotics%20Education.pdf) así como **_Basic human–robot interaction system running on an embedded platform.pdf_** y los primeros capítulos del libro **_Multiple View Geometry in Computer Vision (Second Edition)_** de Richard Hartley y Andrew Zisserman sobre la retroproyección de puntos 3D a píxeles y sobre la hipótesis suelo.
 
 ## SEMANA 36 (15/01/2024-21/01/2024)
-* ### Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos
+* ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
   
   La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot-vision/tree/master/piCamCalibrator). 
 
-  A  pesar de que inicialmente se creó para la calibración la PiCam, este programa coge 20 imágenes de tablero de ajedrez tomadas por cualquier la cámara a calibrar previamente, y que se encuentran en la carpeta "chess_board". En estas imagenes, el algoritmo encuentra las esquinas y finalmente devuelve la matriz de parametros intrinsecos de la cámara. El tablero de ajedrez utilizado es [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf).
-
+  A  pesar de que inicialmente se creó para la calibración la PiCam, este programa coge 20 imágenes de tablero de ajedrez tomadas por la cámara a calibrar previamente mediante el programa [captura_foto.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/captura_foto.py), y que se encuentran en la carpeta "chess_board". En estas imágenes, el algoritmo encuentra las esquinas y finalmente devuelve la matriz de parámetros intrínsecos de la cámara. El tablero de ajedrez utilizado es [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf).
+  
+  
   
  
 
