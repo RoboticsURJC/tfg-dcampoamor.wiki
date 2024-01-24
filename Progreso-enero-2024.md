@@ -15,6 +15,9 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Estudio de la velocidad de fotogramas de diferentes cámaras](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#estudio-de-la-velocidad-de-fotogramas-de-diferentes-c%C3%A1maras)
 
+__[SEMANA 37 (22/01/2024-28/01/2024)]()__
+
+* [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos]
 
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
@@ -41,10 +44,8 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   La matriz K representa los parámetros intrínsecos de la cámara. A pesar de que los parámetros técnicos intrínsecos suele proporcionarlos el fabricante, los valores de K se obtienen con mayor precisión utilizando la herramienta [PiCamCalibrator](https://gitlab.etsit.urjc.es/jmvega/pibot-vision/tree/master/piCamCalibrator). 
 
   A  pesar de que inicialmente se creó para la calibración la PiCam, este programa coge 20 imágenes de tablero de ajedrez tomadas por la cámara a calibrar previamente mediante el programa [captura_foto.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/captura_foto.py), y que se encuentran en la carpeta "chess_board". En estas imágenes, el algoritmo encuentra las esquinas y finalmente devuelve la matriz de parámetros intrínsecos de la cámara. El tablero de ajedrez utilizado es [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf).
-  
-  
-  
  
-
-
 * ### Estudio de la velocidad de fotogramas de diferentes cámaras
+
+## SEMANA 37 (22/01/2024-28/01/2024)
+* ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
