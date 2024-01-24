@@ -15,9 +15,9 @@ __[SEMANA 36 (15/01/2024-21/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Estudio de la velocidad de fotogramas de diferentes cámaras](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#estudio-de-la-velocidad-de-fotogramas-de-diferentes-c%C3%A1maras)
 
-__[SEMANA 37 (22/01/2024-28/01/2024)]()__
+__[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-37-22012024-28012024)__
 
-* [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos]
+* [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024)
 
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
