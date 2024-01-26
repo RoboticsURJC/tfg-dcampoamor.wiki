@@ -45,7 +45,11 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   A  pesar de que inicialmente se creó para la calibración la PiCam, este programa coge 20 imágenes de tablero de ajedrez tomadas por la cámara a calibrar previamente mediante el programa [captura_foto.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/captura_foto.py), y que se encuentran en la carpeta "chess_board". En estas imágenes, el algoritmo encuentra las esquinas y finalmente devuelve la matriz de parámetros intrínsecos de la cámara. El tablero de ajedrez utilizado es [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf).
 
-![captura_foto.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/captura_foto.png)
+  ![captura_foto.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/captura_foto.png)
+
+  Al intentar llevar a cabo la calibración de la cámara, se presentaron varios problemas debido a que el número de imágenes que esperaba recibir el programa no es mayor que 0 (nimages > 0) y probablemente, a que el tamaño y disposición de chess board utilizado para elaborar el programa original y el [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf) no son iguales.
+
+  ![error calibrator](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/error%20PiCamCalibrator.png)
 
 
  
