@@ -55,5 +55,14 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
  
 * ### Estudio de la velocidad de fotogramas de diferentes cámaras
 
+  Para poder evaluar la velocidad de los fotogramas de las diferentes cámaras se elaboró el programa [calculo_fotogramas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calculo_fotogramas.py).
+
 ## SEMANA 37 (22/01/2024-28/01/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
+
+  Debido a los problemas que se dieron al intentar llevar a cabo la calibración con el archivo [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf), se volvió a intentar llevar a cabo la calibración con una plantilla similar a la que se utilizó para el PiCamCalibrator, el [chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf). 
+
+  Para la calibración de la cámara web integrada del propio ordenador, se obtuvieron los siguientes parámetros:
+  ![calibracion laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20laptop.png)
+
+  ![matriz k laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20laptop.png)
