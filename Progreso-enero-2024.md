@@ -55,7 +55,11 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
  
 * ### Estudio de la velocidad de fotogramas de diferentes cámaras
 
-  Para poder evaluar la velocidad de los fotogramas de las diferentes cámaras se elaboró el programa [calculo_fotogramas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calculo_fotogramas.py).
+  Para poder evaluar la velocidad de los fotogramas de las diferentes cámaras se elaboró el programa [calculo_fotogramas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calculo_fotogramas.py), donde se solicitaba al usuario que eligiera una de las dos cámaras conectadas al ordenador (la propia cámara integrada o la cámara web externa) para evaluar esta velocidad.
+
+  ![calculo fotogramas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calculo_fotogramas.png)
+
+  Al tratarse de cámaras de características similares, finalmente se optará por utilizar la cámara web externa, debido a la facilidad de acceso a datos y especificaciones técnicas de la misma.
 
 ## SEMANA 37 (22/01/2024-28/01/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
