@@ -66,3 +66,8 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![calibracion laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20laptop.png)
 
   ![matriz k laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20laptop.png)
+
+  Mientras que para la calibración de la cámara C270 Logitech se obutuvieron los siguientes datos:
+  ![calibracion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20camara.png)
+  
+  ![matriz k camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20camara.png)
