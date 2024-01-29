@@ -63,11 +63,17 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Debido a los problemas que se dieron al intentar llevar a cabo la calibración con el archivo [calibration_target_15mm.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calibration_target_15mm.pdf), se volvió a intentar llevar a cabo la calibración con una plantilla similar a la que se utilizó para el PiCamCalibrator, el [chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf). 
 
   Para la calibración de la cámara web integrada del propio ordenador, se obtuvieron los siguientes parámetros:
+  
   ![calibracion laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20laptop.png)
 
   ![matriz k laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20laptop.png)
 
-  Mientras que para la calibración de la cámara C270 Logitech se obutuvieron los siguientes datos:
+  Mientras que para la calibración de la _**cámara C270 de Logitech**_ , cuyas características son las siguientes:
+ 
+  ![logi C270](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/logi%20C270.png)
+
+  se obutuvieron los siguientes datos:
+  
   ![calibracion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20camara.png)
   
   ![matriz k camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20camara.png)
