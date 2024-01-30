@@ -75,7 +75,7 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Mientras que para la calibración de la _**cámara C270 de Logitech**_ , cuyas características son las siguientes:
  
   |  Resolución máxima   |  Cámara de megapíxeles     | Tipo de enfoque | Campo visual diagonal (dFoV) |
-  | ---------------------| -------------------------- | --------------- | ---------------------------- |
+  | :-------------------:| :------------------------: | :-------------: | :--------------------------: |
   |     720p/30 fps      |             0.9            |    foco fijo    |             55°              |
 
   se obutuvieron los siguientes datos:
