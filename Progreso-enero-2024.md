@@ -78,6 +78,8 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   | :-------------------:| :------------------------: | :-------------: | :--------------------------: |
   |     720p/30 fps      |             0.9            |    foco fijo    |             55°              |
 
+  ![logi C270](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/logi%20C270.png)
+
   se obutuvieron los siguientes datos:
   
   ![calibracion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20camara.png)
