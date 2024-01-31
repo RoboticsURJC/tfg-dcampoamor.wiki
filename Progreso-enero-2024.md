@@ -19,6 +19,10 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024)
 
+__[SEMANA 38 (29/01/2024-04/02/2024)()__
+
+* [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos]
+
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
   Se utilizó en el código de detección de objetos, el fragmento de código que se elaboró para que las coordenadas centrales de los recuadros de los objetos detectados por el modelo se guardasen en una lista dinámica, con el uso de la lista [data/coco.names](https://github.com/puigalex/deteccion-objetos-video/blob/master/data/coco.names) que recogía los 80 objetos distintos pre entrenados que detecta el modelo [YOLO](https://pjreddie.com/darknet/yolo/)(You Only Look Once) y cuyo desarrollo se recoge en [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python) del [Progreso de noviembre 2023.](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
@@ -85,3 +89,9 @@ __[SEMANA 37 (22/01/2024-28/01/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![calibracion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20camara.png)
   
   ![matriz k camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20camara.png)
+
+## SEMANA 38 (29/01/2024-04/02/2024)
+* ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
+
+  Para comprobar si la primera calibración de la cámara C270 de Logitech había sido buena, se llevaron a cabo dos calibraciones más para comprobar los resultados entre sí con diferentes imágenes tomadas con el mismo chess board ([chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf)).
+
