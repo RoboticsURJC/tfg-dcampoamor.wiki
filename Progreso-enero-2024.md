@@ -25,8 +25,6 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Cálculo de Transformaciones de sistemas de coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-transformaciones-de-sistemas-de-coordenadas)
 
-__[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-39-05022024-11022024)__
-
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
   Se utilizó en el código de detección de objetos, el fragmento de código que se elaboró para que las coordenadas centrales de los recuadros de los objetos detectados por el modelo se guardasen en una lista dinámica, con el uso de la lista [data/coco.names](https://github.com/puigalex/deteccion-objetos-video/blob/master/data/coco.names) que recogía los 80 objetos distintos pre entrenados que detecta el modelo [YOLO](https://pjreddie.com/darknet/yolo/)(You Only Look Once) y cuyo desarrollo se recoge en [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python) del [Progreso de noviembre 2023.](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
@@ -122,6 +120,3 @@ __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Una vez definidas todas las matrices y cálculos individuales de las mismas, que pueden encontrarse detalladas en el documento [Transformaciones de sistemas de coordenadas.xlsx](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/docs/Transformaciones%20de%20sistemas%20de%20coordenadas.xlsx), se lleva a cabo la multiplicación.
 
   ![Matriz KRT resultado](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Resultado%20KRT.jpeg)
-
-## SEMANA 39 (05/02/2024-11/02/2024)
-
