@@ -25,7 +25,7 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Cálculo de Transformaciones de sistemas de coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-transformaciones-de-sistemas-de-coordenadas)
 
-__[SEMANA 39 (05/02/2024-11/02/2024)]
+__[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-38-05022024-11022024)__
 
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
@@ -117,5 +117,5 @@ __[SEMANA 39 (05/02/2024-11/02/2024)]
 
   ![Matriz KRT resultado](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Resultado%20KRT.jpeg)
 
-## SEMANA 38 (05/02/2024-11/02/2024)
+## SEMANA 39 (05/02/2024-11/02/2024)
 
