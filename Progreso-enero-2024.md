@@ -93,5 +93,10 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 38 (29/01/2024-04/02/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
 
-  Para comprobar si la primera calibración de la cámara C270 de Logitech había sido buena, se llevaron a cabo dos calibraciones más para comprobar los resultados entre sí con diferentes imágenes tomadas con el mismo chess board ([chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf)).
+  Para comprobar si la primera calibración de la cámara C270 de Logitech había sido buena, se llevaron a cabo diez calibraciones más para comprobar los resultados entre sí con diferentes imágenes tomadas con el mismo chess board ([chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf)).
+
+  Una vez obtenidos los resultados de estas calibraciones, se calculó la media de las mediciones similares, despreciando la calibración que se consideraba un pico espúreo, y obteniendo finalmente la matriz K de parámetros intrínsecos de la propia cámara.
+
+
+  
 
