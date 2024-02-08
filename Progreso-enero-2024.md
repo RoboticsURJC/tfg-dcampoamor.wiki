@@ -106,7 +106,7 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Cálculo de Transformaciones de sistemas de coordenadas
   Junto con las matrices de Rotación R y la matriz de Traslación T de la cámara, se realizó el cálculo de la transformación del sistema de coordenadas que viene definido por la multiplicación de las tres matrices K*R*T.
 
-  Para poder llevar a cabo este cálculo, se instaló la cámara en un trípode, situado a 33cm de [altura]((https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Altura%20tr%C3%ADpode.jpeg) del plano suelo, y con una inclinación de la cámara de 29º, cuya medición se corroboró con la aplicación de [ERGONAUTAS RULER - Medición de ángulos en fotografías y vídeos](https://www.ergonautas.upv.es/herramientas/ruler/ruler.php) de la Universidad Politécnica de Valencia.
+  Para poder llevar a cabo este cálculo, se instaló la cámara en un trípode, situado a 33cm de [altura](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Altura%20tr%C3%ADpode.jpeg) del plano suelo, y con una inclinación de la cámara de 29º, cuya medición se corroboró con la aplicación de [ERGONAUTAS RULER - Medición de ángulos en fotografías y vídeos](https://www.ergonautas.upv.es/herramientas/ruler/ruler.php) de la Universidad Politécnica de Valencia.
 
   ![ERGONAUTAS](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/ERGONAUTAS%20Medicion%20angulo.png)
 
