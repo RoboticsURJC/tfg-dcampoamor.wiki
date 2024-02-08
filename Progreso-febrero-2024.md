@@ -1,0 +1,41 @@
+![Progreso febrero 2024](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Febrero%202024.png)
+
+__[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-38-29012024-04022024)__
+
+* [Cálculo de parámetros intrínsecos a la cámara utlizada para la detección de objetos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-par%C3%A1metros-intr%C3%ADnsecos-a-la-c%C3%A1mara-utilizada-para-la-detecci%C3%B3n-de-objetos-2)
+
+* [Cálculo de Transformaciones de sistemas de coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-transformaciones-de-sistemas-de-coordenadas)
+
+__[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#semana-39-05022024-11022024)__
+
+
+## SEMANA 38 (29/01/2024-04/02/2024)
+* ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
+
+  Para comprobar si la primera calibración de la cámara C270 de Logitech había sido buena, se llevaron a cabo diez calibraciones más para comprobar los resultados entre sí con diferentes imágenes tomadas con el mismo chess board ([chess_board_7x10.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/chess_board_7x10.pdf)).
+
+  Una vez obtenidos los resultados de estas calibraciones, se calculó la media de las mediciones similares, despreciando la calibración que se consideraba un pico espúreo, y obteniendo finalmente la matriz K de parámetros intrínsecos de la cámara.
+
+  ![Matriz K de parámetros intrínsecos](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20de%20parametros%20intrinsecos.jpeg)
+
+  ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
+
+* ### Cálculo de Transformaciones de sistemas de coordenadas
+  Junto con las matrices de Rotación R y la matriz de Traslación T de la cámara, se realizó el cálculo de la transformación del sistema de coordenadas que viene definido por la multiplicación de las tres matrices.
+
+  Para poder llevar a cabo este cálculo, se instaló la cámara en un trípode, situado a 33cm de [altura](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Altura%20tr%C3%ADpode.jpeg) del plano suelo, y con una inclinación de la cámara de 29º, cuya medición se corroboró con la aplicación de [ERGONAUTAS RULER - Medición de ángulos en fotografías y vídeos](https://www.ergonautas.upv.es/herramientas/ruler/ruler.php) de la Universidad Politécnica de Valencia.
+
+  ![ERGONAUTAS](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/ERGONAUTAS%20Medicion%20angulo.png)
+
+  Para el cálculo de la matriz de rotación, se utilizó la matriz relativa al giro en el eje Y, puesto que se presupone la mesa sobre la que está apoyado el trípode el plano suelo, y por tanto, la altura a la que se encuentra la cámara se considera el eje Z del mismo, siendo utilizado este dato para la matriz de traslación, en la que forzaremos que únicamente tenga valores en esta componente para simplificar estas pruebas.
+
+  ![Rotacion eje Y](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Rotacion%20eje%20Y.png)
+
+  ![Matriz R](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20R%20resultado.jpeg)
+  ![Matriz T](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20T%20resultado.jpeg)
+
+  Una vez definidas todas las matrices y cálculos individuales de las mismas, que pueden encontrarse detalladas en el documento [Transformaciones de sistemas de coordenadas.xlsx](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/docs/Transformaciones%20de%20sistemas%20de%20coordenadas.xlsx), se lleva a cabo la multiplicación.
+
+  ![Matriz KRT resultado](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Resultado%20KRT.jpeg)
+
+## SEMANA 39 (05/02/2024-11/02/2024)
