@@ -25,6 +25,8 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Cálculo de Transformaciones de sistemas de coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-transformaciones-de-sistemas-de-coordenadas)
 
+__[SEMANA 39 (05/02/2024-11/02/2024)]
+
 ## Semana 34 (01/01/2024-07/01/2024)
 * ### Modificación del código de detección para evitar detecciones duplicadas
   Se utilizó en el código de detección de objetos, el fragmento de código que se elaboró para que las coordenadas centrales de los recuadros de los objetos detectados por el modelo se guardasen en una lista dinámica, con el uso de la lista [data/coco.names](https://github.com/puigalex/deteccion-objetos-video/blob/master/data/coco.names) que recogía los 80 objetos distintos pre entrenados que detecta el modelo [YOLO](https://pjreddie.com/darknet/yolo/)(You Only Look Once) y cuyo desarrollo se recoge en [Variaciones en programa para la detección de objetos por python](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023#variaciones-en-programa-para-la-detecci%C3%B3n-de-objetos-por-python) del [Progreso de noviembre 2023.](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
@@ -104,12 +106,16 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
 
 * ### Cálculo de Transformaciones de sistemas de coordenadas
-  Junto con las matrices de Rotación R y la matriz de Traslación T de la cámara, se realizó el cálculo de la transformación del sistema de coordenadas que viene definido por la multiplicación de las tres matrices K*R*T.
+  Junto con las matrices de Rotación R y la matriz de Traslación T de la cámara, se realizó el cálculo de la transformación del sistema de coordenadas que viene definido por la multiplicación de las tres matrices.
 
   Para poder llevar a cabo este cálculo, se instaló la cámara en un trípode, situado a 33cm de [altura](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Altura%20tr%C3%ADpode.jpeg) del plano suelo, y con una inclinación de la cámara de 29º, cuya medición se corroboró con la aplicación de [ERGONAUTAS RULER - Medición de ángulos en fotografías y vídeos](https://www.ergonautas.upv.es/herramientas/ruler/ruler.php) de la Universidad Politécnica de Valencia.
 
   ![ERGONAUTAS](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/ERGONAUTAS%20Medicion%20angulo.png)
 
+  ![Matriz R](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20R%20resultado.jpeg)
+  ![Matriz T](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20T%20resultado.jpeg)
 
+  ![Matriz KRT resultado](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Resultado%20KRT.jpeg)
 
+## SEMANA 38 (05/02/2024-11/02/2024)
 
