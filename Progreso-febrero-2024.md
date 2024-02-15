@@ -8,9 +8,9 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-39-05022024-11022024)__
 
-* [Pruebas de distancia del centroide de un punto]
+* [Pruebas de distancia del centroide de un punto](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#pruebas-de-distancia-del-centroide-de-un-punto)
 
-__[SEMANA 40 (12/02/2024-18/02/2024)]()__
+__[SEMANA 40 (12/02/2024-18/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-40-12022024-18022024)__
 
 
 
@@ -46,5 +46,19 @@ __[SEMANA 40 (12/02/2024-18/02/2024)]()__
 ## SEMANA 39 (05/02/2024-11/02/2024)
 * ### Pruebas de distancia del centroide de un punto
 
+  Para llevar a la práctica los cálculos de las transformaciones de sistemas de coordenadas se realizó un programa [pos_centroide.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/pos_centroide.py) en python que utiliza OpenCV con un filtro de color para calcular el centroide de un punto que se vea a través de la cámara web Logitech C270 conectada por USB al ordenador, y que devuelva el resultado en pixeles, para posteriormente poder pasarlo a ópticas y finalmente de 2D a 3D proyectando el punto y mostrando las coordenadas X,Y,Z.
+
+  Durante la elaboración de este programa, se obtuvieron varios errores de programación como los siguientes:
+
+  ![NameError focal_length is not defined](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20focal_length%20is%20not%20defined.png)
+  ![ValueError: all the put array dimensions for the concatenation axis must match exactly](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ValueError%3A%20all%20the%20input%20array%20dimensions%20for%20the%20concatenation%20axis%20must%20match%20exactly.png)
+
+  Consiguiendo finalmente que por pantalla se mostrasen las coordenadas y el centroide del punto detectado después de aplicar el filtro de color, que en esta primera prueba es la parte verde fosforita del logo de NVIDIA GEFORCE GTX del propio ordenador.
+
+  ![Prueba pos_centroide](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20pos_centroide.png)
+
+  Mientras que en la terminal se mostraban las coordenadas ópticas y 3D de este centroide.
+
+  ![Pruebas distancias pos_centroide](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20distancias%20pos_centroide.png)
 
 ## SEMANA 40 (12/02/2024-18/02/2024)
