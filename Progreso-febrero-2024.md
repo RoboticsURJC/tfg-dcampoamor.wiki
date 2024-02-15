@@ -8,6 +8,11 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-39-05022024-11022024)__
 
+* [Pruebas de distancia del centroide de un punto]
+
+__[SEMANA 40 (12/02/2024-18/02/2024)]()__
+
+
 
 ## SEMANA 38 (29/01/2024-04/02/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
@@ -39,3 +44,7 @@ __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Matriz KRT resultado](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Resultado%20KRT.jpeg)
 
 ## SEMANA 39 (05/02/2024-11/02/2024)
+* ### Pruebas de distancia del centroide de un punto
+
+
+## SEMANA 40 (12/02/2024-18/02/2024)
