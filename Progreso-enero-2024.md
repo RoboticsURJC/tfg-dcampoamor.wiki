@@ -63,7 +63,7 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para poder evaluar la velocidad de los fotogramas de las diferentes cámaras se elaboró el programa [calculo_fotogramas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/calculo_fotogramas.py), donde se solicitaba al usuario que eligiera una de las dos cámaras conectadas al ordenador (la propia cámara integrada o la cámara web externa) para evaluar esta velocidad.
 
-  ![calculo fotogramas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calculo_fotogramas.png)
+  ![calculo fotogramas](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/calculo_fotogramas.png)
 
   Al tratarse de cámaras de características similares, finalmente se optará por utilizar la cámara web externa, debido a la facilidad de acceso a datos y especificaciones técnicas de la misma.
 
@@ -74,9 +74,9 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para la calibración de la cámara web integrada del propio ordenador, se obtuvieron los siguientes parámetros:
   
-  ![calibracion laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20laptop.png)
+  ![calibracion laptop](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/calibracion%20laptop.png)
 
-  ![matriz k laptop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20laptop.png)
+  ![matriz k laptop](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/matriz%20K%20laptop.png)
 
   Mientras que para la calibración de la _**cámara C270 de Logitech**_ , cuyas características son las siguientes:
  
@@ -86,11 +86,11 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![logi C270](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/logi%20C270.png)
 
-  se obutuvieron los siguientes datos:
+  se obtuvieron los siguientes datos:
   
-  ![calibracion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/calibracion%20camara.png)
+  ![calibracion camara](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/calibracion%20camara.png)
   
-  ![matriz k camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/matriz%20K%20camara.png)
+  ![matriz k camara](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/matriz%20K%20camara.png)
 
 ## SEMANA 38 (29/01/2024-04/02/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
