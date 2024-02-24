@@ -12,7 +12,7 @@ __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-40-12022024-18022024)__
 
-* [Pruebas de distancia del centroide de un punto]
+* [Pruebas de distancia del centroide de un punto](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#pruebas-de-distancia-del-centroide-de-un-punto-1)
 
 
 ## SEMANA 38 (29/01/2024-04/02/2024)
