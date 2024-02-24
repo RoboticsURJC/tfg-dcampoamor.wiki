@@ -6,8 +6,6 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Cálculo de Transformaciones de sistemas de coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2024#c%C3%A1lculo-de-transformaciones-de-sistemas-de-coordenadas)
 
-  De los resultados obtenidos se puede deducir que en alguna parte del código o bien se están realizando mal los cálculos, o falta algún factor a tener en cuenta, ya que no solo no se asemejan las coordenadas reales y las obtenidas, si no que no guardan relación las diferencias entre las propias coordenadas obtenidas tras realizar modificaciones y cambios de posición del post-it.
-
 __[SEMANA 39 (05/02/2024-11/02/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-39-05022024-11022024)__
 
 * [Pruebas de distancia del centroide de un punto](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#pruebas-de-distancia-del-centroide-de-un-punto)
@@ -77,4 +75,5 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Pruebas coordenadas](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Pruebas%20coordenadas%20puntos.jpeg)
   
+    De los resultados obtenidos se puede deducir que en alguna parte del código o bien se están realizando mal los cálculos, o falta algún factor a tener en cuenta, ya que no solo no se asemejan las coordenadas reales y las obtenidas, si no que no guardan relación las diferencias entre las propias coordenadas obtenidas tras realizar modificaciones y cambios de posición del post-it.
   
