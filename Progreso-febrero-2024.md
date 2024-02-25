@@ -69,8 +69,9 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para estas pruebas se ejecutó el programa con el cuadrado a una distancia de 30 cm del foco de la lente, para calcular únicamente la distancia obtenida en el eje X (sabiendo que la cámara se encuentra a 22,5 cm en el eje Z de manera fija), y posteriormente se repitió el proceso de igual manera moviendo el post-it 5cm de manera superior, inferior, hacia la derecha y hacia la izquierda de la posición inicial para estudiar los resultados y poder estudiar el acierto del programa  y si fueran necesarios posibles cambios en este para que concordasen los resultados obtenidos con las coordenadas reales.
 
-  ![Prueba cartulina](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20cartulina.jpeg)
   ![Punto inicial](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Punto%20inicial%2030cm.png)
+
+  Tanto la [disposición del área de trabajo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20cartulina.jpeg) como estos primeros resultados obtenidos por el programa al mover el punto de la posición inicial hacia [arriba](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Punto%20arriba%205cm.png), [abajo](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Punto%20abajo%205%20cm.png), hacia la [derecha](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Punto%20derecha%205%20cm.png) y la [izquierda](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Punto%20izquierda%205%20cm.png) pueden encontrarse en el repo. 
 
   Una vez realizadas estas pruebas se obtuvieron los siguientes resultados:
 
