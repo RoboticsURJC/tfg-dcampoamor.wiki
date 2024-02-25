@@ -60,7 +60,7 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Mientras que en la terminal se mostraban las coordenadas ópticas y 3D de este centroide.
 
-  ![Pruebas distancias pos_centroide](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20distancias%20pos_centroide.png)
+  ![Pruebas distancias pos_centroide](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Pruebas%20distancias%20pos_centroide.png)
 
 ## SEMANA 40 (12/02/2024-18/02/2024)
 * ### Pruebas de distancia del centroide de un punto
