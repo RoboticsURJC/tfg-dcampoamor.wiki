@@ -75,7 +75,7 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Una vez realizadas estas pruebas se obtuvieron los siguientes resultados:
 
-  ![Pruebas coordenadas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20coordenadas%20puntos.png)
+  ![Pruebas coordenadas](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Pruebas%20coordenadas%20puntos.png)
   
     De los resultados obtenidos se puede deducir que en alguna parte del código o bien se están realizando mal los cálculos, o falta algún factor a tener en cuenta, ya que no solo no se asemejan las coordenadas reales y las obtenidas, si no que no guardan relación las diferencias entre las propias coordenadas obtenidas tras realizar modificaciones y cambios de posición del post-it.
   
