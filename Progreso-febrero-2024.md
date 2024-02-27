@@ -16,9 +16,9 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificación de la función para convertir píxeles a unidades ópticas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#modificaci%C3%B3n-de-la-funci%C3%B3n-para-convertir-p%C3%ADxeles-a-unidades-%C3%B3pticas)
 
-__[SEMANA 41 (26/02/2024-03/03/2024)]()__
+__[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#semana-41-26022024-03032024)__
 
-* [Modificación de la función para convertir píxeles a unidades ópticas]
+* [Modificación de la función para convertir píxeles a unidades ópticas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#modificaci%C3%B3n-de-la-funci%C3%B3n-para-convertir-p%C3%ADxeles-a-unidades-%C3%B3pticas-1)
 
 
 ## SEMANA 38 (29/01/2024-04/02/2024)
@@ -88,7 +88,7 @@ __[SEMANA 41 (26/02/2024-03/03/2024)]()__
 * ### Modificación de la función para convertir píxeles a unidades ópticas
   Debido a los resultados anteriores, se empezó por revisar la primera parte del programa [pos_centroide.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/pos_centroide.py), por lo que se realizaron pruebas para modificar la función que convierte las coordenadas en píxeles en unidades ópticas. 
 
-  Para ello, en un programa nuevo, se empezó por probar la traslación en matrices. Conociendo que la resolución de las imágenes capturadas por la cámara son de 640x480 píxeles, y que en píxeles el origen de la matriz es la posición [0,0] situada en la parte superior izquierda de dicha matriz, mientras que el origen para las coordenadas ópticas se encuentran normalmente en el centro del plano, se elaboró el programa [traslacion_matriz.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/traslacion_matriz.py) cuyo código abre la cámara y muestraen pantalla dos puntos en diferentes colores para representar el origen de la matriz original y el punto original, así como el origen de la matriz trasladada y el punto trasladado, siendo los puntos "originales" las coordenadas en píxeles y los puntos "trasladados" las coordenadas ópticas habiendo sido trasladadas.
+  Para ello, en un programa nuevo, se empezó por probar la traslación en matrices. Conociendo que la resolución de las imágenes capturadas por la cámara son de 640x480 píxeles, y que en píxeles el origen de la matriz es la posición [0,0] situada en la parte superior izquierda de dicha matriz, mientras que el origen para las coordenadas ópticas se encuentran normalmente en el centro del plano, se elaboró el programa [traslacion_matriz.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/traslacion_matriz.py) cuyo código abre la cámara y muestra en pantalla dos puntos en diferentes colores para representar el origen de la matriz original y el punto original, así como el origen de la matriz trasladada y el punto trasladado, siendo los puntos "originales" las coordenadas en píxeles y los puntos "trasladados" las coordenadas ópticas habiendo sido trasladadas.
 
   ![traslacion matriz](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/traslacion_matriz.png)
 
