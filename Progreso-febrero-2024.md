@@ -98,3 +98,5 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 41 (26/02/2024-03/03/2024)
 
 * ### Modificación de la función para convertir píxeles a unidades ópticas
+  Debido a que el programa no contemplaba casos específicos como cuando ese punto se encuentre en los bordes laterales derechos de la matriz de píxeles, se intentó poder obtener un caso general que incluyese estos supuestos. 
+  
