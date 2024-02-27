@@ -16,6 +16,10 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificación de la función para convertir píxeles a unidades ópticas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#modificaci%C3%B3n-de-la-funci%C3%B3n-para-convertir-p%C3%ADxeles-a-unidades-%C3%B3pticas)
 
+__[SEMANA 41 (26/02/2024-03/03/2024)]()__
+
+* [Modificación de la función para convertir píxeles a unidades ópticas]
+
 
 ## SEMANA 38 (29/01/2024-04/02/2024)
 * ### Cálculo de parámetros intrínsecos a la cámara utilizada para la detección de objetos
@@ -89,3 +93,8 @@ __[SEMANA 40 (19/02/2024-25/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![traslacion matriz](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/traslacion_matriz.png)
 
   Siendo el punto rojo el origen en píxeles, el verde un punto aleatorio en píxeles también, mientras que el punto azul y el amarillo son el origen en ópticas y el punto trasladado respectivamente. 
+
+
+## SEMANA 41 (26/02/2024-03/03/2024)
+
+* ### Modificación de la función para convertir píxeles a unidades ópticas
