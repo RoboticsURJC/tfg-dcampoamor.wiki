@@ -111,4 +111,19 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Todo esto no implica que si el punto original está siendo percibido por la cámara y queremos obtener sus coordenadas ópticas utilizando la traslación, el punto trasladado también estaría dentro del campo de visión de la cámara. En este caso, la traslación solo afecta las coordenadas del punto en el espacio, pero no lo sacaría del campo de visión de la cámara.
 
   Cuando aplicamos la traslación a un punto dentro de la matriz de píxeles, las coordenadas resultantes estarán en el sistema de coordenadas trasladado, pero aún estarán dentro del campo de visión de la cámara. La traslación no hace que el punto trasladado quede fuera del campo de visión, siempre y cuando el punto original esté dentro de la matriz de píxeles que la cámara está capturando.
-  
+
+  ```
+  Función para convertir de píxeles a unidades ópticas
+  def pixel2optical(pixel_x, pixel_y, resolution=(640, 480)):
+   
+    Desplazar el origen al centro del recuadro de 640x480
+    centered_x = resolution[0] // 2
+    centered_y = resolution[1] // 2
+
+    Convertir píxeles a unidades ópticas
+    optic_x = resolution[0] - centered_x
+    optic_y = resolution[1] - centered_y 
+
+    return optic_x, optic_y
+```
+ 
