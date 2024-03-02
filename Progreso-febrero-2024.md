@@ -112,6 +112,8 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Cuando aplicamos la traslación a un punto dentro de la matriz de píxeles, las coordenadas resultantes estarán en el sistema de coordenadas trasladado, pero aún estarán dentro del campo de visión de la cámara. La traslación no hace que el punto trasladado quede fuera del campo de visión, siempre y cuando el punto original esté dentro de la matriz de píxeles que la cámara está capturando.
 
+  Con todo esto, se modificó la función **pixel2optical**:
+
   ```
   Función para convertir de píxeles a unidades ópticas
   def pixel2optical(pixel_x, pixel_y, resolution=(640, 480)):
@@ -125,5 +127,6 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
     optic_y = resolution[1] - centered_y 
 
     return optic_x, optic_y
-```
+  ```
  
+  
