@@ -100,3 +100,13 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Modificación de la función para convertir píxeles a unidades ópticas
   Debido a que el programa no contemplaba casos específicos como cuando ese punto se encuentre en los bordes laterales derechos de la matriz de píxeles, se intentó poder obtener un caso general que incluyese estos supuestos. 
   
+  Se intentó replicar este caso, obteniendo de manera gráfica lo siguiente:
+
+  ![Matriz con ptos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Matriz%20con%20puntos.png)
+
+  En este caso, cuando el punto original (punto en coordenadas de píxeles) está en el borde lateral derecho de la matriz, el punto en coordenadas ópticas se trasladará al mismo punto en la matriz de coordenadas ópticas. Esto se debe a que el punto original ya se encuentra en la posición más alejada del origen en la dirección horizontal, por lo que al aplicar la traslación, el punto trasladado coincidirá con el original en la matriz trasladada de manera visual.
+
+  Es decir, cuando el punto en coordenadas de píxeles está en el borde lateral derecho de la matriz, la traslación no tiene ningún efecto sobre su posición en la matriz trasladada de coordenadas ópticas de manera visual. El punto trasladado seguirá estando en la misma posición que el punto original.
+
+  Esto mismo ocurre cuando el punto original se encuentra en el borde superior derecho, a lo largo del borde inferior de la matriz o en cualquiera de las esquinas inferiores (inferior izquierda o inferior derecha), el punto trasladado coincidirá con el original en la matriz trasladada de manera visual.
+  
