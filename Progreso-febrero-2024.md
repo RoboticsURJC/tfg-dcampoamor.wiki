@@ -123,10 +123,13 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
     centered_y = resolution[1] // 2
 
     Convertir píxeles a unidades ópticas
-    optic_x = resolution[0] - centered_x
-    optic_y = resolution[1] - centered_y 
+    optic_x = pixel_x - centered_x
+    optic_y = centered_y - pixel_y  # Invertir el eje y para que aumente hacia arriba
 
     return optic_x, optic_y
   ```
- 
+   
+  Tras este cambio, se volvió a ejecutar el programa, viendo que las coordenadas ópticas en relación a los píxeles guardaban mejor la relación, y podían tener mayor sentido que los resultados obtenidos anteriormente, mientras que las coordenadas en 3D, es decir, en sistema cartesiano, seguían sin guardar relación ninguna con las medidas reales.
+
+  ![Modificacion pixel2optical](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Modificacion%20funcion%20para%20convertir%20pixel2optical.jpeg)
   
