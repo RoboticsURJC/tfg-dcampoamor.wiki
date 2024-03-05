@@ -4,7 +4,7 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificación de la función para convertir píxeles a unidades ópticas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2024#modificaci%C3%B3n-de-la-funci%C3%B3n-para-convertir-p%C3%ADxeles-a-unidades-%C3%B3pticas-1)
 
-__[SEMANA 42 (04/03/2024-10/03/2024)]()
+__[SEMANA 42 (04/03/2024-10/03/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#semana-42-04032024-10032024)__
 
 
 ## SEMANA 41 (26/02/2024-03/03/2024)
