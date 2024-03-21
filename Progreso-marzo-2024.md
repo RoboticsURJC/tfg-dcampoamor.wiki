@@ -48,5 +48,5 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 42 (18/03/2024-24/03/2024)
 
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
-
+  Ya que 
     
