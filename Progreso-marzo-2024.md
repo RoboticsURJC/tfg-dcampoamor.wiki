@@ -59,5 +59,6 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   |     **2Dto3D.py**       | Este script verifica los parámetros obtenidos mediante la calibración de la cámara.                  |
   |   **get3Dpoint.py**     | Este script retroproyecta las coordenadas de la imagen al sistema de coordenadas del mundo real mediante el método especificado en el documento.|
 
+  Debido a que nosotros ya habíamos calibrado la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py) y que vamos a utilizar en lugar de imágenes, vídeo en vivo, nos centraremos más en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py). 
   
     
