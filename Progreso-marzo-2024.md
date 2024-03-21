@@ -61,4 +61,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Debido a que nosotros ya habíamos calibrado la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py) y que vamos a utilizar en lugar de imágenes, vídeo en vivo, nos centraremos más en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py). 
   
+  En el primer paso, se definen los parámetros extrínsecos de la cámara en las matrices R,T y los parámetros intrínsecos de la cámara de la matriz K obtenidos de la calibración de la misma. Mientras que en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se obtienen estos valores de un archivo .yaml que guarda estos datos y otros de la cámara utilizada, nosotros podremos utilizar nuestros datos obtenidos de la calibración directamente.
+
+  
     
