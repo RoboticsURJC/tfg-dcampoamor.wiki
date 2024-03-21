@@ -83,7 +83,7 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Pruebas coordenadas](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Pruebas%20coordenadas%20puntos.png)
   
-  De los resultados obtenidos se puede deducir que en alguna parte del código o bien se están realizando mal los cálculos, o falta algún factor a tener en cuenta, ya que no solo no se asemejan las coordenadas reales y las obtenidas, si no que no guardan relación las diferencias entre las propias coordenadas obtenidas tras realizar modificaciones y cambios de posición del post-it.
+  De los resultados obtenidos se puede deducir que en alguna parte del código o bien se están realizando mal los cálculos, o falta algún factor a tener en cuenta, ya que no se asemejan las coordenadas reales y las obtenidas, sin embargo, se puede observar que aún así, los resultados obtenidos guardan cierta relación tras realizar modificaciones y cambios de posición del post-it.
 
 * ### Modificación de la función para convertir píxeles a unidades ópticas
   Debido a los resultados anteriores, se empezó por revisar la primera parte del programa [pos_centroide.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/pos_centroide.py), por lo que se realizaron pruebas para modificar la función que convierte las coordenadas en píxeles en unidades ópticas. 
