@@ -5,7 +5,7 @@ __[SEMANA 41 (26/02/2024-03/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Modificación de la función para convertir píxeles a unidades ópticas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#modificaci%C3%B3n-de-la-funci%C3%B3n-para-convertir-p%C3%ADxeles-a-unidades-%C3%B3pticas)
 
 __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#semana-42-04032024-10032024)__
-* [Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica]
+* [Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#pruebas-con-programas-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica)
 
 ## SEMANA 41 (26/02/2024-03/03/2024)
 
