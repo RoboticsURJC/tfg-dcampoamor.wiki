@@ -77,7 +77,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
 
-  Una vez comprobado el archivo de calibración de la cámara del repositorio, nos fijamremos en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py), que encontraremos con el nombre [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/getRealCoords.py) en el repositorio actualizado.
+  Una vez comprobado el archivo de calibración de la cámara del repositorio, nos fijaremos en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py), que encontraremos con el nombre [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/getRealCoords.py) en el repositorio actualizado.
   
   En [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se pueden diferenciar varios pasos. En el primero, se obtienen estos valores intrínsecos (matriz K) de la cámara de la calibración llevada a cabo, al igual que los extrínsecos (matrices R y T) de un archivo .yaml que guarda estos datos y otros de la cámara utilizada.
 
@@ -88,4 +88,12 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Esto es debido al fragmento en el código del script [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) siguiente:
 
   ![saving calibration](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/saving%20calibration.png)
+ 
+  Con todo esto, al utilizar una serie de puntos de prueba que mediante el script implantamos de manera directa, y fijando la coordenada Z a 50 cm (distancia a la que suponemos que se encuentra la cámara del suelo), obtenemos los siguientes resultados:
+
+  ![Puntos prueba script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Puntos%20prueba%20script.png)
+
+  ![Resultados ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20calibrateCamera.png)
+
+  
     
