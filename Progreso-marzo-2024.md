@@ -50,7 +50,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
   Debido a las dificultades encontradas a la hora de elaborar un programa genérico capaz de convertir los puntos obtenidos en píxeles por la cámara web en tiempo real para poder pasarlos a coordenadas homogéneas, habiendo calculado la coordenada del centro de proyección en el sistema de coordenadas del mundo real para poder utilizarlo en el cálculo de la coordenada del punto (coordenadas x,y,z) en el sistema de coordenadas del mundo real mediante el uso de ecuaciones matemáticas y la hipótesis suelo (Z=0), se utilizó el repositorio [Camera-Calibration-and-Backprojection](https://github.com/bimalka98/Camera-Calibration-and-Backprojection/tree/M-CAIT-2013) como guía para poder obtener esta conversión de coordenadas.
 
-  Este repositorio en lugar de obtener los puntos de los cuales habrá que calcular sus coordenadas en el mundo real, directamente de la cámara en vivo, los calcula a partir de imágenes obtenidas previamente por esta. Los programa de los que consta dicho repositorio son siguientes:
+  Este repositorio en lugar de obtener los puntos de los cuales habrá que calcular sus coordenadas en el mundo real, directamente de la cámara en vivo, los calcula a partir de imágenes obtenidas previamente por esta. SIn embargo, se trata de un repositorio desactualizado, por lo que los programa de los que consta dicho reposito, y que se detallan a continuación se encontrarán actualizados en la rama **main** de [Camera-Calibration-and-Backprojection](https://github.com/bimalka98/Camera-Calibration-and-Backprojection):
  
   |      **Script**         |                                         **Descripción**                                              |
   | ------------------------| ---------------------------------------------------------------------------------------------------- |
@@ -58,6 +58,8 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   | **calibrateCamera.py**  | Este script calibra la cámara y guarda los parámetros de calibración en el archivo yaml especificado.|
   |     **2Dto3D.py**       | Este script verifica los parámetros obtenidos mediante la calibración de la cámara.                  |
   |   **get3Dpoint.py**     | Este script retroproyecta las coordenadas de la imagen al sistema de coordenadas del mundo real mediante el método especificado en el documento.|
+
+  
 
   Debido a que nosotros ya habíamos calibrado la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py) y que vamos a utilizar en lugar de imágenes, vídeo en vivo, nos centraremos más en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py). 
   
