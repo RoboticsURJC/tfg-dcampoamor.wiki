@@ -66,8 +66,15 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Debido a que ya se tenía calibrada la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py), llevamos a cabo de nuevo la calibración de esta con el programa del repositorio [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) para comparar resultados.
 
+  ![calibrateCamera](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/calibrateCamera.png)
+ 
+  Tras la calibración de la cámara se obtuvieron los siguientes resultados:
 
+  ![Resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20calibrateCamera.png)
 
+  Siendo similares a la media obtenida de las mediciones que se realizaron anteriormente con [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py).
+
+  ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
 
 
  script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py). 
