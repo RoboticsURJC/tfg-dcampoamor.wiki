@@ -50,7 +50,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
   Debido a las dificultades encontradas a la hora de elaborar un programa genérico capaz de convertir los puntos obtenidos en píxeles por la cámara web en tiempo real para poder pasarlos a coordenadas homogéneas, habiendo calculado la coordenada del centro de proyección en el sistema de coordenadas del mundo real para poder utilizarlo en el cálculo de la coordenada del punto (coordenadas x,y,z) en el sistema de coordenadas del mundo real mediante el uso de ecuaciones matemáticas y la hipótesis suelo (Z=0), se utilizó el repositorio [Camera-Calibration-and-Backprojection](https://github.com/bimalka98/Camera-Calibration-and-Backprojection/tree/M-CAIT-2013) como guía para poder obtener esta conversión de coordenadas.
 
-  Este repositorio en lugar de obtener los puntos de los cuales habrá que calcular sus coordenadas en el mundo real, directamente de la cámara en vivo, los calcula a partir de imágenes obtenidas previamente por esta. SIn embargo, se trata de un repositorio desactualizado, por lo que los programa de los que consta dicho reposito, y que se detallan a continuación se encontrarán actualizados en la rama **main** de [Camera-Calibration-and-Backprojection](https://github.com/bimalka98/Camera-Calibration-and-Backprojection):
+  Este repositorio en lugar de obtener los puntos de los cuales habrá que calcular sus coordenadas en el mundo real, directamente de la cámara en vivo, los calcula a partir de imágenes obtenidas previamente por esta. Sin embargo, se trata de un repositorio desactualizado, por lo que los programa de los que consta dicho repositorio, y que se detallan a continuación se encontrarán actualizados en la rama **main** de [Camera-Calibration-and-Backprojection](https://github.com/bimalka98/Camera-Calibration-and-Backprojection):
  
   |      **Script**         |                                         **Descripción**                                              |
   | ------------------------| ---------------------------------------------------------------------------------------------------- |
@@ -64,8 +64,9 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Repo desactualizado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Repo%20desactualizado.png)
   ![Error repo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Error%20al%20clonar%20repo.png)
 
-  Debido a que ya se tenía calibrada la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py), llevamos a cabo de nuevo la calibración de esta con el programa del repositorio [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) para comparar resultados.
-
+  Debido a que ya se tenía calibrada la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py), llevamos a cabo de nuevo la calibración de esta con el programa del repositorio [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) para comparar resultados. Para que este programa pudiera funcionar, se tuvieron que adaptar algunos parámetros como el tamaño del patrón y los cuadrados del chess board.
+  
+  ![Tamaño chess board](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tama%C3%B1o%20chess%20board.png)
   ![calibrateCamera](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/calibrateCamera.png)
  
   Tras la calibración de la cámara se obtuvieron los siguientes resultados:
