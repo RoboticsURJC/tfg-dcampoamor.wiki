@@ -93,7 +93,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Puntos prueba script](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Puntos%20prueba%20script.png)
 
-  ![Resultados ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20calibrateCamera.png)
+  ![Resultados ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20Reales%20prueba.png)
 
   
     
