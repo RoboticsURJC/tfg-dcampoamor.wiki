@@ -80,7 +80,11 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
   En [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se pueden diferenciar varios pasos. En el primero, se obtienen estos valores intrínsecos (matriz K) de la cámara de la calibración llevada a cabo, al igual que los extrínsecos (matrices R y T) de un archivo .yaml que guarda estos datos y otros de la cámara utilizada.
 
-  Para las pruebas con estos scripts, previas a la adaptación al uso final que queremos que tenga, dado que se ha probado el calibrador que incluía también el repositorio, los datos obtenidos mostrados anteriormente se han almacenado también en este archivo 
+  Para las pruebas con estos scripts, previas a la adaptación al uso final que queremos que tenga, dado que se ha probado el calibrador que incluía también el repositorio, los datos obtenidos mostrados anteriormente se han almacenado también en el archivo [LogitechC310_static_camera.yaml](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/LogitechC310_static_camera.yaml), permitiendo utilizar los valores de la cámara que se está usando.
 
-  
+  ![Guardado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Guardado%20de%20datos%20calibrateCamera.png)
+
+  Esto es debido al fragmento en el código del script [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) siguiente:
+
+  ![saving calibration](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/saving%20calibration.png)
     
