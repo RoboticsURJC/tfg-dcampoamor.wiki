@@ -76,10 +76,11 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
 
-
- script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py). 
+  Una vez comprobado el archivo de calibración de la cámara del repositorio, nos fijamremos en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py), que encontraremos con el nombre [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/getRealCoords.py) en el repositorio actualizado.
   
-  En el primer paso, se definen los parámetros extrínsecos de la cámara en las matrices R,T y los parámetros intrínsecos de la cámara de la matriz K obtenidos de la calibración de la misma. Mientras que en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se obtienen estos valores de un archivo .yaml que guarda estos datos y otros de la cámara utilizada, nosotros podremos utilizar nuestros datos obtenidos de la calibración directamente.
+  En [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se pueden diferenciar varios pasos. En el primero, se obtienen estos valores intrínsecos (matriz K) de la cámara de la calibración llevada a cabo, al igual que los extrínsecos (matrices R y T) de un archivo .yaml que guarda estos datos y otros de la cámara utilizada.
+
+  Para las pruebas con estos scripts, previas a la adaptación al uso final que queremos que tenga, dado que se ha probado el calibrador que incluía también el repositorio, los datos obtenidos mostrados anteriormente se han almacenado también en este archivo 
 
   
     
