@@ -104,3 +104,4 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
     
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
+  Se realizó la lectura del paper _[Real World Coordinate from Image Coordinate Using Single Calibrated Camera Based on Analytic Geometry](https://doi.org/10.1007/978-3-642-40567-9_1)_ en el cual se basaba el repositorio. 
