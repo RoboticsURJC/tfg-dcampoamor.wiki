@@ -9,6 +9,7 @@ __[SEMANA 42 (18/03/2024-24/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#semana-43-25032024-31032024)__
 * [Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024#pruebas-con-programas-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-1)
+* [Lectura sobre geometría analítica y la transformación de coordenadas]()
 
 ## SEMANA 41 (26/02/2024-03/03/2024)
 
@@ -102,3 +103,4 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
     
+* ### Lectura sobre geometría analítica y la transformación de coordenadas
