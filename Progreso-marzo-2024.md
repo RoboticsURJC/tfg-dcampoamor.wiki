@@ -105,10 +105,12 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para la rama **M-CAIT-2013** del repositorio, cuyos archivos pueden encontrarse en [M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/M-CAIT-2013.zip), se repitió el proceso llevado a cabo con la rama **main**, por lo que se volvió a realizar la calibración de la cámara web externa obteniendo los siguientes resultados:
 
+  ![Imagenes procesadas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20imagenes%20procesadas%20M-CAIT-2013.png)
   ![Calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20M-CAIT-2013.png)
-  ![Final calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Final%20calibracion%20M-CAIT-2013.png)
     
   Al comparar estos resultados con los obtenidos con el programa disponible en la rama **main**, se puede observar que para las mismas imágenes del chess board facilitadas, se obtienen exactamente los mismos resultados de la matriz intrínseca de la cámara (matriz K) y coeficientes de distorsión.
+
+  ![Final calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Final%20calibracion%20M-CAIT-2013.png)
 
   De igual manera, para este 
 
