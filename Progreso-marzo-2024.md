@@ -68,7 +68,7 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Repo desactualizado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Repo%20desactualizado.png)
   ![Error repo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Error%20al%20clonar%20repo.png)
 
-  Debido a que ya se tenía calibrada la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py), llevamos a cabo de nuevo la calibración de esta con el programa del repositorio [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) para comparar resultados. Para que este programa pudiera funcionar, se tuvieron que adaptar algunos parámetros como el tamaño del patrón y los cuadrados del chess board.
+  Debido a que ya se tenía calibrada la cámara, obteniendo la matriz de parámetros intrínsecos gracias al script [PiCamCalibration.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/piCamCalibrator/PiCamCalibration.py), llevamos a cabo de nuevo la calibración de esta con el programa del repositorio [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/calibrateCamera.py) para comparar resultados. Para que este programa pudiera funcionar, se tuvieron que adaptar algunos parámetros como el tamaño del patrón y los cuadrados del chess board.
   
   ![Tamaño chess board](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tama%C3%B1o%20chess%20board.png)
   ![calibrateCamera](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/calibrateCamera.png)
@@ -81,15 +81,15 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Matriz K resultados](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Matriz%20K%20resultado.jpeg)
 
-  Una vez comprobado el archivo de calibración de la cámara del repositorio, nos fijaremos en el script [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py), que encontraremos con el nombre [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/getRealCoords.py) en la rama **main** del repositorio.
+  Una vez comprobado el archivo de calibración de la cámara del repositorio, nos fijaremos en el script [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py), que encontraremos con el nombre [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/getRealCoords.py) en la rama **main** del repositorio.
   
-  En [get3Dpoint.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/src/camera/get3Dpoint.py) se pueden diferenciar varios pasos. En el primero, se obtienen estos valores intrínsecos (matriz K) de la cámara de la calibración llevada a cabo, al igual que los extrínsecos (matrices R y T) de un archivo .yaml que guarda estos datos y otros de la cámara utilizada.
+  En [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py) se pueden diferenciar varios pasos. En el primero, se obtienen estos valores intrínsecos (matriz K) de la cámara de la calibración llevada a cabo, al igual que los extrínsecos (matrices R y T) de un archivo .yaml que guarda estos datos y otros de la cámara utilizada.
 
-  Para las pruebas con estos scripts, previas a la adaptación al uso final que queremos que tenga, dado que se ha probado el calibrador que incluía también el repositorio, los datos obtenidos mostrados anteriormente se han almacenado también en el archivo [LogitechC310_static_camera.yaml](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/LogitechC310_static_camera.yaml), permitiendo utilizar los valores de la cámara que se está usando.
+  Para las pruebas con estos scripts, previas a la adaptación al uso final que queremos que tenga, dado que se ha probado el calibrador que incluía también el repositorio, los datos obtenidos mostrados anteriormente se han almacenado también en el archivo [LogitechC310_static_camera.yaml](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/LogitechC310_static_camera.yaml), permitiendo utilizar los valores de la cámara que se está usando.
 
   ![Guardado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Guardado%20de%20datos%20calibrateCamera.png)
 
-  Esto es debido al fragmento en el código del script [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/calibrateCamera.py) siguiente:
+  Esto es debido al fragmento en el código del script [calibrateCamera.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/calibrateCamera.py) siguiente:
 
   ![saving calibration](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/saving%20calibration.png)
  
