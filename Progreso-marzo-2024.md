@@ -102,6 +102,11 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 43 (25/03/2024-31/03/2024)
 
 * ### Pruebas con programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica
+
+  Para la rama **M-CAIT-2013** del repositorio, se repitió el proceso llevado a cabo con la rama **main**, por lo que se volvió a realizar la calibración de la cámara web externa obteniendo los siguientes resultados:
+
+  ![Calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20M-CAIT-2013.png)
+  ![Final calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Final%20calibracion%20M-CAIT-2013.png)
     
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
   Se realizó la lectura del paper _[Real World Coordinate from Image Coordinate Using Single Calibrated Camera Based on Analytic Geometry](https://doi.org/10.1007/978-3-642-40567-9_1)_ en el cual se basaba el repositorio. 
