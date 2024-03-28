@@ -108,5 +108,7 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20M-CAIT-2013.png)
   ![Final calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Final%20calibracion%20M-CAIT-2013.png)
     
+  Al comparar estos resultados con los obtenidos con el programa disponible en la rama **main**, se puede observar que para las mismas imágenes del chess board facilitadas, se obtienen los mismos resultados de la matriz intrínseca de la cámara (matriz K) y coeficientes de distorsión.
+
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
   Se realizó la lectura del paper _[Real World Coordinate from Image Coordinate Using Single Calibrated Camera Based on Analytic Geometry](https://doi.org/10.1007/978-3-642-40567-9_1)_ en el cual se basaba el repositorio. 
