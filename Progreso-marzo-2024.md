@@ -124,5 +124,9 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20dos%20scripts%20calibracion%20y%20retroproyeccion.png)
 
+  Tras obtener estos resultados, se revisaron ambos scripts, ya que a pesar de tener objetivos similares, el de transformar puntos de una imagen 2D a coordenadas 3D en un sistema de coordenadas del mundo real utilizando la información de calibración de una cámara, existen algunas diferencias clave en los cálculos y enfoques que hayan podido llevar a estos resultados diferentes.
+
+  
+
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
   Se realizó la lectura del paper _[Real World Coordinate from Image Coordinate Using Single Calibrated Camera Based on Analytic Geometry](https://doi.org/10.1007/978-3-642-40567-9_1)_ en el cual se basaba el repositorio. 
