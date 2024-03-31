@@ -118,11 +118,11 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Puntos ejemplo](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Puntos%20ejemplo%20get3Dpoint.png)
 
-  ![Resultados ejemplo get3Dpoint](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/get3Dpoint%20ejemplos.png)
+  ![Resultados ejemplo get3Dpoint]()
   
   Una vez ejecutado el script, obtenemos la siguiente comparación con los resultados obtenidos de ejecutar el script [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/getRealCoords.py).
 
-  ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20dos%20scripts%20calibracion%20y%20retroproyeccion.png)
+  ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/get3Dpoint%20ejemplos.png)
 
   Tras obtener estos resultados, se revisaron ambos scripts, ya que a pesar de tener objetivos similares, el de transformar puntos de una imagen 2D a coordenadas 3D en un sistema de coordenadas del mundo real utilizando la información de calibración de una cámara, existen algunas diferencias clave en los cálculos y enfoques que hayan podido llevar a estos resultados diferentes.
 
