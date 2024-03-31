@@ -120,7 +120,9 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Resultados ejemplo get3Dpoint](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/get3Dpoint%20ejemplos.png)
   
+  Una vez ejecutado el script, obtenemos la siguiente comparación con los resultados obtenidos de ejecutar el script [getRealCoords.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/main/getRealCoords.py).
 
+  ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20dos%20scripts%20calibracion%20y%20retroproyeccion.png)
 
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
   Se realizó la lectura del paper _[Real World Coordinate from Image Coordinate Using Single Calibrated Camera Based on Analytic Geometry](https://doi.org/10.1007/978-3-642-40567-9_1)_ en el cual se basaba el repositorio. 
