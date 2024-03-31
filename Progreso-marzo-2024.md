@@ -108,11 +108,18 @@ __[SEMANA 43 (25/03/2024-31/03/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Imagenes procesadas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20imagenes%20procesadas%20M-CAIT-2013.png)
   ![Calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Calibracion%20M-CAIT-2013.png)
     
-  Al comparar estos resultados con los obtenidos con el programa disponible en la rama **main**, se puede observar que para las mismas imágenes del chess board facilitadas, se obtienen exactamente los mismos resultados de la matriz intrínseca de la cámara (matriz K) y coeficientes de distorsión.
+  Al comparar estos resultados con los obtenidos con el programa disponible en la rama **main**, se puede observar que para las mismas imágenes del chess board facilitadas, se obtienen exactamente los mismos resultados de la matriz intrínseca de la cámara (matriz K) y coeficientes de distorsión, que a su vez, como se mencionó anteriormente, son también similares a la media realizada a la hora de efectuar varias calibraciones con diferentes grupos de imágenes obtenidas con el script [captura_foto.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/captura_foto.py) que después de utilizaron para la calibración de la cámara en [PiCamCalibration.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/piCamCalibrator/PiCamCalibration.py).
 
   ![Final calibracion M-CAIT-2013](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Final%20calibracion%20M-CAIT-2013.png)
 
-  De igual manera, para este 
+  De igual manera, con este script de calibración, los datos obtenidos mostrados anteriormente se han almacenaron en el archivo [LogitechC310_static_camera.yaml](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/LogitechC310.yaml), permitiendo utilizar los valores de la cámara que se está usando y se ha calibrado.
+
+  Para el testeo de los scripts de esta rama, se utilizaron los mismos puntos ficticios para el cálculo de sus coordenadas mundo real, y de este modo poder comprar ambos resultados después de ejecutar el script [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py).
+
+  ![Puntos ejemplo](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Puntos%20ejemplo%20get3Dpoint.png)
+
+  ![Resultados ejemplo get3Dpoint](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/get3Dpoint%20ejemplos.png)
+  
 
 
 * ### Lectura sobre geometría analítica y la transformación de coordenadas
