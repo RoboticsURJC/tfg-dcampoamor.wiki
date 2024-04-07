@@ -2,7 +2,11 @@
 
 __[SEMANA 44 (01/04/2024-07/04/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#semana-44-01042024-07042024)__
 
-* [Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]()
+* [Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#comprobaci%C3%B3n-de-los-programas-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo)
 
 ## SEMANA 44 (01/04/2024-07/04/2024)
 * ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
+
+  Para poder corroborar que los resultados con los puntos ficticios son válidos, se programó el script [CamaraPuntosVisualizador.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/CamaraPuntosVisualizador.py) en el que se utiliza la biblioteca OpenCV en Python para interactuar con una cámara USB conectada al ordenador. Este programa captura el vídeo en tiempo real de la cámara y muestra los puntos ficticios representados en el video como círculos verdes con sus coordenadas correspondientes en texto.
+
+  ![CamaraPuntosVisualizador Prueba Sin Camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/CamaraPuntosVisualizador%20Prueba%20Sin%20Camara.png)
