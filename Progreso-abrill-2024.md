@@ -26,9 +26,9 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Conociendo y viendo estos puntos, y sabiendo que la altura a la que se encuentra la cámara es de 39 cm, se procede a medir las distancias de estos puntos desde la perpendicular de la cámara a la mesa, considerando este punto como origen, y siendo el _eje x_ el eje longitudinal de la mesa, y el _eje y_ el eje transversal de la misma.
 
-  Una veez medido, se ejecuta el programa [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py) para poder comparar posteriormente los resultados.
+  Una vez medido, se ejecuta el programa [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py) para poder comparar posteriormente los resultados.
 
   ![Resultados completos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20completos%20pruebas%20get3Dpoint.png)
 
-
-traslada a una tabla para poder comparar los resultados obtenidos por .
+  Todo esto se traslada a una tabla para poder comparar los resultados obtenidos:
+  ![Comparacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20resultados%20ejemplos%20get3Dpoint%20con%20medidas%20reales.jpeg)
