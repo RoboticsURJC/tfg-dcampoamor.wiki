@@ -32,3 +32,11 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Todo esto se traslada a una tabla para poder comparar los resultados obtenidos:
   ![Comparacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20resultados%20ejemplos%20get3Dpoint%20con%20medidas%20reales.jpeg)
+
+  Dados los resultados, se observa que para las coordenadas mundo, se obtienen valores negativos en el _eje x_ para todos los puntos, por lo que en el código del programa [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py) se modifica el apartado en el que se calcula la matriz de rotación a partir del vector de rotación, introduciendo los valores calculados de manera directa para esta matriz.
+
+  ![Resultados get3Dpoint.py con rotation_matrix introducida manualmente.](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20get3Dpoint.py%20con%20rotation_matrix%20introducida%20manualmente.png)
+
+  Al llevar a cabo esto, se puede observar respecto a los resultados anteriores que en cuanto a los resultados varía poco, sin embargo, en esta ocasión sí que se consiguen valores positivos para las coordenadas en el _eje x_.
+
+  ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20resultados%20get3Dpoint.py%20con%20rotation_matrix%20introducida%20manualmente.png)
