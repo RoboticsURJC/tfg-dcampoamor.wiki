@@ -20,8 +20,15 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 45 (08/04/2024-14/04/2024)
 * ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
 
-  Ejecutando el programa [CamaraPuntosVisualizador.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/CamaraPuntosVisualizador.py) con la cámara web activa y enfocada sobre una mesa, se observa la proyección de estos puntos sobre dicha mesa que hará de plano suelo.
+  Ejecutando el programa [CamaraPuntosVisualizador.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/CamaraPuntosVisualizador.py) con la cámara web activa y enfocada sobre una mesa con una rotación en el _eje y_ de 41º, se observa la proyección de estos puntos sobre dicha mesa que hará de plano suelo.
 
   ![Puntos ejemplo sobre mesa (plano suelo)](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Puntos%20ejemplo%20sobre%20mesa%20(plano%20suelo).png)
 
   Conociendo y viendo estos puntos, y sabiendo que la altura a la que se encuentra la cámara es de 39 cm, se procede a medir las distancias de estos puntos desde la perpendicular de la cámara a la mesa, considerando este punto como origen, y siendo el _eje x_ el eje longitudinal de la mesa, y el _eje y_ el eje transversal de la misma.
+
+  Una veez medido, se ejecuta el programa [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py) para poder comparar posteriormente los resultados.
+
+  ![Resultados completos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20completos%20pruebas%20get3Dpoint.png)
+
+
+traslada a una tabla para poder comparar los resultados obtenidos por .
