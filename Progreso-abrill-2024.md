@@ -4,6 +4,10 @@ __[SEMANA 44 (01/04/2024-07/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#comprobaci%C3%B3n-de-los-programas-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo)
 
+__[SEMANA 45 (08/04/2024-14/04/2024)]()__
+* [Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]
+
+
 ## SEMANA 44 (01/04/2024-07/04/2024)
 * ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
 
@@ -13,4 +17,5 @@ __[SEMANA 44 (01/04/2024-07/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Una vez teniendo este script, sabiendo los vectores de rotación y traslación de la cámara, habrá que editarlos en el programa [get3Dpoint.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/Camera-Calibration-and-Backprojection/M-CAIT-2013/get3Dpoint.py), para poder con esos puntos ficticios ver qué resultados dan. Tras conocer los resultados de las coordenadas en el mundo real, ejecutaremos el programa [CamaraPuntosVisualizador.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/CamaraPuntosVisualizador.py)  en la cámara para ver donde se lleva a cabo la intersección del punto que se muestra por pantalla con los objetos del mundo real que se pueden ver a través de la cámara, se medirán las distancias reales a estos puntos que muestra el programa, y se compararán ambos resultados.
 
-  
+## SEMANA 45 (08/04/2024-14/04/2024)
+* ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
