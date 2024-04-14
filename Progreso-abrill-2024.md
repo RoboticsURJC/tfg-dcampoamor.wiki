@@ -40,3 +40,7 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Al llevar a cabo esto, se puede observar respecto a los resultados anteriores que en cuanto a los resultados varía poco, sin embargo, en esta ocasión sí que se consiguen valores positivos para las coordenadas en el _eje x_.
 
   ![Comparacion resultados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20resultados%20get3Dpoint.py%20con%20rotation_matrix%20introducida%20manualmente.png)
+
+  Esto es debido al signo con el cual se introduce el ángulo de rotación de la cámara a la hora de calcular el vector de rotación y la matriz de rotación R.
+
+  ![Comparacion signos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20signos%20angulos.png)
