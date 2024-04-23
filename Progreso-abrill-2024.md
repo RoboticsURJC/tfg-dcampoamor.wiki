@@ -7,6 +7,8 @@ __[SEMANA 44 (01/04/2024-07/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#semana-45-08042024-14042024)__
 * [Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#comprobaci%C3%B3n-de-los-programas-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo-1)
 
+__[SEMANA 46 (15/04/2024-21/04/2024)]()__
+* [Cambios en los ejes según la figura de referencia del documento seguido]()
 
 ## SEMANA 44 (01/04/2024-07/04/2024)
 * ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
@@ -44,3 +46,6 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Esto es debido al signo con el cual se introduce el ángulo de rotación de la cámara a la hora de calcular el vector de rotación y la matriz de rotación R.
 
   ![Comparacion signos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20signos%20angulos.png)
+
+## SEMANA 46 (15/04/2024-21/04/2024)
+* ### Cambios en los ejes según la figura de referencia del documento seguido
