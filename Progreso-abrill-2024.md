@@ -61,3 +61,13 @@ __[SEMANA 46 (15/04/2024-21/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Siguiendo los ejes de coordenadas del modelo de cámara estenopeica como referencia, las distancias medidas sobre la mesa de las proyecciones de los puntos de ejemplo quedarían de la siguiente manera:
 
   ![Coordenadas Reales Rotacion Eje X Coord Mundo.](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20Reales%20Rotacion%20Eje%20X%20Coord%20Mundo.png) 
+
+  De igual manera, se contrastó la matriz de rotación sobre el eje x utilizada para los cálculos, encontrando que en una de las posiciones de la matriz variaba un signo, dando lugar a los siguientes resultados para las dos variantes de la matriz de rotación.
+
+  ![Matriz rotacion 1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Matriz%20Rotacion%201.png)
+  ![Resultados Matriz Rotacion 1 Eje X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Matriz%20Rotacion%201%20Eje%20X.png)
+
+  ![Matriz de rotacion 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Matriz%20Rotacion%202.png)
+  ![Resultados Matriz Rotacion 2 Eje X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Matriz%20Rotacion%202%20Eje%20X.png)
+  
+  
