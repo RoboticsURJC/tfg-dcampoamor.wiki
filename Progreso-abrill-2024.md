@@ -53,3 +53,7 @@ __[SEMANA 46 (15/04/2024-21/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Dado que los resultados seguían estando alejados de las medidas reales de las distancias, se revisó el documento [Real World Coordinate from Image Coordinate Using Single Calibrated Camera](https://doi.org/10.1007/978-3-642-40567-9_1), donde se tomó la figura de la geometría del modelo de cámara basado en el modelo de cámara estenopeica como referencia, para poder revisar si se habían supuesto bien los ejes sobre los que se produce la rotación de la cámara y los ejes en los que se tomaron las medidas.
 
   ![Geometría del modelo de cámara basado en el modelo de cámara estenopeica](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Geometr%C3%ADa%20del%20modelo%20de%20c%C3%A1mara%20basado%20en%20el%20modelo%20de%20c%C3%A1mara%20estenopeica.jpeg)
+
+  Comparando esto con cómo se habían supuesto los ejes desde un inicio, se puede observar que no coinciden, por lo que es posible que debido a esto encontremos diferencias entre los resultados esperados y obtenidos.
+
+  ![Geometría del modelo de Camara basado en el modelo de Camara estenopeica supuesta](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Geometr%C3%ADa%20del%20modelo%20de%20c%C3%A1mara%20basado%20en%20el%20modelo%20de%20c%C3%A1mara%20estenopeica%20supuesta.png)
