@@ -70,4 +70,4 @@ __[SEMANA 46 (15/04/2024-21/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Matriz de rotacion 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Matriz%20Rotacion%202.png)
   ![Resultados Matriz Rotacion 2 Eje X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Matriz%20Rotacion%202%20Eje%20X.png)
   
-  
+ 
