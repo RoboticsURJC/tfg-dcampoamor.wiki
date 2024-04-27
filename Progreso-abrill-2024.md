@@ -57,3 +57,7 @@ __[SEMANA 46 (15/04/2024-21/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Comparando esto con cómo se habían supuesto los ejes desde un inicio, se puede observar que no coinciden, por lo que es posible que debido a esto encontremos diferencias entre los resultados esperados y obtenidos.
 
   ![Geometría del modelo de Camara basado en el modelo de Camara estenopeica supuesta](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Geometr%C3%ADa%20del%20modelo%20de%20c%C3%A1mara%20basado%20en%20el%20modelo%20de%20c%C3%A1mara%20estenopeica%20supuesta.png)
+
+  Siguiendo los ejes de coordenadas del modelo de cámara estenopeica como referencia, las distancias medidas sobre la mesa de las proyecciones de los puntos de ejemplo quedarían de la siguiente manera:
+
+  ![Coordenadas Reales Rotacion Eje X Coord Mundo.](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20Reales%20Rotacion%20Eje%20X%20Coord%20Mundo.png) 
