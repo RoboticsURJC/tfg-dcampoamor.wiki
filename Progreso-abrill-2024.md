@@ -10,8 +10,8 @@ __[SEMANA 45 (08/04/2024-14/04/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 46 (15/04/2024-21/04/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#semana-46-15042024-21042024)__
 * [Cambios en los ejes según la figura de referencia del documento seguido](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#cambios-en-los-ejes-seg%C3%BAn-la-figura-de-referencia-del-documento-seguido)
 
-__[SEMANA 47 (29/04/2024-05/05/2024)]()__
-* [Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]()
+__[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#semana-47-29042024-05052024)__
+* [Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abrill-2024#pruebas-con-otro-script-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo)
 
 ## SEMANA 44 (01/04/2024-07/04/2024)
 * ### Comprobación de los programas para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
