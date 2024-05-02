@@ -94,4 +94,7 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Para empezar a tomar resultados, se utilizó una regla sobre la cual se iba variando la posición del post-it amarillo para ver la evolución de los datos obtenidos al respecto. 
 
   ![Pruebas pinhole unico eje](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20%C3%BAnico%20eje.png)
+
+  ![Pruebas pinhole unico eje Z positiva](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20unico%20eje%20Z%20positiva.png)
+  ![Pruebas pinhole unico eje Z negativa](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20unico%20eje%20Z%20negativa.png)
   
