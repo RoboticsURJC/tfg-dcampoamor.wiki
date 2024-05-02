@@ -48,8 +48,7 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Esto es debido al signo con el cual se introduce el ángulo de rotación de la cámara a la hora de calcular el vector de rotación y la matriz de rotación R.
 
-  ![Comparacion signos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20signos%20angulos.png)
-
+  
 ## SEMANA 46 (15/04/2024-21/04/2024)
 * ### Cambios en los ejes según la figura de referencia del documento seguido
   
@@ -73,9 +72,9 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Matriz de rotacion 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Matriz%20Rotacion%202.png)
   ![Resultados Matriz Rotacion 2 Eje X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Matriz%20Rotacion%202%20Eje%20X.png)
   
-  Este hecho no influía en los resultados numéricos en cuanto a valores, coincidiendo los resultados de la primera matriz, en la que se utilizaba el ángulo como positivo, con los resultados de la segunda matriz en la que el valor del ángulo se utilizaba como negativo y viceversa. Esto es debido a la siguiente igualdad, que justamente es el único cambio que podemos observar entre las dos matrices.
+  Este hecho no influía en los resultados numéricos en cuanto a valores, coincidiendo los resultados de la primera matriz, en la que se utilizaba el ángulo como positivo para el cálculo del seno de este ángulo, con los resultados de la segunda matriz en la que el valor del ángulo del seno se utilizaba como negativo y viceversa. Esto es debido a las siguientes igualdades, que justamente son los cambios que podemos observar entre las dos matrices.
 
-  ![Igualdad](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Igualdad%20matriz%20de%20rotacion.png)
+  ![Comparacion signos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparacion%20signos%20angulos.png)
 
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
