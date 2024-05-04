@@ -104,3 +104,5 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Pruebas pinhole ambos ejes](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes.png)
   ![Pruebas pinhole ambos ejes Z positiva](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20positiva.png)
   ![Pruebas pinhole ambos ejes Z negativa](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20negativa.png)
+
+  Con estos resultados, se puede observar, que la distancia (altura) a la que se encuentre la cámara sobre el plano suelo, deberá introducirse en negativo junto con el ángulo de rotación sobre el eje Y de la cámara en positivo, para que estos resultados cuadren con las suposiciones hechas, y que cuanto más se eleje el post-it amarillo sea la distancia mayor. Por tanto, al conocer la dirección tanto del eje Z como del eje X, se puede deducir el restante basándose en la regla de la mano derecha.
