@@ -109,6 +109,10 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Esquema disposicion pruebas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas.jpeg) 
 
+  ![Esquema rotacion EJE Y camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20rotaci%C3%B3n%20sobre%20EJE%20Y%20camara.png)
+
   Como se puede comprobar en este esquema, el eje X que se supuso en un principio, correspondería en realidad con el eje Y, quedando por tanto las medidas reales y las obtenidas de la siguiente manera, una vez fijado que la traslación de la cámara se tenía en cuenta para el eje Z negativo, y que para la rotación de la cámara se tomaba el valor positivo de este ángulo sobre el eje Y de la misma.
   
   ![pinhole cambio de ejes](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole%20resultados%20cambio%20de%20ejes.png)
+
+  
