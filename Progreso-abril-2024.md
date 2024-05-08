@@ -105,14 +105,8 @@ __[SEMANA 47 (29/04/2024-05/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Pruebas pinhole ambos ejes Z positiva](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20positiva.png)
   ![Pruebas pinhole ambos ejes Z negativa](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20negativa.png)
 
-  Con estos resultados, se puede observar, que la distancia (altura) a la que se encuentre la cámara sobre el plano suelo, deberá introducirse en negativo junto con el ángulo de rotación sobre el eje Y de la cámara en positivo, para que los resultados cuadren y que cuanto más se aleje el post-it amarillo, la distancia sea mayor, ya que lo que no puede variar es el origen del sistema de coordenadas, que se supuso en la vertical de la posición de la cámara. Por tanto, al conocer la dirección tanto del eje Z como que los resultados aumentan al alejar el post-it en dos de los ejes, se pueden deducir a cuál corresponde cada uno, ya que se debe cumplir la propiedad de la orientación dextrógira, en la cual se basa la regla de la mano derecha.
+  Con estos resultados, se puede observar, que la distancia (altura) a la que se encuentre la cámara sobre el plano suelo, deberá introducirse en negativo junto con el ángulo de rotación sobre el eje Y de la cámara en positivo, para que los resultados cuadren y que cuanto más se aleje el post-it amarillo, la distancia sea mayor, ya que lo que no puede variar es el origen del sistema de coordenadas, que se supuso en la vertical de la posición de la cámara. 
 
-  ![Esquema disposicion pruebas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas.jpeg) 
 
-  ![Esquema rotacion EJE Y camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20rotaci%C3%B3n%20sobre%20EJE%20Y%20camara.png)
-
-  Como se puede comprobar en este esquema, el eje X que se supuso en un principio, correspondería en realidad con el eje Y, quedando por tanto las medidas reales y las obtenidas de la siguiente manera, una vez fijado que la traslación de la cámara se tenía en cuenta para el eje Z negativo, y que para la rotación de la cámara se tomaba el valor positivo de este ángulo sobre el eje Y de la misma.
-  
-  ![pinhole cambio de ejes](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole%20resultados%20cambio%20de%20ejes.png)
 
   
