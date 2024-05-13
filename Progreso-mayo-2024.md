@@ -1,0 +1,37 @@
+![Progreso mayo 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Mayo%202024.png)
+
+__[SEMANA 47 (29/04/2024-05/05/2024)]()__
+* [Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]()
+
+
+## SEMANA 47 (29/04/2024-05/05/2024)
+* ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
+
+  Dados los resultados, y viendo que a pesar de las pruebas realizadas, no se conseguía sacar nada en claro, y que los resultados experimentales obtenidos aún distaban bastante de los reales, se decidió seguir los pasos del repositorio de [Julia López](https://github.com/RoboticsURJC/tfg-jlopez/wiki), que basaba sus pruebas en el script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py).
+
+  Se ajustaron los parámetros necesarios para el uso del script con nuestro caso, entre los cuales se encontraban las variables globales, como el ancho y largo de la imagen, o la distancia focal y centro óptico de la cámara, junto con el ángulo que se encuentra rotado para el cálculo de la matriz de rotación y la altura de la cámara sobre la mesa para el cálculo de la matriz de traslación.
+
+  ![Variables globales pinhole](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Variables%20globales%20pinhole.png)
+  ![Valores de matrices a modificar pinhole](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Valores%20de%20matrices%20a%20modificar%20pinhole.png)
+
+  También se cambió el rango de detección, para que, al ejecutar el script, se detectase el color amarillo del post-it sobre la cartulina blanca situada encima de la mesa, y que de este modo facilitase la detección.
+
+  ![Deteccion amarillo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20color%20amarillo.png)
+
+  Se supuso el origen del sistema de _coordenadas mundo_ en la proyección vertical de la cámara sobre la mesa, y a partir de este origen, se intentaron llevar a cabo distintas pruebas, variando tanto el signo del ángulo de rotación de la cámara como el signo de la distancia de la cámara a la mesa, con tal de averiguar la orientación de los ejes para este script, y ver si los resultados obtenidos se asemejaban a la realidad. 
+  
+  Para empezar a tomar resultados, se utilizó una regla sobre la cual se iba variando la posición del post-it amarillo para ver la evolución de los datos obtenidos al respecto, y que se supuso que estaba situada sobre el eje X (dada la rotación de la cámara, se midió desde el origen de coordenadas hasta un punto en el que la regla empezaba a ser visible, de ahí los valores reales de las medidas)
+
+  ![Pruebas pinhole unico eje](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20%C3%BAnico%20eje.png)
+
+  ![Pruebas pinhole unico eje Z positiva](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20unico%20eje%20Z%20positiva.png)
+  ![Pruebas pinhole unico eje Z negativa](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20unico%20eje%20Z%20negativa.png)
+  
+  Tras estas pruebas, también se fijo una posición en el que, en un principio, se había supuesto eje X del sistema de coordenadas mundo, para poder comprobar el eje restante. 
+
+  ![Pruebas pinhole ambos ejes](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes.png)
+  ![Pruebas pinhole ambos ejes Z positiva](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20positiva.png)
+  ![Pruebas pinhole ambos ejes Z negativa](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20ambos%20ejes%20Z%20negativa.png)
+
+  Con estos resultados, se puede observar, que la distancia (altura) a la que se encuentre la cámara sobre el plano suelo, deberá introducirse en negativo junto con el ángulo de rotación sobre el eje Y de la cámara en positivo, para que los resultados cuadren y que cuanto más se aleje el post-it amarillo, la distancia sea mayor, ya que lo que no puede variar es el origen del sistema de coordenadas, que se supuso en la vertical de la posición de la cámara. 
+
