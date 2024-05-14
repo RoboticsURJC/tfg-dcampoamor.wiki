@@ -46,7 +46,7 @@ __[SEMANA 48 (06/05/2024-12/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Esquema disposicion pruebas EJE Z](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas%20EJE%20Z.png) 
   ![POV camara pinhole](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/POV%20camara%20pinhole%202.jpeg)
 
-  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara, que tal y como se puede observar, constituye el efecto conocido como inversión lateral. Esto ocurre debido a la forma en que la cámara captura y procesa la imagen, así como en cómo el cerebro interpreta esa imagen.
+  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara, que tal y como se puede observar, constituye el efecto conocido como inversión lateral. Esto ocurre debido a la forma en que la cámara captura y procesa la imagen, así como en cómo el cerebro interpreta esa imagen, ya que cuando te mueves hacia la derecha frente a una cámara, la imagen que se captura muestra que te mueves hacia la izquierda desde la perspectiva de la cámara y viceversa. Esto sucede porque la cámara registra la escena desde su propia perspectiva, entonces, cuando te mueves hacia la derecha desde tu punto de vista, desde la perspectiva de la cámara, parecerá que te estás moviendo hacia la izquierda.
 
   ![Vista de camara pinhole wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vista%20de%20camara%20pinhole%20wiki.png)
 
@@ -54,7 +54,7 @@ __[SEMANA 48 (06/05/2024-12/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Esquema de rotacion camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20rotacion%20camara.png)
 
-  Rotando sobre el eje Y de la cámara, y utilizando el ángulo que resultaba de restar estos 90º de rotación menos el ángulo que se estaba utilizando hasta ahora (ángulo que forma la horizontal con la dirección de la lente) se volvió a ejecutar el script para ver los resultados que se obtenían al respecto.
+  Rotando sobre el eje Y de la cámara, y utilizando el ángulo que resultaba de restar estos 90º de rotación menos el ángulo que se estaba utilizando hasta ahora (ángulo que forma la horizontal con la dirección de la lente) se volvió a ejecutar el script para ver los resultados que se obtenían al respecto con esta rotación de 65º aproximadamente.
 
   ![Esquema rotacion sobre EJE Y camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20rotaci%C3%B3n%20sobre%20EJE%20Y%20camara.png)
 
