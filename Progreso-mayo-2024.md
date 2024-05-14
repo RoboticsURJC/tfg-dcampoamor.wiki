@@ -44,6 +44,7 @@ __[SEMANA 48 (06/05/2024-12/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Habiendo comprobado esto, se puede deducir que el sistema de coordenadas mundo es el siguiente:
   
   ![Esquema disposicion pruebas EJE Z](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas%20EJE%20Z.png) 
+  ![Vista de camara pinhole wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vista%20de%20camara%20pinhole%20wiki.png)
 
   Sin embargo, a pesar de definir los ejes, los resultados seguían sin ser buenos, por lo que se optó por basarse en los comentarios del script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) en los que se especificaba junto a los ángulos requeridos para calcular la matriz de rotación, que estos ángulos son representados _"considerando que la camara (en vertical) está rotada 90º sobre eje Y"_ . Tomando esto en cuenta se representó como sería el sistema de coordenadas de la cámara sin esta rotación posterior de 90º.
 
