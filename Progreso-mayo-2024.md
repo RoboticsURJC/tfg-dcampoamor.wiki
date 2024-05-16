@@ -7,7 +7,7 @@ __[SEMANA 48 (06/05/2024-12/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-otro-script-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo-1)
 
 __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#semana-49-13052024-19052024)__
-* [Estimación de la distancia para su uso en el script pinhole.py]()
+* [Estimación de la distancia para su uso en el script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#estimaci%C3%B3n-de-la-distancia-para-su-uso-en-el-script-pinholepy)
 
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
@@ -65,3 +65,14 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 49 (13/05/2024-19/05/2024)
 * ###  Estimación de la distancia para su uso en el script pinhole.py
+  
+  Estos resultados obtenidos en el apartado anterior se pueden considerar buenos dada su similitud con las medidas reales, por lo que se procedió a incluir el parámetro del cálculo de la distancia en el script a partir de las coordenadas 3D del punto, y a comprobar si esta también se aproximaba a la distancia real.
+
+  Para ello se creó la función **_calcular_distancia_3d_**, según 
+
+  ```
+  # Función para calcular la distancia euclidiana
+  def calcular_distancia_3d(x_cam, y_cam, z_cam, x_punto, y_punto, z_punto):
+      distancia = np.sqrt((x_punto - x_cam)**2 + (y_punto - y_cam)**2 + (z_punto - z_cam)**2)
+      return distancia
+  ```
