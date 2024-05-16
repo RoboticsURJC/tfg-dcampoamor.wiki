@@ -101,5 +101,5 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Deteccion de puntos y distancia EJE X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20puntos%20y%20distancia%20EJE%20X.png)
   ![Distancia al post-it](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20post-it.png)
 
-  ![Distancia al punto 1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto%20F1.jpeg)
-  ![Distancia al punto 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto%20F2.jpeg)
+  ![Distancia al punto](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto.png)
+ 
