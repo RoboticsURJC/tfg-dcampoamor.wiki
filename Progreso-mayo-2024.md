@@ -99,5 +99,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Todo esto puede verse detalladamente en el script completo modificado [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py). Después de llevar a cabo estas modificaciones en el programa, se ejecutó para comprobar su correcto funcionamiento, pudiendo dar por buenos también los resultados debido a la similitud entre los resultados reales y los obtenidos.
 
   ![Deteccion de puntos y distancia EJE X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20puntos%20y%20distancia%20EJE%20X.png)
-
   ![Distancia al post-it](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20post-it.png)
+
+  ![Distancia al punto 1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto%20F1.jpeg)
+  ![Distancia al punto 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto%20F2.jpeg)
