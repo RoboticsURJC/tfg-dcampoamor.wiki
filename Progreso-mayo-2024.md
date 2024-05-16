@@ -9,7 +9,7 @@ __[SEMANA 48 (06/05/2024-12/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#semana-49-13052024-19052024)__
 * [Estimación de la distancia para su uso en el script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#estimaci%C3%B3n-de-la-distancia-para-su-uso-en-el-script-pinholepy)
 
-* [Vídeos de prueba del uso y los resultados del script pinhole.py]()
+* [Vídeos de prueba del uso y los resultados del script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#v%C3%ADdeos-de-prueba-del-uso-y-los-resultados-del-script-pinholepy)
 
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
@@ -106,4 +106,4 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Distancia al punto](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20punto.png)
 
 * ### Vídeos de prueba del uso y los resultados del script pinhole.py
- 
+  Para probar el uso y los resultados de la última versión modificada del script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py), se grabaron varios vídeos en los que se muestra su ejecución y cómo se detecta el centroide del post-it, que si se mueve tanto a lo largo del eje X únicamente como muestra el vídeo [Detección de puntos en EJE X.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20X.mp4) o a lo largo del eje Y únicamente y entre los dos ejes combinados ([Detección de puntos EJE Y.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20Y.mp4)) , este se detecta, variando en función del cambio de este punto, y se muestran por pantalla tanto las coordenadas en 3D de ese centroide como la distancia desde la cámara a él.
