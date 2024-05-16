@@ -68,7 +68,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
   Estos resultados obtenidos en el apartado anterior se pueden considerar buenos dada su similitud con las medidas reales, por lo que se procedió a incluir el parámetro del cálculo de la distancia en el script a partir de las coordenadas 3D del punto, y a comprobar si esta también se aproximaba a la distancia real.
 
-  Para ello se creó la función **_calcular_distancia_3d_**, según 
+  Para ello se creó la función **_calcular_distancia_3d_**, tal y como se muestra a continuación:
 
   ```
   # Función para calcular la distancia euclidiana
@@ -76,3 +76,28 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
       distancia = np.sqrt((x_punto - x_cam)**2 + (y_punto - y_cam)**2 + (z_punto - z_cam)**2)
       return distancia
   ```
+  Para posteriormente hacer la llamada dentro de la función **_getPoints_** y poder mostrar por pantalla junto a las coordenadas 3D esta distancia calculada:
+
+  ```
+  # Coordenadas aproximadas del punto en 3D
+        x_punto = pixelOnGround3D.x
+        y_punto = pixelOnGround3D.y
+        z_punto = pixelOnGround3D.z
+
+        # Coordenadas aproximadas de la cámara en 3D
+        x_cam = myCamera.position.x
+        y_cam = myCamera.position.y
+        z_cam = myCamera.position.z
+
+        # Calcular distancia euclidiana
+        distancia = calcular_distancia_3d(x_cam, y_cam, z_cam, x_punto, y_punto, z_punto)
+        
+        # Mostrar la distancia debajo de las coordenadas 3D aproximadas
+        print(f"Distancia al punto: {distancia:.2f} milímetros")
+
+  ```
+  Todo esto puede verse detalladamente en el script completo modificado [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py). Después de llevar a cabo estas modificaciones en el programa, se ejecutó para comprobar su correcto funcionamiento, pudiendo dar por buenos también los resultados debido a la similitud entre los resultados reales y los obtenidos.
+
+  ![Deteccion de puntos y distancia EJE X](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20puntos%20y%20distancia%20EJE%20X.png)
+
+  ![Distancia al post-it](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distancia%20al%20post-it.png)
