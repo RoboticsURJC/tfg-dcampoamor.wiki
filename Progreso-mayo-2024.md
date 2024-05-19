@@ -123,7 +123,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Rectangulo HW OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Rectangulo%20HW%20OpenGL.png)
      
-  Se pueden encontrar los archivos utilizados para reproducir el _**"Hello World"**_ en [openglhw](src/camera/openglhw), así como el vídeo en el que se muestra el proceso de ejecución y el resultado de estos en el [Vídeo Hello World OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Video%20Hello%20World%20OpenGL.mp4).
+  Se pueden encontrar los archivos utilizados para reproducir el _**"Hello World"**_ en la carpeta [openglhw](src/camera/openglhw), así como el vídeo en el que se muestra el proceso de ejecución y el resultado de estos en [Vídeo Hello World OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Video%20Hello%20World%20OpenGL.mp4).
 
   
   
