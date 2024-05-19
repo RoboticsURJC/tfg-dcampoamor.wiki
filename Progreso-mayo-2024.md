@@ -119,8 +119,11 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   ![Instalacion paquetes OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Instalacion%20paquetes%20OpenGL.png)
 
-    
-Estos archivos utilizados para reproducir el _**"Hello World"**_ se pueden encontrar en [openglhw](src/camera/openglhw).
+  Como resultado, se obtuvo el dibujo de un polígono blanco (rectángulo) con las esquinas en (0.25, 0.25, 0) y (0.75, 0.75, 0) sobre un fondo negro:
+
+  ![Rectangulo HW OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Rectangulo%20HW%20OpenGL.png)
+     
+  Se pueden encontrar los archivos utilizados para reproducir el _**"Hello World"**_ en [openglhw](src/camera/openglhw), así como el vídeo en el que se muestra el proceso de ejecución y el resultado de estos en el [Vídeo Hello World OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Video%20Hello%20World%20OpenGL.mp4).
 
   
   
