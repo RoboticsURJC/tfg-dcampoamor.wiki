@@ -11,7 +11,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Vídeos de prueba del uso y los resultados del script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#v%C3%ADdeos-de-prueba-del-uso-y-los-resultados-del-script-pinholepy)
 
-* [Introducción a OpenGL]()
+* [Introducción a OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#introducci%C3%B3n-a-opengl)
 
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
@@ -53,7 +53,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Esquema disposicion pruebas EJE Z](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas%20EJE%20Z.png) 
   ![POV camara pinhole](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/POV%20camara%20pinhole%202.jpeg)
 
-  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara, que tal y como se puede observar, constituye el efecto conocido como inversión lateral. Esto ocurre debido a la forma en que la cámara captura y procesa la imagen, así como en cómo el cerebro interpreta esa imagen, ya que cuando te mueves hacia la derecha frente a una cámara, la imagen que se captura muestra que te mueves hacia la izquierda desde la perspectiva de la cámara y viceversa. Esto sucede porque la cámara registra la escena desde su propia perspectiva, entonces, cuando te mueves hacia la derecha desde tu punto de vista, desde la perspectiva de la cámara, parecerá que te estás moviendo hacia la izquierda.
+  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara. Estas diferencias a la hora de percibir las imágenes, ocurren debido a la forma en que la cámara captura y procesa la imagen, así como en cómo el cerebro interpreta esas imagenes, ya que cuando te mueves hacia la derecha frente a una cámara, la imagen que se captura muestra que te mueves hacia la izquierda desde la perspectiva de la cámara y viceversa. Esto sucede porque la cámara registra la escena desde su propia perspectiva, entonces, cuando te mueves hacia la derecha desde tu punto de vista, desde la perspectiva de la cámara, parecerá que te estás moviendo hacia la izquierda.
 
   ![Vista de camara pinhole wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vista%20de%20camara%20pinhole%20wiki.png)
 
