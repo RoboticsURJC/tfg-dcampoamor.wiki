@@ -111,3 +111,6 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Para probar el uso y los resultados de la última versión modificada del script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py), se grabaron varios vídeos en los que se muestra su ejecución y cómo se detecta el centroide del post-it, y que si se mueve tanto a lo largo del eje X como muestra el vídeo [Detección de puntos en EJE X.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20X.mp4) como a lo largo del eje Y o entre los dos ejes combinados ([Detección de puntos EJE Y.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20Y.mp4)) , este se detecta, variando en función del cambio las coordenadas en 3D de ese centroide y la distancia desde la cámara a él.
 
 * ### Introducción a OpenGL
+  Con el fin de reproducir una línea recta en 2D en base a una línea real dibujada sobre el plano, coincidente con lo detectado por la cámara  web, se realizó el "Hola Mundo" de esta librería que será la utilizada para poder llevar estoa cabo.
+
+  
