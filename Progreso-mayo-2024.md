@@ -11,6 +11,8 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Vídeos de prueba del uso y los resultados del script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#v%C3%ADdeos-de-prueba-del-uso-y-los-resultados-del-script-pinholepy)
 
+* [Introducción a OpenGL]()
+
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
   
@@ -107,3 +109,5 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Vídeos de prueba del uso y los resultados del script pinhole.py
   Para probar el uso y los resultados de la última versión modificada del script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py), se grabaron varios vídeos en los que se muestra su ejecución y cómo se detecta el centroide del post-it, y que si se mueve tanto a lo largo del eje X como muestra el vídeo [Detección de puntos en EJE X.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20X.mp4) como a lo largo del eje Y o entre los dos ejes combinados ([Detección de puntos EJE Y.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20puntos%20en%20EJE%20Y.mp4)) , este se detecta, variando en función del cambio las coordenadas en 3D de ese centroide y la distancia desde la cámara a él.
+
+* ### Introducción a OpenGL
