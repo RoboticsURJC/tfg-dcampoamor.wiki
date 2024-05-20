@@ -13,6 +13,13 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Introducción a OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#introducci%C3%B3n-a-opengl)
 
+__[SEMANA 50 (20/05/2024-26/05/2024]()__
+* [Pruebas con otro criterio para ubicar la cámara en el script pinhole.py]()
+
+* [Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]()
+
+
+
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
   
@@ -143,6 +150,9 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
     * `draw_text`: Dibuja texto en la pantalla en la posición especificada, y que en el script [introopengl_vertices.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/introopengl_vertices.py) serán las coordenadas de los vértices de las figuras. 
     * `run`: Inicia el bucle principal de GLUT.
      
+## SEMANA 50 (20/05/2024-26/05/2024)
+* ### Pruebas con otro criterio para ubicar la cámara en el script pinhole.py
 
+* ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
    
   
