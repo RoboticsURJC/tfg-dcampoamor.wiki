@@ -135,8 +135,13 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   En estos scripts se cambiaron distintos parámetros de unos a otros, como el ancho de la ventana en la que se mostraban los resultados, pero generalmente, se puede diferenciar la siguiente estructura:
 
-  **1. Clase `Window`:** Que se encarga de la configuración de la ventana y la inicialización de los parámetros de OpenGL, y que incluye comandos como:
-    * `init_gl`:
+  **Clase `IntroduccionOpenGL`:** Que se encarga de la configuración de la ventana y la inicialización de los parámetros de OpenGL, y que incluye las siguientes funciones, que variarán dependiendo del script:
+    * `__init__`: Se encarga de inicializar una instancia de esta clase, configurando específicamente la ventana de OpenGL donde se realizarán los dibujos.
+    * `init_gl`: Que inicializa parámetros básicos de OpenGL como el color de fondo y el test de profundidad.
+    * `display`: Se encarga de renderizar (dibujar) la escena cada vez que es necesario.
+    * `draw_vertices`: Dibuja los puntos de los vértices y sus coordenadas como texto.
+    * `draw_text`: Dibuja texto en la pantalla en la posición especificada, y que en el script [introopengl_vertices.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/introopengl_vertices.py) serán las coordenadas de los vértices de las figuras. 
+    * `run`: Inicia el bucle principal de GLUT.
      
 
    
