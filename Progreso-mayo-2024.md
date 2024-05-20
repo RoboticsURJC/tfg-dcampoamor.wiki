@@ -13,10 +13,10 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Introducción a OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#introducci%C3%B3n-a-opengl)
 
-__[SEMANA 50 (20/05/2024-26/05/2024]()__
-* [Pruebas con otro criterio para ubicar la cámara en el script pinhole.py]()
+__[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#semana-50-20052024-26052024)__
+* [Pruebas con otro criterio para ubicar la cámara en el script pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-otro-criterio-para-ubicar-la-c%C3%A1mara-en-el-script-pinholepy)
 
-* [Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo]()
+* [Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-otra-inclinaci%C3%B3n-de-c%C3%A1mara-en-el-script-pinholepy-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo)
 
 
 
