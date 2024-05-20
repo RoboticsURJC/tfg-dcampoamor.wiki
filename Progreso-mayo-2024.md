@@ -53,7 +53,7 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Esquema disposicion pruebas EJE Z](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Esquema%20disposicion%20pruebas%20EJE%20Z.png) 
   ![POV camara pinhole](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/POV%20camara%20pinhole%202.jpeg)
 
-  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara. Estas diferencias a la hora de percibir las imágenes, ocurren debido a la forma en que la cámara captura y procesa la imagen, así como en cómo el cerebro interpreta esas imagenes, ya que cuando te mueves hacia la derecha frente a una cámara, la imagen que se captura muestra que te mueves hacia la izquierda desde la perspectiva de la cámara y viceversa. Esto sucede porque la cámara registra la escena desde su propia perspectiva, entonces, cuando te mueves hacia la derecha desde tu punto de vista, desde la perspectiva de la cámara, parecerá que te estás moviendo hacia la izquierda.
+  Siendo lo que muestra la siguiente imagen lo que se puede ver a través de cámara. Estas diferencias a la hora de percibir las imágenes, ocurren debido a la forma en que la cámara captura y procesa la imagen. Esto sucede porque la cámara registra la escena con una rotación de 180º desde su propia perspectiva, entonces, cuando te mueves hacia la derecha desde tu punto de vista, desde la perspectiva de la cámara, parecerá que te estás moviendo hacia la izquierda.
 
   ![Vista de camara pinhole wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vista%20de%20camara%20pinhole%20wiki.png)
 
