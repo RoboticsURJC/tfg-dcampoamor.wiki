@@ -132,4 +132,12 @@ __[SEMANA 49 (13/05/2024-19/05/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![introopengl.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/introopengl.png)
   ![introopengl_vertices.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/introopengl_vertices.png)
   ![introopengl_linea.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/introopengl_linea.png)
+
+  En estos scripts se cambiaron distintos parámetros de unos a otros, como el ancho de la ventana en la que se mostraban los resultados, pero generalmente, se puede diferenciar la siguiente estructura:
+
+  **1. Clase `Window`:** Que se encarga de la configuración de la ventana y la inicialización de los parámetros de OpenGL, y que incluye comandos como:
+    * `init_gl`:
+     
+
+   
   
