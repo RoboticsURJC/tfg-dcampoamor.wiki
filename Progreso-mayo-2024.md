@@ -152,6 +152,15 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
      
 ## SEMANA 50 (20/05/2024-26/05/2024)
 * ### Pruebas con otro criterio para ubicar la cámara en el script pinhole.py
+  Con el fin de averiguar el motivo por el cual la percepción del EJE Y a través de la cámara es la contraria a la real, tal y como se mostraba anteriormente en la [SEMANA 48](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#semana-48-06052024-12052024), se probó a rotar la cámara 180º mediante software a través del propio script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py), tal y como venía predefinido para el script dada la utilización de una Pi Camera para Raspberry Pi como uso inicial de este script.
+
+  ![Codigo para rotar la camara por SW 180](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Codigo%20para%20rotar%20la%20camara%20por%20SW%20180.jpeg)  
+
+  En esta imagen se muestra como se queda comentado el código utilizado para que esta rotación de 180º no tenga lugar, que es tal y como se ha considerado hasta ahora para toda la toma de datos.
+
+  Al ejecutar el script con esta rotación se muestra lo siguiente a través de la ventana para la detección:
+
+  ![POV Camara 180 rotada](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/POV%20Camara%20180%20rotada%20por%20SW.jpeg)
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
    
