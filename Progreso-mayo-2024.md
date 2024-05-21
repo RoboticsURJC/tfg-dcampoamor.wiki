@@ -181,6 +181,8 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Resultados pinhole con Z positiva angulo total y rotado 180](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20angulo%20total%20y%20rotado%20180.png)
 
+  ![Resultados pinhole con Z positiva y angulo negativo total EJE Y](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20y%20angulo%20negativo%20total%20EJE%20Y.png)
+
   **CONCLUSIONES:** Después de elaborar todos estas pruebas, se puede apreciar que los únicos resultados que se pueden considerar 
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
