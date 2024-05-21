@@ -172,7 +172,10 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Ejecucion pinhole con 180 rotados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Ejecucion%20pinhole%20%20con%20Z%20positiva%20y%20angulo%20negativo%20rotado%20180.jpeg)
   ![Resultados pinhole con Z positiva y angulo negativo rotado 180](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20y%20angulo%20negativo%20rotado%20180.png)
-  
+
+  Posteriormente, basándome de nuevo en los comentarios del script [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) en los que se especificaba junto a los ángulos requeridos para calcular la matriz de rotación, que estos ángulos son representados "considerando que la cámara (en vertical) está rotada 90º sobre eje Y", y tomando en consideración el ángulo de rotación negativo, se consideró utilizar el ángulo en negativo según el esquema:
+
+  ![Suma de angulos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Suma%20de%2090%20y%20alfa%20negativos.png)
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
    
