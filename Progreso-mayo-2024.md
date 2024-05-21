@@ -177,9 +177,11 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   ![Suma de angulos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Suma%20de%2090%20y%20alfa%20negativos.png)
 
-  Y obteniendo los siguientes resultados tanto rotando 180º la cámara como sin esta rotación:
+  Y obteniendo los siguientes resultados tanto rotando 180º la cámara como sin esta rotación, sabiendo que el valor de alfa es -25º, y por tanto el valor total del ángulo utilizado con estas suposiciones es de -115º:
 
   ![Resultados pinhole con Z positiva angulo total y rotado 180](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20angulo%20total%20y%20rotado%20180.png)
+
+  ## **CONCLUSIONES:** 
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
    
