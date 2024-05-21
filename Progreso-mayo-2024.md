@@ -191,7 +191,11 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo 
    
-  Después de llevar a cabo estas pruebas, se volvió al criterio que se había seguido en semanas anteriores, obteniendo los primeros resultados válidos, pero esta vez se varió la inclinación de la cámara, para comprobar si esta criterio era consistente y con una inclinación distinta. En esta ocasión, el valor del ángulo alfa, es decir, del ángulo que forman la horizontal con la cámara, era de aproximadamente 16º, lo que daba como resultado un ángulo total para el su uso en la matriz de rotación de 74º (90º - 16º = 74º), y con el cual se obtenían los siguientes resultados:
+  Después de llevar a cabo estas pruebas, se volvió al criterio que se había seguido en semanas anteriores, obteniendo los primeros resultados válidos, pero esta vez se varió la inclinación de la cámara, para comprobar si esta criterio era consistente y con una inclinación distinta. 
+
+  ![Inclinacion 16 grados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Inclinacion%2016%20grados%20camara.jpeg)
+
+  En esta ocasión, el valor del ángulo alfa, es decir, del ángulo que forman la horizontal con la cámara, era de aproximadamente 16º, lo que daba como resultado un ángulo total para el su uso en la matriz de rotación de 74º (90º - 16º = 74º), y con el cual se obtenían los siguientes resultados:
 
   ![Resultados pinhole angulo distinto](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20prueba%20angulo%20distinto.png)
 
