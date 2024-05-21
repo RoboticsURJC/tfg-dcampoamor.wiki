@@ -164,7 +164,15 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Tras comprobar esto, se volvieron a llegar a cabo las pruebas para corroborar si variando este parámetro junto con el criterio seguido para ubicar la cámara (signo de la distancia de la cámara a la mesa y signo del ángulo de rotación de la cámara) se conseguían datos aproximados a los reales. 
 
+  En primer lugar, se ejecutó el script considerando la distancia de la cámara positiva y el ángulo de rotación negativo, siendo este ángulo el mismo que se había obtenido al restar a 90º de rotación el ángulo que se estaba utilizando hasta ahora (ángulo que forma la horizontal con la dirección de la lente).
 
+  ![Resultados pinhole con Z positiva y angulo negativo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20y%20angulo%20negativo.png)
+
+  Y probando a rotar 180º mediante software la cámara con estas consideraciones:
+
+  ![Ejecucion pinhole con 180 rotados](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Ejecucion%20pinhole%20%20con%20Z%20positiva%20y%20angulo%20negativo%20rotado%20180.jpeg)
+  ![Resultados pinhole con Z positiva y angulo negativo rotado 180](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20con%20Z%20positiva%20y%20angulo%20negativo%20rotado%20180.png)
+  
 
 * ### Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
    
