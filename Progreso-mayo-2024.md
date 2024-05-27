@@ -18,7 +18,7 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Pruebas con otra inclinación de cámara en el script pinhole.py para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-otra-inclinaci%C3%B3n-de-c%C3%A1mara-en-el-script-pinholepy-para-calcular-las-coordenadas-del-mundo-real-a-partir-de-coordenadas-de-imagen-utilizando-una-%C3%BAnica-c%C3%A1mara-calibrada-basada-en-geometr%C3%ADa-anal%C3%ADtica-mediante-un-visualizador-de-puntos-en-v%C3%ADdeo)
 
-
+* [Modificaciones en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos]()
 
 ## SEMANA 47 (29/04/2024-05/05/2024)
 * ### Pruebas con otro script para calcular las coordenadas del mundo real a partir de coordenadas de imagen utilizando una única cámara calibrada basada en geometría analítica mediante un visualizador de puntos en vídeo
@@ -200,3 +200,5 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
   ![Resultados pinhole angulo distinto](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20pinhole%20prueba%20angulo%20distinto.png)
 
   Lo cuál refleja que el cálculo del ángulo en esta ocasión fue más certero, puesto que los resultados obtenidos se acercaron bastante más a los reales que en la anterior ocasión, con el ángulo de aproximadamente 25º de inclinación de la cámara, y demostrando que los valores obtenidos son buenos tanto a lo largo del EJE X como a lo largo del EJE Y, como se muestra en las tablas y en el vídeo [Prueba de pinhole con otro angulo en EJE Y.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20de%20pinhole%20con%20otro%20angulo%20en%20EJE%20Y.mp4), que muestra cómo se detecta el post-it a lo largo del EJE Y, y los resultados que se obtienen en las distintas posiciones, que son los reflejados en las tablas.
+
+* ### Modificaciones en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos
