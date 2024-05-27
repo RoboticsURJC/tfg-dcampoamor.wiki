@@ -208,8 +208,17 @@ __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Para ello, en primer lugar, se modificó el hecho de que se detectase únicamente un punto simultáneamente y se mostrase por pantalla, para que se detectasen todos aquellos puntos que cumplieran con la premisa del color, modificando la función `detect_color` para que devolviera todos los centroides de los contornos detectados, procesándolos para calcular sus coordenadas 3D y la distancia a la cámara, y dibujando todos los puntos y sus distancias en el frame.
 
-  Lo siguiente que se llevó a cabo fue diferenciar varias detecciones, de tal manera que al mostrarse a la vez por pantalla, se pudieran identificar con letras y números, siguiendo estas etiquetas la siguiente nomenclatura: P1, P2 ...
+  Lo siguiente que se llevó a cabo fue diferenciar varias detecciones, de tal manera que al mostrarse a la vez por pantalla, se pudieran identificar con letras y números, siguiendo estas etiquetas la siguiente nomenclatura: P1, P2...
 
-   
+  Para combinar el procesamiento de detección de puntos con OpenCV y la visualización de figuras geométricas usando OpenGL, se usó PyOpenGL para manejar la visualización de OpenGL en conjunto con OpenCV para la detección de puntos, quedando el script estructurado de la siguiente manera:
+
+  * **Configuración de OpenGL:** Se inicializa una ventana OpenGL usando `glutInit`, y se configuran los parámetros de visualización como el color de fondo y las matrices de proyección y modelo.
+
+  * **Detección y Agrupamiento de Puntos:** La función `getPoints` se encarga de detectar los puntos, agruparlos y transformarlos a coordenadas 3D. Estos puntos se almacenan en `points_to_draw`.
+
+  * **Visualización con OpenGL:** La función `display` se encarga de dibujar los puntos y las líneas que los conectan en la ventana de OpenGL. Los puntos detectados se dibujan como puntos y se conectan con líneas.
+
+  * **Bucle Principal:** En el bucle principal, se capturan los frames de la cámara, se detectan los puntos, se agrupan y se transforman, y se actualiza la ventana de OpenGL.
+
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
