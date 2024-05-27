@@ -206,4 +206,10 @@ __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 * ### Modificaciones en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos
   Para poder unificar los scripts con los cuales se calcula la distancia a los puntos detectados ([pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py)) y en el cual se utiliza OpenGL para generar figurar geométricas a partir de puntos obtenidos ([introopengl_linea.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/introopengl_linea.py)), se elaboró el scrip [pinhole_modificado.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_modificado.py).
 
+  Para ello, en primer lugar, se modificó el hecho de que se detectase únicamente un punto simultáneamente y se mostrase por pantalla, para que se detectasen todos aquellos puntos que cumplieran con la premisa del color, modificando la función `detect_color` para que devolviera todos los centroides de los contornos detectados, procesándolos para calcular sus coordenadas 3D y la distancia a la cámara, y dibujando todos los puntos y sus distancias en el frame.
+
+  Lo siguiente que se llevó a cabo fue diferenciar varias detecciones, de tal manera que al mostrarse a la vez por pantalla, se pudieran identificar con letras y números, siguiendo estas etiquetas la siguiente nomenclatura: P1, P2 ...
+
+   
+
 ## SEMANA 51 (27/05/2024-02/06/2024)
