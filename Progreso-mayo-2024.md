@@ -220,5 +220,8 @@ __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
   * **Bucle Principal:** En el bucle principal, se capturan los frames de la cámara, se detectan los puntos, se agrupan y se transforman, y se actualiza la ventana de OpenGL.
 
+  Sin embargo, al ejecutar el script y probar a poner tres puntos, estos sí que eran detectados y diferenciados, pero no se conseguía dibujar nada en la ventana destinada a esto con OpenGL.
+
+  ![Prueba triangulo pinhole modificado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20triangulo%20pinhole%20modificado.png)
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
