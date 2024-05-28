@@ -227,3 +227,4 @@ __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoa
   ![Prueba triangulo pinhole modificado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20triangulo%20pinhole%20modificado.png)
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
+* ### Modificaciones en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos
