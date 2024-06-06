@@ -21,7 +21,7 @@ __[SEMANA 50 (20/05/2024-26/05/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 * [Modificaciones en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#modificaciones-en-el-script-pinhole-para-mostrar-la-reconstrucci%C3%B3n-de-la-figura-geom%C3%A9trica-detectada-a-partir-de-varios-puntos)
 
 __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#semana-51-27052024-02062024)__
-*[Pruebas con OpenGL y generación de figuras geométricas mediante puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-opengl-y-generaci%C3%B3n-de-figuras-geom%C3%A9tricas-mediante-puntos)
+* [Pruebas con OpenGL y generación de figuras geométricas mediante puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024#pruebas-con-opengl-y-generaci%C3%B3n-de-figuras-geom%C3%A9tricas-mediante-puntos)
 
 
 
