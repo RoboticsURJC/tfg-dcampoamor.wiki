@@ -21,5 +21,11 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 ## SEMANA 52 (03/06/2024-09/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante líneas
+  Tras comprobar como poder generar figuras geométricas a partir de puntos generados de manera aleatoria, simulando los puntos detectados, se pasó a volver a intentar reconstruir las figuras geométricas a partir de puntos, combinando el uso de OpenCV para la detección de líneas en frames de video en tiempo real y OpenGL para la representación de esas líneas en una ventana separada en el script [OpenGL_DeteccionLineas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/OpenGL_DeteccionLineas.py).
+
+  ![OpenGL_DeteccionLineas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/OpenGL_DeteccionLineas.png)
+
+  
+
   
   
