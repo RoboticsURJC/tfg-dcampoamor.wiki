@@ -1,1 +1,1 @@
-![Progreso junio 2024]
+![Progreso junio 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Junio%202024.png)
