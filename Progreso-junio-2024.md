@@ -21,11 +21,14 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 ## SEMANA 52 (03/06/2024-09/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante líneas
-  Tras comprobar como poder generar figuras geométricas a partir de puntos generados de manera aleatoria, simulando los puntos detectados, se pasó a volver a intentar reconstruir las figuras geométricas a partir de puntos, combinando el uso de OpenCV para la detección de líneas en frames de video en tiempo real y OpenGL para la representación de esas líneas en una ventana separada en el script [OpenGL_DeteccionLineas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/OpenGL_DeteccionLineas.py).
+  Tras comprobar como poder generar figuras geométricas a partir de puntos generados de manera aleatoria, simulando los puntos detectados, se pasó a volver a intentar representar lineas, combinando el uso de OpenCV para la detección de líneas en frames de video en tiempo real y OpenGL para la representación de esas líneas en una ventana separada en el script [OpenGL_DeteccionLineas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/OpenGL_DeteccionLineas.py).
 
   ![OpenGL_DeteccionLineas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/OpenGL_DeteccionLineas.png)
 
-  
+  Este código, que pese a verse en la imagen que este script se llama pinhole_modificado_prueba.py , finalmente se renombró como [OpenGL_DeteccionLineas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/OpenGL_DeteccionLineas.py). Este programa combina OpenCV y OpenGL para capturar vídeo en tiempo real, detectar líneas y visualizarlas gráficamente. OpenCV captura frames de video de la cámara, detecta líneas y muestra el feed de la cámara en una ventana separada. Las líneas detectadas se almacenan en una variable global para su posterior uso en la visualización con OpenGL.
 
+  OpenGL se encarga de renderizar las líneas detectadas en una ventana gráfica. Se inicializa y configura una ventana de OpenGL con GLUT, definiendo una función de renderizado (`draw_lines`) que limpia los buffers, configura la cámara virtual y dibuja las líneas en amarillo. Un temporizador actualiza y redibuja la ventana cada 16 milisegundos, asegurando una visualización continua y en tiempo real de las líneas detectadas. Este temporizador llama a la función de actualización de la cámara para obtener nuevas líneas y redibujar la ventana, manteniendo la representación sincronizada con el feed de video en tiempo real.
+  
+  En el vídeo [OpenGL_DeteccionLineas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/OpenGL_DeteccionLineas.mp4) se puede ver como funciona este código.
   
   
