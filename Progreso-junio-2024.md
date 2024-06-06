@@ -7,7 +7,7 @@ __[SEMANA 51 (27/05/2024-02/06/2024](https://github.com/RoboticsURJC/tfg-dcampoa
 
 __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-52-03062024-09062024)__
 
-
+* [Pruebas con OpenGL y generación de figuras geométricas mediante líneas]
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -20,3 +20,4 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 
 ## SEMANA 52 (03/06/2024-09/06/2024)
+* ### Pruebas con OpenGL y generación de figuras geométricas mediante líneas
