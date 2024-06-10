@@ -11,6 +11,8 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Visión general de las interfaces de cliente del robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#visi%C3%B3n-general-de-las-interfaces-de-cliente-del-robot)
 
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
@@ -47,4 +49,5 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
      * Entrada: salidas digitales y analógicas y registros de entrada de propósito general.
 
     La funcionalidad RTDE se divide en dos etapas: un procedimiento de configuración y un bucle de sincronización.
-  
+
+* ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC 
