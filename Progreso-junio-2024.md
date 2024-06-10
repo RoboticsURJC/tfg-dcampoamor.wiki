@@ -9,6 +9,8 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Pruebas con OpenGL y generación de figuras geométricas mediante líneas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-con-opengl-y-generaci%C3%B3n-de-figuras-geom%C3%A9tricas-mediante-l%C3%ADneas)
 
+* [Visión general de las interfaces de cliente del robot]()
+
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
@@ -31,4 +33,4 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
   
   En el vídeo [OpenGL_DeteccionLineas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/OpenGL_DeteccionLineas.mp4) se puede ver como funciona este código.
   
-  
+* ### Visión general de las interfaces de cliente del robot
