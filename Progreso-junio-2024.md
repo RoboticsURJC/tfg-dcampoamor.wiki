@@ -11,7 +11,7 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Visión general de las interfaces de cliente del robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#visi%C3%B3n-general-de-las-interfaces-de-cliente-del-robot)
 
-* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
