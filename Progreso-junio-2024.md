@@ -13,6 +13,11 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
 
 * [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
+__[SEMANA 53 (10/06/2024-16/06/2024)]()__
+
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL]()
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
@@ -56,3 +61,8 @@ __[SEMANA 52 (03/06/2024-09/06/204)](https://github.com/RoboticsURJC/tfg-dcampoa
   ![xmlrpc example](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example%20urp.png)
 
   Después de corroborar que todo estaba correctamente configurado, se llevó a cabo la prueba, que se grabó y se puede ver en [xmlrpc_example.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example.mp4).
+
+## SEMANA 53 (10/06/2024-16/06/2024)
+* ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
+
+* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
