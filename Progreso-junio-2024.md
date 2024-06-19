@@ -70,6 +70,7 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Zoom cuadrado OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20cuadrado%20OpenGL.png)
 
+  La ejecución y demostración de este programa se puede ver en los videos [Zoom OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL.mp4) y [Zoom OpenGL PantallaCompleta.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL%20PantallaCompleta.mp4).
   
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
