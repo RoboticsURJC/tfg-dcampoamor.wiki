@@ -63,7 +63,11 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Después de corroborar que todo estaba correctamente configurado, se llevó a cabo la prueba, que se grabó y se puede ver en [xmlrpc_example.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example.mp4).
 
 ## SEMANA 53 (10/06/2024-16/06/2024)
-* ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
+* ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC
+  
+  
+
+* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
   Debido a la imposibilidad de que en los programas en los que se ha modificado en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos se mostrase dicha reconstrucción, se planteó la posibilidad de que esto fuera debido a que se estuviera representando en otra ubicación dentro de la ventana o que estuviera escalado de tal manera que no se pudiera apreciar esta reconstrucción geométrica.
 
   Por esto, se decidió llevar a cabo pruebas basadas en la página [Learn OPenGL](https://learnopengl.com/Getting-started/Camera) y el repositorio de github [pyZPR](https://github.com/agamez/pyZPR), en las cuales se llevaba a cabo un script llamado [zpr.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/zpr.py) que proporciona una introducción básica a cómo configurar una escena 3D utilizando OpenGL en Python con GLFW. Permite interactuar con la cámara para explorar la escena y ajustar el zoom para cambiar la perspectiva visual.
@@ -71,6 +75,3 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Zoom cuadrado OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20cuadrado%20OpenGL.png)
 
   La ejecución y demostración de este programa se puede ver en los videos [Zoom OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL.mp4) y [Zoom OpenGL PantallaCompleta.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL%20PantallaCompleta.mp4).
-  
-
-* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
