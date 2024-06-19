@@ -15,7 +15,7 @@ __[SEMANA 52 (03/06/2024-09/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-53-10062024-16062024)__
 
-* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-con-opengl-y-generaci%C3%B3n-de-figuras-geom%C3%A9tricas-mediante-puntos-1)
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-1)
 
 * [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
 
@@ -64,7 +64,7 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 53 (10/06/2024-16/06/2024)
 * ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC
-  
+  El siguiente paso a probar después de ejecutar el ejemplo recogido en el punto anterior, fue que, en lugar de pasarle una única pose al robot, se le pasaran varias poses en un array, para de este modo, comprobar si el robot seguiría este orden y pudiera alcanzar el número de posiciones facilitadas en el orden establecido.
   
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
