@@ -92,7 +92,13 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 54 (17/06/2024-23/06/2024)
 * ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC 
-  Para poder solventar que no se produjese ningún tipo de movimiento en el robot pese a tener establecida comunicación mediante el protocolo XMLR, se llevaron a cabo varios cambios en el programa [](), que se pasó a guardar en este repositorio como [](): se mantuvo el hecho de no recibir parámetros en la función get_next_pose() y se estructuró el programa de tal manera que simplemente se devuelva una lista predefinida de poses, en lugar de que se espera un diccionario como entrada y se convierta entre diccionarios y listas utilizando funciones que no están definidas en el script, además de eliminar el intento de manejar compatibilidad con Python 2 y Python 3, lo cual reduce la complejidad.  La falta de definición de las funciones poseToList y listToPose en xmlrpc_server_severalpos.py y el manejo incorrecto de los parámetros pueden causar que este último no funcione correctamente y se quede en el estado "Listening to port...".
+  Para poder solventar que no se produjese ningún tipo de movimiento en el robot pese a tener establecida comunicación mediante el protocolo XMLR, se llevaron a cabo varios cambios en el programa [xmlrpc_server_severalpos.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_severalpos.py), que tras estos cambios se pasó a guardar en este repositorio como [xmlrpc_server_3positions.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_3positions.py).
+  Se mantuvo el hecho de no recibir parámetros en la función get_next_pose() y se estructuró el programa de tal manera que simplemente se devolviera una lista predefinida de poses, en lugar de listas que utilizasen funciones que no están definidas en el script y que se utilizaban para el ejemplo con una única pose en [xmlrpc_server.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server.py), como las funciones _poseToList_ y _listToPose_.
+
+  Con todo esto, se consiguió que funcionase el programa, incluyendo la instrucción en un bucle para garantizar que el robot se mueva continuamente a nuevas posiciones proporcionadas por el servidor XML-RPC.
+
+  ![xmlrpc_example_3positions urp.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions%20urp.png)
+
   
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
