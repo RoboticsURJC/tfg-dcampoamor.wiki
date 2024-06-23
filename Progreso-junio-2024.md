@@ -19,11 +19,11 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
 
-__[SEMANA 54 (17/06/2024-23/06/2024)]()__
+__[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-54-17062024-23062024)__
 
-* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-2)
 
-* [Implementación de Zoom y Movimiento con Teclado con OpenGL]()
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-1)
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -74,6 +74,11 @@ __[SEMANA 54 (17/06/2024-23/06/2024)]()__
   El siguiente paso a probar después de ejecutar el ejemplo recogido en el punto anterior, fue que, en lugar de pasarle una única pose al robot, se le pasaran varias poses en un array, para de este modo, comprobar si el robot seguiría este orden y pudiera alcanzar el número de posiciones facilitadas en el orden establecido.
 
   ![lista poses](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/lista_de_poses.png)
+
+  Dado que se te tomó como base el ejemplo recogido en el documento [XMLRPC.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/XMLRPC.pdf), en un principio, en la parte del programa del robot, se siguió utilizando la posición de la herramienta del robot argumento como parámetro en la función get_next_pose(p). Al seguir utilizando este argumento para este caso en el script guardado en este repositorio como [xmlrpc_server_severalpos.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_severalpos.py) e intentar ejecutar el programa, se reprodujo el siguiente error:
+
+  ![Fallo XMLRPC codigo de error 201](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Fallo%20XMLRPC%20codigo%20de%20error%201.jpeg)
+
   
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
