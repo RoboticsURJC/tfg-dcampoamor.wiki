@@ -93,12 +93,16 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 54 (17/06/2024-23/06/2024)
 * ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC 
   Para poder solventar que no se produjese ningún tipo de movimiento en el robot pese a tener establecida comunicación mediante el protocolo XMLR, se llevaron a cabo varios cambios en el programa [xmlrpc_server_severalpos.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_severalpos.py), que tras estos cambios se pasó a guardar en este repositorio como [xmlrpc_server_3positions.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_3positions.py).
+  
   Se mantuvo el hecho de no recibir parámetros en la función get_next_pose() y se estructuró el programa de tal manera que simplemente se devolviera una lista predefinida de poses, en lugar de listas que utilizasen funciones que no están definidas en el script y que se utilizaban para el ejemplo con una única pose en [xmlrpc_server.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server.py), como las funciones _poseToList_ y _listToPose_.
 
-  Con todo esto, se consiguió que funcionase el programa, incluyendo la instrucción en un bucle para garantizar que el robot se mueva continuamente a nuevas posiciones proporcionadas por el servidor XML-RPC.
+  Con todo esto, se consiguió que funcionase el programa, incluyendo la llamada al servidor XML-RPC para obtener la siguiente pose del robot y el comando que mueve el robot a la posición especificada en _next_pose_ en un bucle para garantizar que el robot se mueva continuamente a nuevas posiciones proporcionadas por el servidor XML-RPC.
 
   ![xmlrpc_example_3positions urp.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions%20urp.png)
 
-  
+  En el vídeo [xmlrpc_example_3positions.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions.mp4) se puede observar como el robot va a las 3 posiciones proporcionadas por la lista de poses en el programa de python. El problema es que, las coordenadas de las poses que están configuradas para el robot se refieren al sistema de referencia de la base del robot. 
+
+  Cuando las poses se definen en función de la base del robot y no del TCP, la diferencia entre dos modelos distintos de UR, en este caso se llevó a cabo el ejemplo básico con una sola pose con un UR5e y estas últimas pruebas con un UR3e, puede afectar principalmente en términos de alcance y la configuración de las juntas. Dado que el UR3e tiene un radio de alcance más pequeño (500 mm) comparado con el UR5e (850 mm), las posiciones absolutas en el espacio que son accesibles para el UR5e pueden no estar dentro del alcance del UR3e, y tal y como se puede observar en el vídeo, a pesar de poder ejecutarse el programa, al tratarse de un modo simulación dentro del propio robot, se intentan alcanzar unas posiciones, en las que, seguramente de ejecutarlo y llevarlo a cabo sin este modo, obtendríamos algún tipo de mensaje de error en cuanto a límite de juntas, singularidad de las mismas, errores de colisión y/o errores debidos a la aceleración y velocidad del robot (como por ejemplo _Protective Stop: Velocity limit exceeded_) entre otros.
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
+  
