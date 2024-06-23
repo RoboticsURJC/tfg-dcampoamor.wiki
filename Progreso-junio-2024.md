@@ -17,13 +17,13 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-1)
 
-* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 2D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 2D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-en-2d)
 
 __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-54-17062024-23062024)__
 
 * [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-2)
 
-* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-1)
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-en-3d)
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -105,4 +105,9 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Cuando las poses se definen en función de la base del robot y no del TCP, la diferencia entre dos modelos distintos de UR, en este caso se llevó a cabo el ejemplo básico con una sola pose con un UR5e y estas últimas pruebas con un UR3e, puede afectar principalmente en términos de alcance y la configuración de las juntas. Dado que el UR3e tiene un radio de alcance más pequeño (500 mm) comparado con el UR5e (850 mm), las posiciones absolutas en el espacio que son accesibles para el UR5e pueden no estar dentro del alcance del UR3e, y tal y como se puede observar en el vídeo, a pesar de poder ejecutarse el programa, al tratarse de un modo simulación dentro del propio robot, se intentan alcanzar unas posiciones, en las que, seguramente de ejecutarlo y llevarlo a cabo sin este modo, obtendríamos algún tipo de mensaje de error en cuanto a límite de juntas, singularidad de las mismas, errores de colisión y/o errores debidos a la aceleración y velocidad del robot (como por ejemplo _Protective Stop: Velocity limit exceeded_) entre otros.
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D
+  Dado que se probó con el script [zpr.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/zpr.py) la [Implementación de Zoom y Movimiento con Teclado con OpenGL en 2D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-en-2d), se llevó a cabo un nuevo script llamado [scene_navegation.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/scene_navegation.py) que crea una escena en 3D utilizando OpenGL en Python donde se dibuja un cubo y que permite al usuario interactuar con la escena de dos formas: moviendo la cámara con las teclas de flecha y rotar la figura que se muestra (en este caso un cubo) con el ratón; y controlar el zoom con la rueda del ratón mientras que la posición de la cámara es ajustada según las teclas de flecha presionadas. 
+
+  ![Interaccion con cubo 3D movimiento con raton.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Interaccion%20con%20cubo%203D%20movimiento%20con%20raton.mp4)
+
+  El vídeo [Interaccion con cubo 3D rotacion y traslacion.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Interaccion%20con%20cubo%203D%20rotacion%20y%20traslacion.mp4) es en el que se puede observar el funcionamiento de [scene_navegation.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/scene_navegation.py). 
   
