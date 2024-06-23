@@ -79,7 +79,7 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Fallo XMLRPC codigo de error 201](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Fallo%20XMLRPC%20codigo%20de%20error%201.jpeg)
 
-  
+  Para intentar solventar este fallo, se modificó la función get_next_pose(), que se pasó a utilizar sin argumento, lo que permitió ejecutar el programa sin ningún mensaje de fallo o error. Sin embargo, a pesar de que sí que existía comunicación entre el PC y el robot, consultando en el Símbolo del sistema de Windows (sistema operativo en el que se realizaron las pruebas), se podía observar como aparecía únicamente el mensaje "_Listening on port 50000..._", pero no se producía ningún movimiento en el modo simulación del robot.
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
   Debido a la imposibilidad de que en los programas en los que se ha modificado en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos se mostrase dicha reconstrucción, se planteó la posibilidad de que esto fuera debido a que se estuviera representando en otra ubicación dentro de la ventana o que estuviera escalado de tal manera que no se pudiera apreciar esta reconstrucción geométrica.
@@ -91,7 +91,6 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   La ejecución y demostración de este programa se puede ver en los videos [Zoom OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL.mp4) y [Zoom OpenGL PantallaCompleta.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL%20PantallaCompleta.mp4).
 
 ## SEMANA 54 (17/06/2024-23/06/2024)
-* ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC
-
+* ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC 
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
