@@ -17,13 +17,13 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-1)
 
-* [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 2D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
 
 __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-54-17062024-23062024)__
 
 * [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-con-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc-2)
 
-* [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-1)
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-1)
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -81,10 +81,10 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Para intentar solventar este fallo, se modificó la función get_next_pose(), que se pasó a utilizar sin argumento, lo que permitió ejecutar el programa sin ningún mensaje de fallo o error. Sin embargo, a pesar de que sí que existía comunicación entre el PC y el robot, consultando en el Símbolo del sistema de Windows (sistema operativo en el que se realizaron las pruebas), se podía observar como aparecía únicamente el mensaje "_Listening on port 50000..._", pero no se producía ningún movimiento en el modo simulación del robot.
 
-* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
+* ### Implementación de Zoom y Movimiento con Teclado con OpenGL en 2D
   Debido a la imposibilidad de que en los programas en los que se ha modificado en el script pinhole para mostrar la reconstrucción de la figura geométrica detectada a partir de varios puntos se mostrase dicha reconstrucción, se planteó la posibilidad de que esto fuera debido a que se estuviera representando en otra ubicación dentro de la ventana o que estuviera escalado de tal manera que no se pudiera apreciar esta reconstrucción geométrica.
 
-  Por esto, se decidió llevar a cabo pruebas basadas en la página [Learn OPenGL](https://learnopengl.com/Getting-started/Camera) y el repositorio de github [pyZPR](https://github.com/agamez/pyZPR), en las cuales se llevaba a cabo un script llamado [zpr.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/zpr.py) que proporciona una introducción básica a cómo configurar una escena 3D utilizando OpenGL en Python con GLFW. Permite interactuar con la cámara para explorar la escena y ajustar el zoom para cambiar la perspectiva visual.
+  Por esto, se decidió llevar a cabo pruebas basadas en la página [Learn OPenGL](https://learnopengl.com/Getting-started/Camera) y el repositorio de github [pyZPR](https://github.com/agamez/pyZPR), en las cuales se llevaba a cabo un script llamado [zpr.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/zpr.py) que proporciona una introducción básica a cómo configurar una escena 2D utilizando OpenGL en Python con GLFW. Permite interactuar con la cámara para explorar la escena y ajustar el zoom para cambiar la perspectiva visual.
 
   ![Zoom cuadrado OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20cuadrado%20OpenGL.png)
 
@@ -104,5 +104,5 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Cuando las poses se definen en función de la base del robot y no del TCP, la diferencia entre dos modelos distintos de UR, en este caso se llevó a cabo el ejemplo básico con una sola pose con un UR5e y estas últimas pruebas con un UR3e, puede afectar principalmente en términos de alcance y la configuración de las juntas. Dado que el UR3e tiene un radio de alcance más pequeño (500 mm) comparado con el UR5e (850 mm), las posiciones absolutas en el espacio que son accesibles para el UR5e pueden no estar dentro del alcance del UR3e, y tal y como se puede observar en el vídeo, a pesar de poder ejecutarse el programa, al tratarse de un modo simulación dentro del propio robot, se intentan alcanzar unas posiciones, en las que, seguramente de ejecutarlo y llevarlo a cabo sin este modo, obtendríamos algún tipo de mensaje de error en cuanto a límite de juntas, singularidad de las mismas, errores de colisión y/o errores debidos a la aceleración y velocidad del robot (como por ejemplo _Protective Stop: Velocity limit exceeded_) entre otros.
 
-* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
+* ### Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D
   
