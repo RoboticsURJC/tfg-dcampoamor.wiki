@@ -92,5 +92,7 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 54 (17/06/2024-23/06/2024)
 * ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC 
+  Para poder solventar que no se produjese ningún tipo de movimiento en el robot pese a tener establecida comunicación mediante el protocolo XMLR, se llevaron a cabo varios cambios en el programa [](), que se pasó a guardar en este repositorio como [](): se mantuvo el hecho de no recibir parámetros en la función get_next_pose() y se estructuró el programa de tal manera que simplemente se devuelva una lista predefinida de poses, en lugar de que se espera un diccionario como entrada y se convierta entre diccionarios y listas utilizando funciones que no están definidas en el script, además de eliminar el intento de manejar compatibilidad con Python 2 y Python 3, lo cual reduce la complejidad.  La falta de definición de las funciones poseToList y listToPose en xmlrpc_server_severalpos.py y el manejo incorrecto de los parámetros pueden causar que este último no funcione correctamente y se quede en el estado "Listening to port...".
+  
 
 * ### Implementación de Zoom y Movimiento con Teclado con OpenGL
