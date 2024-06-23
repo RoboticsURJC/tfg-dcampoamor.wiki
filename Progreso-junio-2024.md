@@ -19,6 +19,13 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Implementación de Zoom y Movimiento con Teclado con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl)
 
+__[SEMANA 54 (17/06/2024-23/06/2024)]()__
+
+* [Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+
+* [Implementación de Zoom y Movimiento con Teclado con OpenGL]()
+
+
 ## SEMANA 51 (27/05/2024-02/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
   Dado el problema que se daba a la hora de intentar modificar el programa [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) para que en el mismo script también se reprodujeran las formas detectadas de un color definido en OpenGL, se optó por probar a elaborar en primer lugar un script en python que se denominó [OpenGL_Unificado.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/OpenGL_Unificado.py), que utilizaba OpenGL y en el que se muestran las figuras geométricas que se formaban a partir de una serie de puntos recibidos (simulando los detectados). 
@@ -77,3 +84,9 @@ __[SEMANA 53 (10/06/2024-16/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Zoom cuadrado OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20cuadrado%20OpenGL.png)
 
   La ejecución y demostración de este programa se puede ver en los videos [Zoom OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL.mp4) y [Zoom OpenGL PantallaCompleta.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Zoom%20OpenGL%20PantallaCompleta.mp4).
+
+## SEMANA 54 (17/06/2024-23/06/2024)
+* ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC
+
+
+* ### Implementación de Zoom y Movimiento con Teclado con OpenGL
