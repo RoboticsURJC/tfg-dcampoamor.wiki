@@ -119,9 +119,9 @@ __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
 ## SEMANA 55 (24/06/2024-30/06/2024)  
 * ### Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC
-  Después de lograr que el robot fuera a 3 posiciones distintas provenientes de una lista con estas 3 posiciones, tal y como se puede puede ver en el vídeo [xmlrpc_example_3positions.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions.mp4), se intenta que en vez de repetir estas posiciones de manera continua, se vaya una única vez, como si se tratase de una lista dinámica, de tal manera que, aunque de manera consecutiva según su ubicación en esta lista, no se vuelvan a repetir, modificando el programa de robot también para ello. Al ejecutar el programa [xmlrpc_server_listadinamica.py]() se obtiene lo siguiente en el robot al haberse movido a 2 de estas 3 posiciones:
+  Después de lograr que el robot fuera a 3 posiciones distintas provenientes de una lista con estas 3 posiciones, tal y como se puede puede ver en el vídeo [xmlrpc_example_3positions.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions.mp4), se intenta que en vez de repetir estas posiciones de manera continua, se vaya una única vez, como si se tratase de una lista dinámica, de tal manera que, aunque de manera consecutiva según su ubicación en esta lista, no se vuelvan a repetir, modificando el programa de robot también para ello. Al ejecutar el programa [xmlrpc_server_listadinamica.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_listadinamica.py) se obtiene lo siguiente en el robot al haberse movido a 2 de estas 3 posiciones:
   
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/mensaje%20lista%20dinamica%20xmlrpc_server.png)
+  ![mensaje lista dinamica UR](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/mensaje%20lista%20dinamica%20xmlrpc_server.png)
 
   Donde, si pulsamos en la opción _"Continuar"_ el robot alcanza la posición restante, emitiendo, acto seguido el siguiente mensaje de fallo en la interfaz de robot:
 
