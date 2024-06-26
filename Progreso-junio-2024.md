@@ -27,7 +27,9 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
+* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC]()
 
+* [Uso de filtro de color para su utilización posterior con OpenGL]()
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -116,3 +118,9 @@ __[SEMANA 55 (24/06/2024-30/06/2024)]()__
   El vídeo [Interaccion con cubo 3D movimiento con raton.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Interaccion%20con%20cubo%203D%20movimiento%20con%20raton.mp4) muestra las primeras pruebas en las que se consiguió utilizar unicamente el ratón para hacer zoom y moverse por la escena, mientras que el vídeo [Interaccion con cubo 3D rotacion y traslacion.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Interaccion%20con%20cubo%203D%20rotacion%20y%20traslacion.mp4) es en el que se puede observar el funcionamiento final de [scene_navegation.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/scene_navegation.py) explicado anteriormente. 
 
 ## SEMANA 55 (24/06/2024-30/06/2024)  
+* ### Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC
+
+
+
+
+* ### Uso del filtro de color para su utilización posterior con OpenGL
