@@ -27,9 +27,9 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
-* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-de-listas-din%C3%A1micas-al-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
-* [Uso de filtro de color para su utilización posterior con OpenGL]()
+* [Uso de filtro de color para su utilización posterior con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#uso-del-filtro-de-color-para-su-utilizaci%C3%B3n-posterior-con-opengl)
 
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
@@ -119,7 +119,18 @@ __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
 ## SEMANA 55 (24/06/2024-30/06/2024)  
 * ### Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC
+  Después de lograr que el robot fuera a 3 posiciones distintas provenientes de una lista con estas 3 posiciones, tal y como se puede puede ver en el vídeo [xmlrpc_example_3positions.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example_3positions.mp4), se intenta que en vez de repetir estas posiciones de manera continua, se vaya una única vez, como si se tratase de una lista dinámica, de tal manera que, aunque de manera consecutiva según su ubicación en esta lista, no se vuelvan a repetir, modificando el programa de robot también para ello. Al ejecutar el programa [xmlrpc_server_listadinamica.py]() se obtiene lo siguiente en el robot al haberse movido a 2 de estas 3 posiciones:
+  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/mensaje%20lista%20dinamica%20xmlrpc_server.png)
 
+  Donde, si pulsamos en la opción _"Continuar"_ el robot alcanza la posición restante, emitiendo, acto seguido el siguiente mensaje de fallo en la interfaz de robot:
+
+  Sin embargo, tras pulsar la opción _"Continuar"_ en el popup en la interfaz robot y que este fuera a la posición restante de la lista, si consultamos el Símbolo del sistema de Windows (cmd), se puede observar que, en teoría, el proceso se ha realizado sin ningún tipo de incidencia, finalizando el programa, lo cual no corresponde con lo que realmente ocurre, ya que se debería de alcanzar el último punto previa emisión del popup en el TeachPendant del robot.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/cmd%20xmlrpc_server.png)
+
+  Sin embargo, si miramos en Al intentar ejecutar esto, 
+  
 
 
 
