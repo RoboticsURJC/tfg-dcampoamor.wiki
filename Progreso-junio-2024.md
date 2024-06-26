@@ -127,9 +127,9 @@ __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
   Sin embargo, tras pulsar la opción _"Continuar"_ en el popup en la interfaz robot y que este fuera a la posición restante de la lista, si consultamos el Símbolo del sistema de Windows (cmd), se puede observar que, en teoría, el proceso se ha realizado sin ningún tipo de incidencia, finalizando el programa, lo cual no corresponde con lo que realmente ocurre, ya que se debería de alcanzar el último punto previa emisión del popup en el TeachPendant del robot.
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/cmd%20xmlrpc_server.png)
+  ![cmd](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/cmd%20xmlrpc_server.png)
 
-  Sin embargo, si miramos en Al intentar ejecutar esto, 
+  Este proceso se recoge en el vídeo [xmlrpc_server lista dinamica fallo.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_server%20lista%20dinamica%20fallo.mp4).
   
 
 
