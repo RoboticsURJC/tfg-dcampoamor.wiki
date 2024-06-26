@@ -125,13 +125,24 @@ __[SEMANA 55 (24/06/2024-30/06/2024)]()__
 
   Donde, si pulsamos en la opción _"Continuar"_ el robot alcanza la posición restante, emitiendo, acto seguido el siguiente mensaje de fallo en la interfaz de robot:
 
+  ![Error UR](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Error%20expresion%20UR.png)
+
   Sin embargo, tras pulsar la opción _"Continuar"_ en el popup en la interfaz robot y que este fuera a la posición restante de la lista, si consultamos el Símbolo del sistema de Windows (cmd), se puede observar que, en teoría, el proceso se ha realizado sin ningún tipo de incidencia, finalizando el programa, lo cual no corresponde con lo que realmente ocurre, ya que se debería de alcanzar el último punto previa emisión del popup en el TeachPendant del robot.
 
   ![cmd](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/cmd%20xmlrpc_server.png)
 
   Este proceso se recoge en el vídeo [xmlrpc_server lista dinamica fallo.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_server%20lista%20dinamica%20fallo.mp4).
-  
-
-
+ 
 
 * ### Uso del filtro de color para su utilización posterior con OpenGL
+  Aprovechando la [Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-en-3d), se llevó a cabo el programa [DetectionOpenGL_CameraControl.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/DetectionOpenGL_CameraControl.py) que utiliza OpenCV para la parte de procesamiento de imágenes y detección de color, capturando video y detectando los puntos de color amarillo en tiempo real mediante un filtro de color basado en el espacio de color HSV, y OpenGL para renderizar estos puntos en una ventana. 
+
+  ![OpenGL ptos amarillos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/OpenGL%20points%20amarillo.png)  
+
+  El funcionamiento del programa se recoge en el vídeo [DeteccionOpenGL_CameraControl.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/DeteccionOpenGL_CameraControl.mp4)
+
+  ![DetectionOpenGL_CameraControl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/DetectionOpenGL_CameraControl.png)
+
+  
+
+    
