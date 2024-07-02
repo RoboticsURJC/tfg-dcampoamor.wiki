@@ -25,7 +25,7 @@ __[SEMANA 54 (17/06/2024-23/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Implementación de Zoom y Movimiento con Teclado con OpenGL en 3D](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#implementaci%C3%B3n-de-zoom-y-movimiento-con-teclado-con-opengl-en-3d)
 
-__[SEMANA 55 (24/06/2024-30/06/2024)]()__
+__[SEMANA 55 (24/06/2024-30/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-55-24062024-30062024)__
 
 * [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#pruebas-de-comunicaci%C3%B3n-de-listas-din%C3%A1micas-al-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
