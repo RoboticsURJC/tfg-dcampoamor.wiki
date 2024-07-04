@@ -14,6 +14,13 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Instalación del simulador del robot y pruebas de conexión
   Dado que de esta manera las pruebas con robot son más seguras y se pueden llevar a cabo en cualquier momento y lugar sin necesidad de tener un robot físicamente cerca, se realizó la instalación de [URSim](), que es un en software de simulación que se utiliza para la programación offline y la simulación de programas de robot, y en el cual es posible simular entradas digitales en la página de E/S.
 
-  URsim está hecho para el sistema operativo Linux. Para ejecutar el simulador en otro sistema operativo, se necesita una máquina virtual, que es básicamente un programa en el que se pueden instalar varios sistemas operativos, incluido Linux. Por esto, se decidió instalarlo en  [Oracle VM VirtualBox](https://www.virtualbox.org/). 
+  URsim está hecho para el sistema operativo Linux. Para ejecutar el simulador en otro sistema operativo, se necesita una máquina virtual, que es básicamente un programa en el que se pueden instalar varios sistemas operativos, incluido Linux. Por esto, se decidió instalarlo en  [Oracle VM VirtualBox](https://www.virtualbox.org/).
 
+  Después de instalar URSim, teniendo en cuenta las limitaciones que presenta, donde la más importante de estas limitaciones es que no es posible simular entradas digital/analógica al robot, además de que la configuración de la pantalla táctil y de la red desde la interfaz gráfica de usuario no funcionará, sí que es posible que el robot puede comunicarse a través de TCP/IP si está configurado en la máquina anfitriona, por lo que se intentó probar esta configuración.
+
+  Para esto se buscó la dirección IP del simulador:
+
+  ![ifconfig VM](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ifconfig%20VM.png)
+
+  
   
