@@ -24,6 +24,9 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Después de esto, se puso la dirección IP Ethernet para VirtualBox en rango con la que se había obtenido de ursim. Sin embargo, existía un problema de conectividad.
 
+  ![ping ursim](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ping%20ursim.png)
   ![Estado Ethernet 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Estado%20Ethernet%202.png)
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ping%20ursim.png)
-  
+ 
+  A pesar de esto, se comprobó la conectividad de igual modo a través de [SocketTest](https://sockettest.sourceforge.net), obteniendo el mismo problema.
+
+  ![Connection timed out socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Connection%20timed%20out%20socket.png) 
