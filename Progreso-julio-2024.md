@@ -22,5 +22,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![ifconfig VM](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ifconfig%20VM.png)
 
-  
+  Después de esto, se puso la dirección IP Ethernet para VirtualBox en rango con la que se había obtenido de ursim. Sin embargo, existía un problema de conectividad.
+
+  ![Estado Ethernet 2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Estado%20Ethernet%202.png)
   
