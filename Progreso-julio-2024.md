@@ -29,4 +29,10 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
  
   A pesar de esto, se comprobó la conectividad de igual modo a través de [SocketTest](https://sockettest.sourceforge.net), obteniendo el mismo problema.
 
-  ![Connection timed out socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Connection%20timed%20out%20socket.png) 
+  ![Connection timed out socket](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Connection%20timed%20out%20socket.png)
+
+  Después de esto, se volvió a crear desde cero una nueva máquina virtual con la versión 5.17.0 de Polyscope, y se revisó la configuración de red del simulador, cambiando la opción del adaptador a **_"Adaptador solo anfitrión"_** y volviendo a comprobar la conexión.
+
+  ![URSim Configuration Red](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/URSim%20Configuracion%20Red.png)
+  ![ifconfig y pingVM](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ifconfig%20y%20ping%20VM.png)
+  ![Estado de Ethernet2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Estado%20de%20Ethernet%202.png)
