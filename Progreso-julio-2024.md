@@ -5,7 +5,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Instalación del simulador del robot y pruebas de conexión](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#instalaci%C3%B3n-del-simulador-del-robot-y-pruebas-de-conexi%C3%B3n)
 
-
+* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC]()
 
 ## SEMANA 56 (01/07/2024-07/07/2024)
 * ### Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py
@@ -38,3 +38,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Estado de Ethernet2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Estado%20de%20Ethernet%202.png)
 
   Tras comprobar que después de realizar estos cambios sí que existía conectividad e intercambio de paquetes de datos entre el simulador y el PC anfitrión del mismo, se quiso llevar a cabo la prueba de la funcionalidad de la comunicación del servidor mediante socket. Para esto, se utilizó SocketTest, probando el comando "power on" utilizando el servidor Dashboard, con las direcciones IPs del URSim y del adaptador Ethernet2 en rango y actualizadas, y utilizando el puerto 29999. Esta prueba se puede ver en el vídeo [Prueba URSim socket.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Prueba%20URSim%20socket.mp4). 
+
+  ![Prueba socket URSim](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Prueba%20socket%20URSim.png)
+
+* ### Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC
