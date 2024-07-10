@@ -36,3 +36,5 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![URSim Configuration Red](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/URSim%20Configuracion%20Red.png)
   ![ifconfig y pingVM](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ifconfig%20y%20ping%20VM.png)
   ![Estado de Ethernet2](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Estado%20de%20Ethernet%202.png)
+
+  Tras comprobar que después de realizar estos cambios sí que existía conectividad e intercambio de paquetes de datos entre el simulador y el PC anfitrión del mismo, se quiso llevar a cabo la prueba de la funcionalidad de la comunicación del servidor mediante socket. Para esto, se utilizó SocketTest, probando el comando "power on" utilizando el servidor Dashboard, con las direcciones IPs del URSim y del adaptador Ethernet2 en rango y actualizadas, y utilizando el puerto 29999. Esta prueba se puede ver en el vídeo [Prueba URSim socket.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Prueba%20URSim%20socket.mp4). 
