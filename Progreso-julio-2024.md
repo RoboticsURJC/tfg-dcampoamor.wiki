@@ -5,7 +5,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Instalación del simulador del robot y pruebas de conexión](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#instalaci%C3%B3n-del-simulador-del-robot-y-pruebas-de-conexi%C3%B3n)
 
-* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC]()
+* [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#pruebas-de-comunicaci%C3%B3n-de-listas-din%C3%A1micas-al-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
 ## SEMANA 56 (01/07/2024-07/07/2024)
 * ### Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py
