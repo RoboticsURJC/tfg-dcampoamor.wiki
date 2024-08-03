@@ -9,6 +9,23 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 56 (01/07/2024-07/07/2024)
 * ### Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py
+  Dado que en con el programa [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) únicamente se podía detectar un solo punto amarillo a la vez dentro de la escena (dado que las pruebas que se habían llevado a cabo estaban enfocadas a ver si el programa funcionaba y calculaba correctamente la ubicación en el plano y la distancia a la cámara web utilizada), por lo que si dentro del mismo encuadre se detectaban varios puntos amarillos únicamente se calculaba la distancia y posición de ese punto detectado, pudiendo variar la detección si estos puntos se encontraban muy próximos, pero siempre manteniendo esta única detección, se propuso cambiar esto.
+  
+  ![pinhole.py una deteccion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20%C3%BAnico%20eje.png)
+
+  Para que esto fuera posible, primero se cambiaron los filtros del programa para la detección de color, puesto que, al llevarse a cabo en un entorno en el que existían varios objetos de madera, al ejecutar el programa, se confundía el color de estos elementos con amarillo, teniendo falsas detecciones, por lo que se eligió el verde como nuevo color a detectar.
+
+  ![Filtro de color verde](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Filtro%20de%20color%20verde.png)
+  
+  Después de realizar este cambio, también se incluyeron otros, como por ejemplo, numerar las detecciones para identificarlas.
+
+  ![Deteccion multiple ejemplo camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20multiple%20ejemplo%20camara.png)
+
+  Esto se llevó a cabo, ya que, si se querían detectar varios puntos en un mismo escenario, a la hora de realizar el cálculo de distancia y
+ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué punto correspondería cada distancia y posición.
+
+  ![Deteccion multiple ejemplo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccionmultiple%20ejemplo.png)
+
   
 
 * ### Instalación del simulador del robot y pruebas de conexión
