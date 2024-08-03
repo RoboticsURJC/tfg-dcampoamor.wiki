@@ -17,7 +17,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Filtro de color verde](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Filtro%20de%20color%20verde.png)
   
-  Después de realizar este cambio, también se incluyeron otros, como por ejemplo, numerar las detecciones para identificarlas.
+  Después de realizar este cambio, y de pintar los trozos de post-it de verde para poder realizar las pruebas pertinentes, también se incluyeron otros, como por ejemplo, numerar las detecciones para identificarlas.
 
   ![Deteccion multiple ejemplo camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20multiple%20ejemplo%20camara.png)
 
