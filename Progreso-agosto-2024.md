@@ -1,0 +1,1 @@
+![Progreso agosto 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Agosto%202024.png)
