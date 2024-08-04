@@ -13,7 +13,7 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
   ![pinhole.py una deteccion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20pinhole%20%C3%BAnico%20eje.png)
 
-  Para que esto fuera posible, primero se cambiaron los filtros del programa para la detección de color, puesto que, al llevarse a cabo en un entorno en el que existían varios objetos de madera, al ejecutar el programa, se confundía el color de estos elementos con amarillo, teniendo falsas detecciones, por lo que se eligió el verde como nuevo color a detectar.
+  Para que esto fuera posible, primero se cambiaron los filtros del programa para la detección de color, puesto que, al llevarse a cabo en un entorno en el que existían varios objetos de madera, al ejecutar el programa, se confundía el color de estos elementos con amarillo claro, teniendo falsas detecciones, por lo que se eligió el verde como nuevo color a detectar.
 
   ![Filtro de color verde](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Filtro%20de%20color%20verde.png)
   
@@ -60,3 +60,9 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
   ![Prueba socket URSim](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Prueba%20socket%20URSim.png)
 
 * ### Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC
+  Tras solucionar los problemas relacionados con el simulador y dejarlo operativo, se probó a continuar en este con las pruebas de la [SEMANA 55 (24/06/2024-30/06/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#semana-55-24062024-30062024) e intentar que en vez de repetir tres posiciones de manera continua en bucle, se vaya una única vez, como si se tratase de una lista dinámica, de tal manera que, aunque de manera consecutiva según su ubicación en esta lista, no se vuelva a repetir el movimiento hacia estos puntos una vez ya alcanzados y siempre y cuando no se volviera a realizar una hipotética detección en exactamente alguno de los puntos ya alcanzados. 
+
+  ![XMLRPC URSim Lista dinamica OK](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.png)
+
+  Este proceso puede apreciarse en el video [XMLRPC URSim Lista dinamica OK.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.mp4), para el que se utilizó el programa en python [xmlrpc_server_listadinamica_OK.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_listadinamica_OK.py) junto con el programa de robot [xmlrpc_example_listadinamica_OK.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example_listadinamica_OK.urp). 
+
