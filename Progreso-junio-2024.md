@@ -31,7 +31,6 @@ __[SEMANA 55 (24/06/2024-30/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Uso de filtro de color para su utilización posterior con OpenGL](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024#uso-del-filtro-de-color-para-su-utilizaci%C3%B3n-posterior-con-opengl)
 
-__[SEMANA 56 (29/07/2024-04/08/2024)]()__
 
 ## SEMANA 51 (27/05/2024-02/06/2024)
 * ### Pruebas con OpenGL y generación de figuras geométricas mediante puntos
@@ -144,6 +143,6 @@ __[SEMANA 56 (29/07/2024-04/08/2024)]()__
 
   ![DetectionOpenGL_CameraControl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/DetectionOpenGL_CameraControl.png)
 
-## SEMANA 56 (29/07/2024-04/08/2024)
+
 
     
