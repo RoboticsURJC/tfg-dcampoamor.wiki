@@ -7,6 +7,9 @@ __[SEMANA 56 (01/07/2024-07/07/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación de listas dinámicas al robot mediante el método de llamada de procedimiento remoto XML-RPC](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#pruebas-de-comunicaci%C3%B3n-de-listas-din%C3%A1micas-al-robot-mediante-el-m%C3%A9todo-de-llamada-de-procedimiento-remoto-xml-rpc)
 
+__[SEMANA 57 (29/07/2024-04/08/2024)]()__
+* [Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py]()
+
 ## SEMANA 56 (01/07/2024-07/07/2024)
 * ### Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py
   Dado que en con el programa [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) únicamente se podía detectar un solo punto amarillo a la vez dentro de la escena (dado que las pruebas que se habían llevado a cabo estaban enfocadas a ver si el programa funcionaba y calculaba correctamente la ubicación en el plano y la distancia a la cámara web utilizada), por lo que si dentro del mismo encuadre se detectaban varios puntos amarillos únicamente se calculaba la distancia y posición de ese punto detectado, pudiendo variar la detección si estos puntos se encontraban muy próximos, pero siempre manteniendo esta única detección, se propuso cambiar esto.
@@ -68,5 +71,5 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK%20info.png)
 
-  
-
+## SEMANA 57 (29/07/2024-04/08/2024)  
+* ### Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py
