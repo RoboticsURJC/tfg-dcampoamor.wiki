@@ -64,5 +64,13 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
   ![XMLRPC URSim Lista dinamica OK](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.png)
 
-  Este proceso puede apreciarse en el video [XMLRPC URSim Lista dinamica OK.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.mp4), para el que se utilizó el programa en python [xmlrpc_server_listadinamica_OK.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_listadinamica_OK.py) junto con el programa de robot [xmlrpc_example_listadinamica_OK.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example_listadinamica_OK.urp). 
+  Este proceso puede apreciarse en el video [XMLRPC URSim Lista dinamica OK.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.mp4). 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK.png)
+
+  Sin embargo, en este vídeo no se aprecian las últimas modificaciones que se aplicaron, donde en el programa en python se añadió información sobre el estado del robot en ese momento en función de las posiciones detectadas que se incluían en la lista tales como _"Moviendo a la posición: {pose}"_ si el robot se encuentra yendo a esa posición o _"Esperando siguiente posición..."_ en caso de estar esperando una posición nueva. Estas modificaciones se incluyen en el programa en python [xmlrpc_server_listadinamica_OK.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server_listadinamica_OK.py) junto con el programa de robot [xmlrpc_example_listadinamica_OK.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example_listadinamica_OK.urp). 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/XMLRPC%20URSim%20Lista%20dinamica%20OK%20info.png)
+
+  
 
