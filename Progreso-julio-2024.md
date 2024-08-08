@@ -73,7 +73,13 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
 ## SEMANA 57 (29/07/2024-04/08/2024)  
 * ### Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py
-  Después de lo conseguido con [Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#detecci%C3%B3n-de-m%C3%A1s-de-un-objeto-proyecci%C3%B3n-de-sus-centroides-y-c%C3%A1lculo-de-las-distancias-y-coordenadas-con-pinholepy), se probó a modificar el programa [pinhole_deteccionmultiple.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_deteccionmultiple.py) para que, el programa resultante capturase y procesase los puntos detectados y los mostrase en una ventana distinta utilizando OpenGL, en la que se utilizasen las capacidades de navegación, funciones y funcionalidades del programa [scene_navigation.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/scene_navegation.py). Esto fue posible ya que, al usar **threading** funcionalidades (captura de cámara y visualización con OpenGL) esto se podía ejecutar simultáneamente.
+  Después de lo conseguido con [Detección de más de un objeto, proyección de sus centroides y cálculo de las distancias y coordenadas con pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024#detecci%C3%B3n-de-m%C3%A1s-de-un-objeto-proyecci%C3%B3n-de-sus-centroides-y-c%C3%A1lculo-de-las-distancias-y-coordenadas-con-pinholepy), se probó a modificar el programa [pinhole_deteccionmultiple.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_deteccionmultiple.py) para que, el programa resultante capturase y procesase los puntos detectados y los mostrase en una ventana distinta utilizando OpenGL, en la que se utilizasen las capacidades de navegación, funciones y funcionalidades del programa [scene_navigation.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/openglhw/scene_navegation.py). 
+
+  Ejecutar ambas funcionalidades de manera simultánea (captura de cámara y visualización con OpenGL), fue posible gracias al **threading**. El threading es un concepto en la programación que permite que un programa ejecute múltiples operaciones dentro de un solo proceso, siendo una forma de realizar multitarea dentro de una aplicación, aprovechando el paralelismo en la ejecución de tareas. Basándome en esto, y tras probar diferentes formas de poder incluir las funciones de un programa en otro y hacerlos funcionar de manera simultánea, se llegó a conseguir que la detección de cuatro puntos verdes se vieran en la ventana con OpenGL de la siguiente manera:
+
+  ![pinhole_openGL puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20puntos.png)
+
+  
 
 
 
