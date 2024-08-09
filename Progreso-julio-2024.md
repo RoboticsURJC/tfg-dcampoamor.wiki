@@ -81,7 +81,7 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
   ![representacion puntos rojos OpenGL ](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Representaci%C3%B3n%20puntos%20OpenGL.png)
 
-  Donde se pueden apreciar que los puntos detectados mediante la cámara, se reflejan en una ventana paralela utilizando OpenGL en color rojo. Sin embargo, para hacer que estos puntos fueran más grandes y de un color con mayor contraste sobre el fondo de color negro, se ajustó el tamaño de los puntos y el color en la función `draw_points` dentro del código OpenGL.Estascmodificaciones fueron las siguientes:
+  Donde se pueden apreciar que los puntos detectados mediante la cámara, se reflejan en una ventana paralela utilizando OpenGL en color rojo. Sin embargo, para hacer que estos puntos fueran más grandes y de un color con mayor contraste sobre el fondo de color negro, se ajustó el tamaño de los puntos y el color en la función `draw_points` dentro del código OpenGL. Estas modificaciones fueron las siguientes:
 
   * **glPointSize(5.0)**: Esta línea establece el tamaño de los puntos en 5.0, haciéndolos más grandes.
   * **glColor3f(0.0, 1.0, 0.0)**: Esta línea cambia el color de los puntos a verde, que es más contrastante con el fondo negro. 
