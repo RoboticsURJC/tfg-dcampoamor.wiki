@@ -92,6 +92,7 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
   ![pinhole_openGL puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20puntos.png)
 
+  Se puede ver el proceso completo de la detección y representación de los puntos en el vídeo [pinhole_openGL puntos.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20puntos.mp4).
   
   
 
