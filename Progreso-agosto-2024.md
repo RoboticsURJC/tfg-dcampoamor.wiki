@@ -47,8 +47,9 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Cuando detectas los puntos en la imagen y los usas directamente para dibujar una figura geométrica, el orden en el que los puntos se conectan es crucial. Si los puntos no están ordenados de una manera que represente una forma geométrica clara, como un cuadrado o triángulo, OpenGL simplemente conecta los puntos en el orden en el que se los das, lo que puede resultar en líneas cruzadas o formas inesperadas como se puede observar en la imagen anterior. 
   De igual manera, los puntos detectados en la imagen son puntos en un espacio 2D que luego se transforman a coordenadas 3D, por lo que si estos puntos no están correctamente proyectados o si están muy cerca en el espacio 3D, cualquier pequeño error en la posición o perspectiva puede causar que las líneas dibujadas entre los puntos se crucen o no formen una figura cerrada. Esto, además de las transformaciones como rotaciones, escalados y traslaciones pueden amplificar los pequeños errores en las posiciones de los puntos, haciendo que una figura que parecía correcta en una vista específica se distorsione cuando cambias la perspectiva o aplicas zoom en la escena.
 
-  
+  Una vez conocido y sabido esto, para resolver el problema y garantizar que se dibuje una figura geométrica sólida como un cuadrado o un triángulo, se aseguraró que los puntos se ordenen correctamente antes de dibujarlos. Para esto, se utilizó el cálculo del centroide (el centro de todos los puntos) y luego se ordenararon los puntos por el ángulo que forman respecto al centroide.
 
+  ![pinhole_openGL ventana cuadrado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20cuadrado.png)
 
-  
+  Se calcula el centroide (punto central) de todos los puntos detectados utilizando `np.mean(detected_points, axis=0)`, que promedia las coordenadas X, Y y Z de todos los puntos, mientras que el ordenamiento de puntos según el ángulo se define con una función interna llamada `angle_from_centroid` que toma un punto y calcula el ángulo que forma con respecto al centroide usando la función `np.arctan2` que devuelve el ángulo (en radianes) entre el eje X positivo y el punto (x, y) medido desde el origen, siendo este ángulo el utilizado para ordenar los puntos.
   
