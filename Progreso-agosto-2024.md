@@ -29,6 +29,15 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![pinhole_openGL puntos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20puntos.png)
 
+  Se puede ver el proceso completo de la detección y representación de los puntos en el vídeo [pinhole_openGL puntos.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20puntos.mp4).
+
 ## SEMANA 58 (05/07/2024-11/08/2024
 * ### Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py
-  Después de conseguir representar los puntos detectados, para unir los puntos detectados y formar una figura geométrica en la ventana de OpenGL, podemos modificar la función `draw_points` para que dibuje líneas entre los puntos detectados. Esto se puede lograr utilizando `GL_LINES` o `GL_LINE_STRIP` en lugar de `GL_POINTS`.
+  Después de conseguir representar los puntos detectados, para unir los puntos detectados y formar una figura geométrica en la ventana de OpenGL, se modificó la función `draw_points` para que dibujase líneas entre los puntos detectados. Esto se logró utilizando `GL_LINES` o `GL_LINE_STRIP` en lugar de `GL_POINTS`.
+
+  ![pinhole_openGL ventana union lineas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20union%20lineas.png)
+
+  En esta versión del código, se ha añadido un bloque `glBegin(GL_LINE_STRIP)` y `glEnd()` dentro de la función `draw_points` para dibujar líneas que conectan los puntos detectados. El código sigue dibujando los puntos con `GL_POINTS `para que los puntos individuales sean visibles, y luego se dibujan las líneas entre ellos para formar la figura geométrica. Sin embargo, con estas modificaciones, a pesar de conseguir que los puntos detectados se conectarán mediante líneas, formando una figura geométrica en la ventana de OpenGL, se unían sin formar una figura geométrica clara, tal y como se puede ver en la imagen anterior.
+
+  
+  
