@@ -43,5 +43,12 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![pinhole_openGL ventana cuadrado openGL line loop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20cuadrado%20openGL%20line%20loop.png)
 
+  El comportamiento que puede observarse, donde las líneas no forman una figura geométrica coherente, puede explicarse por varios factores relacionados con cómo OpenGL y los datos de los puntos están siendo manejados. 
+  Cuando detectas los puntos en la imagen y los usas directamente para dibujar una figura geométrica, el orden en el que los puntos se conectan es crucial. Si los puntos no están ordenados de una manera que represente una forma geométrica clara, como un cuadrado o triángulo, OpenGL simplemente conecta los puntos en el orden en el que se los das, lo que puede resultar en líneas cruzadas o formas inesperadas como se puede observar en la imagen anterior. 
+  De igual manera, los puntos detectados en la imagen son puntos en un espacio 2D que luego se transforman a coordenadas 3D, por lo que si estos puntos no están correctamente proyectados o si están muy cerca en el espacio 3D, cualquier pequeño error en la posición o perspectiva puede causar que las líneas dibujadas entre los puntos se crucen o no formen una figura cerrada. Esto, además de las transformaciones como rotaciones, escalados y traslaciones pueden amplificar los pequeños errores en las posiciones de los puntos, haciendo que una figura que parecía correcta en una vista específica se distorsione cuando cambias la perspectiva o aplicas zoom en la escena.
+
+  
+
+
   
   
