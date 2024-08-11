@@ -51,5 +51,5 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![pinhole_openGL ventana cuadrado](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20cuadrado.png)
 
-  Se calcula el centroide (punto central) de todos los puntos detectados utilizando `np.mean(detected_points, axis=0)`, que promedia las coordenadas X, Y y Z de todos los puntos, mientras que el ordenamiento de puntos según el ángulo se define con una función interna llamada `angle_from_centroid` que toma un punto y calcula el ángulo que forma con respecto al centroide usando la función `np.arctan2` que devuelve el ángulo (en radianes) entre el eje X positivo y el punto (x, y) medido desde el origen, siendo este ángulo el utilizado para ordenar los puntos.
+  El cálculo del centroide (punto central) de todos los puntos detectados se realiza utilizando `np.mean(detected_points, axis=0)`, que promedia las coordenadas X, Y y Z de todos los puntos, mientras que el ordenamiento de puntos según el ángulo se define con una función interna llamada `angle_from_centroid` que toma un punto y calcula el ángulo que forma con respecto al centroide usando la función `np.arctan2` que devuelve el ángulo (en radianes) entre el eje X positivo y el punto (x, y) medido desde el origen, siendo este ángulo el utilizado para ordenar los puntos.
   
