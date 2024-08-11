@@ -55,3 +55,8 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![codigo figura geometrica cerrada](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/codigo%20figura%20geometrica%20cerrada.png)
   
+  Tras solventar esto, también se llevaron a cabo pruebas con otras figuras geométricas, como triángulos, a partir de 3 puntos para probar la robustez del programa.
+
+  ![pinhole_openGL triangulo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20triangulo.png)
+
+  EL código utilizado para poder conseguir todo esto ha sido [pinhole_openGL.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_openGL.py), además, se pueden ver ejemplos de este en los vídeos [pinhole_openGL triangulos.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20triangulos.mp4) y [pinhole_openGL OK.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20OK.mp4).
