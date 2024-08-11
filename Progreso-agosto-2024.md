@@ -37,7 +37,11 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![pinhole_openGL ventana union lineas](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20union%20lineas.png)
 
-  En esta versión del código, se ha añadido un bloque `glBegin(GL_LINE_STRIP)` y `glEnd()` dentro de la función `draw_points` para dibujar líneas que conectan los puntos detectados. El código sigue dibujando los puntos con `GL_POINTS `para que los puntos individuales sean visibles, y luego se dibujan las líneas entre ellos para formar la figura geométrica. Sin embargo, con estas modificaciones, a pesar de conseguir que los puntos detectados se conectarán mediante líneas, formando una figura geométrica en la ventana de OpenGL, se unían sin formar una figura geométrica clara, tal y como se puede ver en la imagen anterior.
+  En esta versión del código, se ha añadido un bloque `glBegin(GL_LINE_STRIP)` y `glEnd()` dentro de la función `draw_points` para dibujar líneas que conectan los puntos detectados. Con esto, el código sigue dibujando los puntos con `GL_POINTS `para que los puntos individuales sean visibles, y luego se dibujan las líneas entre ellos para formar la figura geométrica. Sin embargo, con estas modificaciones, a pesar de conseguir que los puntos detectados se conectarán mediante líneas, formando una figura geométrica en la ventana de OpenGL, se unían sin formar una figura geométrica clara, tal y como se puede ver en la imagen anterior.
+
+  Para asegurarnos de que la figura geométrica dibujada sea cerrada, se usó `GL_LINE_LOOP` en lugar de `GL_LINE_STRIP`. Esto conecta automáticamente el último punto con el primero, cerrando así la figura geométrica.
+
+  ![pinhole_openGL ventana cuadrado openGL line loop](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20ventana%20cuadrado%20openGL%20line%20loop.png)
 
   
   
