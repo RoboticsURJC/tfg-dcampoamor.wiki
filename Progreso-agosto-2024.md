@@ -6,6 +6,10 @@ __[SEMANA 57 (29/07/2024-04/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#semana-58-05072024-11082024)__
 * [Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#generaci%C3%B3n-de-figuras-geom%C3%A9tricas-en-opengl-a-partir-de-los-puntos-detectados-por-el-programa-pinholepy-1)
 
+__[SEMANA 59 (12/08/2024-18/08/2024)]()__
+
+* [Elaboración de la memoria]()
+
 
 
 ## SEMANA 57 (29/07/2024-04/08/2024)
@@ -60,3 +64,7 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![pinhole_openGL triangulo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20triangulo.png)
 
   El código utilizado para poder conseguir todo esto ha sido [pinhole_openGL.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_openGL.py), además, se pueden ver ejemplos de este en los vídeos [pinhole_openGL triangulos.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20triangulos.mp4) y [pinhole_openGL OK.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/pinhole_openGL%20OK.mp4).
+
+## SEMANA 59 (12/08/2024-18/08/2024)
+* ### Elaboración de la memoria
+De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
