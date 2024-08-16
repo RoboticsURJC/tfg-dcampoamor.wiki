@@ -6,7 +6,7 @@ __[SEMANA 57 (29/07/2024-04/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#semana-58-05072024-11082024)__
 * [Generación de figuras geométricas en OpenGL a partir de los puntos detectados por el programa pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#generaci%C3%B3n-de-figuras-geom%C3%A9tricas-en-opengl-a-partir-de-los-puntos-detectados-por-el-programa-pinholepy-1)
 
-__[SEMANA 59 (12/08/2024-18/08/2024)]()__
+__[SEMANA 59 (12/08/2024-18/08/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#semana-59-12082024-18082024)__
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#elaboraci%C3%B3n-de-la-memoria)
 
