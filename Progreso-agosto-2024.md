@@ -8,7 +8,7 @@ __[SEMANA 58 (05/07/2024-11/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 59 (12/08/2024-18/08/2024)]()__
 
-* [Elaboración de la memoria]()
+* [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#elaboraci%C3%B3n-de-la-memoria)
 
 
 
@@ -67,4 +67,4 @@ __[SEMANA 59 (12/08/2024-18/08/2024)]()__
 
 ## SEMANA 59 (12/08/2024-18/08/2024)
 * ### Elaboración de la memoria
-De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+  De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
