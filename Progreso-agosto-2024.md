@@ -10,6 +10,11 @@ __[SEMANA 59 (12/08/2024-18/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024#elaboraci%C3%B3n-de-la-memoria)
 
+__[SEMANA 60 (26/08/2024-01/09/2024)]()__
+
+* [Instalación de VNC en Ubuntu]()
+
+* [Elaboración de la memoria]()
 
 
 ## SEMANA 57 (29/07/2024-04/08/2024)
@@ -68,3 +73,9 @@ __[SEMANA 59 (12/08/2024-18/08/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 59 (12/08/2024-18/08/2024)
 * ### Elaboración de la memoria
   De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
+
+## SEMANA 60 (26/08/2024-01/09/2024)
+* ### Instalación de VNC en Ubuntu
+
+* ### Elaboración de la memoria
+   De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
