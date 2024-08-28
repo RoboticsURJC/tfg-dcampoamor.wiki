@@ -76,15 +76,14 @@ __[SEMANA 60 (26/08/2024-01/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 60 (26/08/2024-01/09/2024)
 * ### Instalación de VNC en Ubuntu
-  Debido a las dificultades de instalar el simulador [URSim](https://www.universal-robots.com/download/software-e-series/simulator-non-linux/offline-simulator-e-series-ur-sim-for-non-linux-5126-lts/) en la versión de Linux Ubuntu 22.04, tal y como se detalla en el documento [Installing URSIM on ubuntu 22.04](https://forum.universal-robots.com/t/installing-ursim-on-ubuntu-22-04/23166), ya que Ubuntu 22.04 ya no soporta lib32gcc1, siendo un requisito para instalar el simulador, y dado que instalar lib32gcc-s1 que reemplaza este paquete, no ayuda ya que libxmlrpc-c-ur depende del paquete antiguo, se decidió instalar [RealVNC Viewer](https://www.realvnc.com/es/connect/download/viewer/linux/?lai_sr=0-4&lai_sl=l) para Linux para poder hacer al menos pruebas con el robot y llevar a cabo pruebas con el programa [pinhole_openGL.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_openGL.py).
-
-  Para ello, se descargó el archivo DEB x 64 de la página de [RealVNC Viewer](https://www.realvnc.com/es/connect/download/viewer/linux/?lai_sr=0-4&lai_sl=l), se navegó a la carpeta de descargas y se instaló utilizando el comando:
-
-  ```
-  sudo dpkg -i VNC-Viewer-7.12.1-Linux-x64.deb
-  ```
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/VNC%20Debian.jpeg)
+  Debido a las dificultades de instalar el simulador [URSim](https://www.universal-robots.com/download/software-e-series/simulator-non-linux/offline-simulator-e-series-ur-sim-for-non-linux-5126-lts/) en la versión de Linux Ubuntu 22.04, tal y como se detalla en el documento [Installing URSIM on ubuntu 22.04](https://forum.universal-robots.com/t/installing-ursim-on-ubuntu-22-04/23166), ya que Ubuntu 22.04 ya no soporta lib32gcc1, siendo un requisito para instalar el simulador, y dado que instalar lib32gcc-s1 que reemplaza este paquete, no ayuda ya que libxmlrpc-c-ur depende del paquete antiguo, se decidió instalar [RealVNC Viewer](https://www.realvnc.com/es/connect/download/viewer/linux/?lai_sr=0-4&lai_sl=l) para Linux para poder hacer al menos pruebas con el robot y llevar a cabo pruebas con el programa [pinhole_openGL.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_openGL.py), descargando para ello, el archivo DEB x 64 de la página de [RealVNC Viewer](https://www.realvnc.com/es/connect/download/viewer/linux/?lai_sr=0-4&lai_sl=l).
   
+  ![Debian](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/VNC%20Debian.jpeg)
+  
+  Después de esto, se navegó hasta la carpeta de descargas y se instaló, arrancando el programa para comprobar que funcionase posteriormente.
+
+  ![VNC terminal instalacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Instalacion%20VNC%20Viewer%20terminal.png)
+
 
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
