@@ -84,6 +84,7 @@ __[SEMANA 60 (26/08/2024-01/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![VNC terminal instalacion](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Instalacion%20VNC%20Viewer%20terminal.png)
 
+  ![VNC Viewer Linux](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/VNC%20Viewer%20Linux.png)
 
 * ### Elaboración de la memoria
    De manera paralela a la consecución de pruebas, se continuó con la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
