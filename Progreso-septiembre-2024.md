@@ -1,9 +1,9 @@
 ![Progreso septiembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Septiembre%202024.png)
 
 __[SEMANA 61 (09/09/2024-15/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-61-09092024-15092024)__
-* [Elaboración del _Capítulo 2: Estado del arte _de la memoria]
-* [Aplicación de correcciones del _Capítulo 1: Introducción_ de la memoria]
-* [Primeras pruebas de comunicación y uso de pinhole.py con robot real]
+* [Elaboración del _Capítulo 2: Estado del arte _ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#elaboraci%C3%B3n-del-_cap%C3%ADtulo-2-estado-del-arte-_de-la-memoria)
+* [Aplicación de correcciones del _Capítulo 1: Introducción_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#aplicaci%C3%B3n-de-correcciones-del-cap%C3%ADtulo-1-introducci%C3%B3n-de-la-memoria)
+* [Primeras pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#primeras-pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
 
 __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-62-16092024-22092024)__
 * []
