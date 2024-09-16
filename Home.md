@@ -45,6 +45,9 @@ Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación 
 * [Abril 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2024)
 * [Mayo 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024)
 * [Junio 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2024)
+* [Julio 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024)
+* [Agosto 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024)
+* [Septiembre 2024]
 
 ## Tutor
 Julio Vega ([jmvega](https://github.com/jmvega))
