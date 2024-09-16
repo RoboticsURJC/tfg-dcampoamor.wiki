@@ -11,7 +11,7 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 
 ## SEMANA 61 (09/09/2024-15/09/2024) 
-* ### Elaboración del _Capítulo 2: Estado del arte _de la memoria
+* ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
 
 * ### Aplicación de correcciones del _Capítulo 1: Introducción_ de la memoria
 
