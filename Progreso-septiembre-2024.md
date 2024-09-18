@@ -6,7 +6,7 @@ __[SEMANA 61 (09/09/2024-15/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Primeras pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#primeras-pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
 
 __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-62-16092024-22092024)__
-* [Pruebas de comunicación y uso de pinhole.py con robot real]
+* [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
 
 
 
