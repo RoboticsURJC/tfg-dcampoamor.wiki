@@ -28,6 +28,10 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Debido a esto, se intentó verificar que la conexión era buena realizando ping desde el ordenador al robot, obteniendo respuesta, por lo que se descartó un problema de conectividad.
 
   ![ping UR](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/ping%20UR.png) 
+
+  Tras comprobar esto, se realizaron algunos cambios en los distontos programas y se volvió a probar, obteniendo que el robot únicamente se movía a la posición _Home_ o _Casa_ porque así estaba definido en el programa de robot. En el vídeo [Primeras pruebas con pinhole y robot real.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primeras%20pruebas%20con%20pinhole%20y%20robot%20real.mp4) se puede observar como ejecutando el programa en el robot real en modo simulación por seguridad, se mueve a un punto representado con una esfera verde en los gráficos que correspondería a esta posición de _Casa_ .
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primera%20prueba%20con%20pinhole%20y%20robot%20real.png)
   
 
   
