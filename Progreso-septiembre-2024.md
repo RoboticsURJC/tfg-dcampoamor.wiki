@@ -7,6 +7,7 @@ __[SEMANA 61 (09/09/2024-15/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-62-16092024-22092024)__
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
+* [Elaboración del _Capítulo 2: Estado del arte_ de la memoria]
 
 
 
@@ -31,9 +32,22 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Tras comprobar esto, se realizaron algunos cambios en los distontos programas y se volvió a probar, obteniendo que el robot únicamente se movía a la posición _Home_ o _Casa_ porque así estaba definido en el programa de robot. En el vídeo [Primeras pruebas con pinhole y robot real.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primeras%20pruebas%20con%20pinhole%20y%20robot%20real.mp4) se puede observar como ejecutando el programa en el robot real en modo simulación por seguridad, se mueve a un punto representado con una esfera verde en los gráficos que correspondería a esta posición de _Casa_ .
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primera%20prueba%20con%20pinhole%20y%20robot%20real.png)
+  ![Primera prueba con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primera%20prueba%20con%20pinhole%20y%20robot%20real.png)
   
 
   
 ## SEMANA 62 (16/09/2024-22/09/2024)  
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
+  Debido a la imposibilidad de enviar correctamente las posiciones detectadas al robot, se siguió con esas pruebas.
+  Esta vez se obtuvieron mensajes de error desde el robot.
+
+  ![Error XMLRPC](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20XMLRPC%20Fallo%20con%20excepcion.png)
+ 
+  Este mensaje de error indica un fallo en la comunicación mediante XML-RPC, ya que el sistema no pudo transportar XML al servidor y obtener una respuesta, por lo que podría tratarse a varias razones:la conexión de red, el estado del servidor, puertos bloqueados y/o la aplicación del servidor.
+
+  Dado que la semana anterior no se habían tenido problemas con el puerto 50000, que estaba abierto y no estaba siendo bloqueado por un firewall o por configuraciones de seguridad, se comprobó que la dirección IP no era la correcta.
+
+  Pese a cambiar la dirección IP del ordenador en el programa de robot y configurarla correctamente, no se consiguió que los puntos detectados por [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) se enviaran correctamente al robot y este se moviera.
+
+* ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
+  
