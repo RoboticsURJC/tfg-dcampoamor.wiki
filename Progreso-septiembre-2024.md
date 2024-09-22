@@ -43,9 +43,9 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Error XMLRPC](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20XMLRPC%20Fallo%20con%20excepcion.png)
  
-  Este mensaje de error indica un fallo en la comunicación mediante XML-RPC, ya que el sistema no pudo transportar XML al servidor y obtener una respuesta, por lo que podría tratarse a varias razones:la conexión de red, el estado del servidor, puertos bloqueados y/o la aplicación del servidor.
+  Este mensaje de error indica un fallo en la comunicación mediante XML-RPC, ya que el sistema no pudo transportar XML al servidor y obtener una respuesta, por lo que podría tratarse a varias razones: la conexión de red, el estado del servidor, puertos bloqueados y/o la aplicación del servidor.
 
-  Dado que la semana anterior no se habían tenido problemas con el puerto 50000, que estaba abierto y no estaba siendo bloqueado por un firewall o por configuraciones de seguridad, se comprobó que la dirección IP no era la correcta.
+  Dado que la semana anterior no se había tenido problemas con el puerto 50000, que estaba abierto y no estaba siendo bloqueado por un firewall o por configuraciones de seguridad, se comprobó que la dirección IP no era la correcta.
 
   Pese a cambiar la dirección IP del ordenador en el programa de robot y configurarla correctamente, no se consiguió que los puntos detectados por [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) se enviaran correctamente al robot y este se moviera.
 
