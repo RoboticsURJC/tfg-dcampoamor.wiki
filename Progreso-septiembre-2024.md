@@ -7,8 +7,10 @@ __[SEMANA 61 (09/09/2024-15/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-62-16092024-22092024)__
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
-* [Elaboración del _Capítulo 2: Estado del arte_ de la memoria]
+* [Elaboración del _Capítulo 2: Estado del arte_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-2-estado-del-arte-de-la-memoria-1)
 
+__[SEMANA 63 (23/09/2024-29/09/2024)]()__
+* [Corrección ortográfica de los capítulos]()
 
 
 ## SEMANA 61 (09/09/2024-15/09/2024) 
@@ -52,3 +54,5 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
   Se terminó de escribir el [Capítulo 2: Estado del arte](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo para añadir al [Capítulo 1: Introducción](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex) información más concreta de estudios y artículos relacionados con el tema principal del trabajo.
   
+## SEMANA 63 (22/09/2024-29/09/2024) 
+  * ### Corrección ortográfica de los capítulos
