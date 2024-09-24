@@ -9,8 +9,8 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real)
 * [Elaboración del _Capítulo 2: Estado del arte_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-2-estado-del-arte-de-la-memoria-1)
 
-__[SEMANA 63 (23/09/2024-29/09/2024)]()__
-* [Corrección ortográfica de los capítulos]()
+__[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-63-22092024-29092024)__
+* [Corrección ortográfica de los capítulos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#correcci%C3%B3n-ortogr%C3%A1fica-de-los-cap%C3%ADtulos)
 
 
 ## SEMANA 61 (09/09/2024-15/09/2024) 
@@ -56,3 +56,12 @@ __[SEMANA 63 (23/09/2024-29/09/2024)]()__
   
 ## SEMANA 63 (22/09/2024-29/09/2024) 
   * ### Corrección ortográfica de los capítulos
+  Se utilizó el comando _aspell_ Para pasar el corrector ortográfico por el archivo LaTeX del [Capítulo 1: Introducción](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex), y se repitió el mismo procedimiento para pasarlo por el [Capítulo 2: Estado del arte](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex).
+
+  ```
+  aspell --mode=tex -c capitulo1.tex --language=es
+  ```
+  ![aspell](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/aspell%20LaTeX.png)
+  ![correccion capitulo1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/correccion%20aspell%20capitulo1.png)
+
+  
