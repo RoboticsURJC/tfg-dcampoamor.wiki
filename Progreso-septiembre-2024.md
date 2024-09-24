@@ -50,4 +50,5 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Pese a cambiar la dirección IP del ordenador en el programa de robot y configurarla correctamente, no se consiguió que los puntos detectados por [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) se enviaran correctamente al robot y este se moviera.
 
 * ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
+  Se terminó de escribir el [Capítulo 2: Estado del arte](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo para añadir al [Capítulo 1: Introducción](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex) información más concreta de estudios y artículos relacionados con el tema principal del trabajo.
   
