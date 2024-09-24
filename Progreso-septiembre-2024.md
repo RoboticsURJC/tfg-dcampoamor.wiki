@@ -55,7 +55,7 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Se terminó de escribir el [Capítulo 2: Estado del arte](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo para añadir al [Capítulo 1: Introducción](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex) información más concreta de estudios y artículos relacionados con el tema principal del trabajo.
   
 ## SEMANA 63 (22/09/2024-29/09/2024) 
-  * ### Corrección ortográfica de los capítulos
+* ### Corrección ortográfica de los capítulos
   Se utilizó el comando _aspell_ Para pasar el corrector ortográfico por el archivo LaTeX del [Capítulo 1: Introducción](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex), y se repitió el mismo procedimiento para pasarlo por el [Capítulo 2: Estado del arte](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex).
 
   ```
