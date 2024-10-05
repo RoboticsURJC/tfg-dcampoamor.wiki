@@ -14,7 +14,7 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 
-__[SEMANA 64 (30/09/2024-06/10/2024)]()__
+__[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-64-30092024-06102024)__
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 
 
@@ -85,10 +85,11 @@ __[SEMANA 64 (30/09/2024-06/10/2024)]()__
 
   Estas modificaciones para solventar el error expuesto, conducieron a otros errores como el `IndentationError: expected an indented block`, que indicaba un problema con la indentación del código, por lo que se revisó que la línea `global detected_points` estuviera dentro de la función `get_next_pose`. 
 
+  Después de solucionar esto, se volvió a intentar ejecutar el programa, pero se seguían obteniendo mensajes de error distintos. Esta vez se trataba del siguiente:
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/%C3%8Dndice%20fuera%20de%20intervalo%20el%20tana%C3%B1o%20de%20la%20lista%20es%20inferior%20a%202.png)
 
-
-
+  Este mensaje de error indicaba que se estaba intentando acceder a un índice de una lista (en este caso, `detected_points`) que no existe, porque la lista tiene menos elementos de los que se está intentando acceder. Para arreglar esto se revisó que la lista `detected_points` tuviera elementos `tuples` con al menos dos valores antes de intentar acceder a ellos, ya que la función debe manejar estos casos y evitar que el programa falle.
 
 ## SEMANA 64 (30/09/2024-06/10/2024)
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
