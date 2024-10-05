@@ -11,6 +11,7 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-63-22092024-29092024)__
 * [Corrección ortográfica de los capítulos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#correcci%C3%B3n-ortogr%C3%A1fica-de-los-cap%C3%ADtulos)
+* [Elaboración del _Capítulo 3: Objetivos_ de la memoria]
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 
 __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-64-30092024-06102024)__
@@ -67,6 +68,10 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   ![aspell](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/aspell%20LaTeX.png)
   ![correccion capitulo1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/correccion%20aspell%20capitulo1.png)
+
+* ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
+  De manera paralela a la consecución de pruebas, se empezó a escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria).
+
 
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
   Prosiguiendo con las pruebas con robot real, se introducieron algunos cambios en el ahora único programa [xmlr_server_primeraspruebas_robotreal.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlr_server_primeraspruebas_robotreal.py) (que se siguió llamando [xmlrpc_server.py]() por la estructura de programación), y que combinaba los programas [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) y [xmlrpc_server.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server.py) en un solo script, siguiendo los principales pasos:
