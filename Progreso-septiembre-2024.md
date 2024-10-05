@@ -12,6 +12,8 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-63-22092024-29092024)__
 * [Corrección ortográfica de los capítulos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#correcci%C3%B3n-ortogr%C3%A1fica-de-los-cap%C3%ADtulos)
 
+* [Pruebas de comunicación y uso de pinhole.py con robot real]
+
 
 ## SEMANA 61 (09/09/2024-15/09/2024) 
 * ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
@@ -64,4 +66,9 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![aspell](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/aspell%20LaTeX.png)
   ![correccion capitulo1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/correccion%20aspell%20capitulo1.png)
 
+* ### Pruebas de comunicación y uso de pinhole.py con robot real
+  Prosiguiendo con las pruebas con robot real, se introducieron algunos cambios en el ahora único programa [xmlr_server_primeraspruebas_robotreal.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlr_server_primeraspruebas_robotreal.py) (que se siguió llamando [xmlrpc_example.urp]) que combinaba los programas [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) y [xmlrpc_example.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example.urp) en un solo script, siguiendo los principales pasos:
+    * Iniciar la captura de la cámara en `pinhole_openGL`.
+    * Se usará la función `get_next_pose` del xmlr_server para enviar los puntos detectados a través del servidor XML-RPC.  
   
+  De esta manera se reducían las posibilidades de tener problemas en el envío de puntos desde un programa en python a otro por separado.
