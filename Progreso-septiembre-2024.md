@@ -14,6 +14,9 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 
+__[SEMANA 64 (30/09/2024-06/10/2024)]()__
+* [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
+
 
 ## SEMANA 61 (09/09/2024-15/09/2024) 
 * ### Elaboración del _Capítulo 2: Estado del arte_ de la memoria
@@ -81,3 +84,11 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Para solucionar este problema, se convirtió explícitamente los valores de `numpy.float64` a tipos de datos nativos de Python (`float`) antes de enviarlos al servidor XML-RPC, y se ajustó el código en la función `get_next_pose` para asegurar la conversión adecuada.
 
   Estas modificaciones para solventar el error expuesto, conducieron a otros errores como el `IndentationError: expected an indented block`, que indicaba un problema con la indentación del código, por lo que se revisó que la línea `global detected_points` estuviera dentro de la función `get_next_pose`. 
+
+
+
+
+
+
+## SEMANA 64 (30/09/2024-06/10/2024)
+* ### Pruebas de comunicación y uso de pinhole.py con robot real
