@@ -72,4 +72,12 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
     * Se usará la función `get_next_pose` del [xmlrpc_server.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server.py) para enviar los puntos detectados a través del servidor XML-RPC.  
   
   De esta manera se reducían las posibilidades de tener problemas en el envío de puntos desde un programa en python a otro por separado.
-  Tras llevar a cabo esta combinación e intentar volver a ejecutar la aplicación, 
+  Tras llevar a cabo esta combinación e intentar volver a ejecutar la aplicación, se obtuvieron mensajes de errores como los siguientes:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20XMLRPC%20cannot%20marshal%20class%20numpy%20float64%20objects.png)
+
+  Este error se debía finalmente a que el servidor XML-RPC estaba intentando enviar un objeto de tipo `numpy.float64`, que no es compatible de forma directa con el protocolo XML-RPC. El protocolo solo admite tipos de datos nativos de Python, como `int` y `float`.
+
+  Para solucionar este problema, se convirtió explícitamente los valores de `numpy.float64` a tipos de datos nativos de Python (`float`) antes de enviarlos al servidor XML-RPC, y se ajustó el código en la función `get_next_pose` para asegurar la conversión adecuada.
+
+  Estas modificaciones para solventar el error expuesto, conducieron a otros errores como el `IndentationError: expected an indented block`, que indicaba un problema con la indentación del código, por lo que se revisó que la línea `global detected_points` estuviera dentro de la función `get_next_pose`. 
