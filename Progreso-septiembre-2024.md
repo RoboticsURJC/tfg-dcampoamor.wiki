@@ -67,8 +67,9 @@ __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![correccion capitulo1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/correccion%20aspell%20capitulo1.png)
 
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
-  Prosiguiendo con las pruebas con robot real, se introducieron algunos cambios en el ahora único programa [xmlr_server_primeraspruebas_robotreal.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlr_server_primeraspruebas_robotreal.py) (que se siguió llamando [xmlrpc_example.urp]() por la estructura de programación) que combinaba los programas [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) y [xmlrpc_example.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example.urp) en un solo script, siguiendo los principales pasos:
+  Prosiguiendo con las pruebas con robot real, se introducieron algunos cambios en el ahora único programa [xmlr_server_primeraspruebas_robotreal.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlr_server_primeraspruebas_robotreal.py) (que se siguió llamando [xmlrpc_example.urp]() por la estructura de programación), y que combinaba los programas [pinhole.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole.py) y [xmlrpc_example.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlrpc_example.urp) en un solo script, siguiendo los principales pasos:
     * Iniciar la captura de la cámara en `pinhole_openGL`.
     * Se usará la función `get_next_pose` del xmlr_server para enviar los puntos detectados a través del servidor XML-RPC.  
   
   De esta manera se reducían las posibilidades de tener problemas en el envío de puntos desde un programa en python a otro por separado.
+  Tras llevar a cabo esta combinación e intentar volver a ejecutar la aplicación, 
