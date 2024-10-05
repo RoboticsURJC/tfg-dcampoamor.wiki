@@ -11,7 +11,6 @@ __[SEMANA 62 (16/09/2024-22/09/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 63 (23/09/2024-29/09/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-63-22092024-29092024)__
 * [Corrección ortográfica de los capítulos](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#correcci%C3%B3n-ortogr%C3%A1fica-de-los-cap%C3%ADtulos)
-
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 
 __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#semana-64-30092024-06102024)__
