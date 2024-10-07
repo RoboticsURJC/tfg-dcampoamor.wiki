@@ -117,3 +117,5 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Esto ocurría de manera contínua, ya que el programa de robot estaba configurado para ejecutarse en bucle, por lo que, cuando no se detectaba ningún punto, tal y como programado, se mostraba por terminal, y el robot se movía a la posición determinada como _Home_ o _Casa_.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/No%20se%20detectaron%20posiciones%20esperando.png)
+
+  Todo esto puede observarse en el vídeo [Pruebas funcionales pinhole y robot real un punto.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20funcionales%20pinhole%20y%20robot%20real%20un%20punto.mp4).
