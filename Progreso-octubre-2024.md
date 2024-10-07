@@ -4,7 +4,7 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas de comunicación y uso de pinhole.py con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#pruebas-de-comunicaci%C3%B3n-y-uso-de-pinholepy-con-robot-real-1)
 * [Elaboración del _Capítulo 3: Objetivos_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-3-objetivos-de-la-memoria)
 
-
+__[SEMANA 65 (07/10/2024-13/10/2024)]()__
 
 
 
@@ -37,3 +37,5 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
    De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) reuniendo la información de las guías docentes del grado para definir las competencias empleadas durante la consecución del trabajo.
+
+## SEMANA 65 (07/10/2024-13/10/2024)
