@@ -97,3 +97,12 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 64 (30/09/2024-06/10/2024)
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
+
+  Para intentar solucionar el problema del _Índice fuera de intervalo, el tamaño de la lista es inferior a 2_ se llevaron a cabo algunas modificaciones en el programa de python, sin embargo, al volver a ejecutar el programa de python en la terminal y el mismo programa de robot en el robot, se obtuvo un nuevo mensaje de error.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20de%20tipo%20La%20lista%20no%20tiene%20el%20tana%C3%B1o%206.png)
+
+  Este error que mostraba la interfaz del robot indicaba que el programa está esperando una lista de 6 elementos, probablemente representando una posición completa en 3D (coordenadas X, Y, Z) y una orientación (Rx, Ry, Rz), que es el formato típico para definir una pose completa en el espacio tridimensional del robot, sin embargo, el servidor XML-RPC parece estaba enviando solo dos valores (X, Y) (que en principio son los unicos valores que se obtienen de la detección de puntos verdes), estando esperando el robot una pose completa de 6 elementos (X, Y, Z, Rx, Ry, Rz) para mover el brazo, por lo que se incluyeron estas variables en [xmlr_server_primeraspruebas_robotreal.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/xmlr_server_primeraspruebas_robotreal.py).
+  
+
+
