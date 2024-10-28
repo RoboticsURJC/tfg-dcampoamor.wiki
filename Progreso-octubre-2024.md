@@ -8,10 +8,13 @@ __[SEMANA 65 (07/10/2024-13/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Depuración de la programación y pruebas con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#depuraci%C3%B3n-de-la-programaci%C3%B3n-y-pruebas-con-robot-real)
 * [Elaboración del _Capítulo 3: Objetivos_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-3-objetivos-de-la-memoria-1)
 
-__[SEMANA 66 (14/10/2024-20/10/2024)]()__
+__[SEMANA 66 (14/10/2024-20/10/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#semana-66-14102024-20102024)__
+* [Pruebas con robot real y cambios en la programación]()
+* [Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 2: Estado del arte_]()
 
-__[SEMANA 67 (21/10/2024-27/10/2024)]()__
 
+__[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#semana-67-21102024-27102024)__
+* [Pruebas con robot real]()
 
 ## SEMANA 64 (30/09/2024-06/10/2024)
 * ### Pruebas de comunicación y uso de pinhole.py con robot real
@@ -50,7 +53,10 @@ __[SEMANA 67 (21/10/2024-27/10/2024)]()__
 
 
 ## SEMANA 66 (14/10/2024-20/10/2024)
+* ### Pruebas con robot real y cambios en la programación
 
+* ### Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 2: Estado del arte_
 
 
 ## SEMANA 67 (21/10/2024-27/10/2024)
+* ### Pruebas con robot real 
