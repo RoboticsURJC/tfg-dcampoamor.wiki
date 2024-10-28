@@ -8,7 +8,9 @@ __[SEMANA 65 (07/10/2024-13/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Depuración de la programación y pruebas con robot real](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#depuraci%C3%B3n-de-la-programaci%C3%B3n-y-pruebas-con-robot-real)
 * [Elaboración del _Capítulo 3: Objetivos_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-3-objetivos-de-la-memoria-1)
 
+__[SEMANA 66 (14/10/2024-20/10/2024)]()__
 
+__[SEMANA 67 (21/10/2024-27/10/2024)]()__
 
 
 ## SEMANA 64 (30/09/2024-06/10/2024)
@@ -44,3 +46,11 @@ __[SEMANA 65 (07/10/2024-13/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
   De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada.
+
+
+
+## SEMANA 66 (14/10/2024-20/10/2024)
+
+
+
+## SEMANA 67 (21/10/2024-27/10/2024)
