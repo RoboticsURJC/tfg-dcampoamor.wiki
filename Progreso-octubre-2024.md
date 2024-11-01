@@ -46,6 +46,9 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 65 (07/10/2024-13/10/2024)
 * ### Depuración de la programación y pruebas con robot real
+  Con el fin de poder alcanzar el punto real de detección con el robot, se siguió modificando y probando el programa de robot, esta vez introduciendo el uso de la función _pose_trans_ , que utiliza la transformada de la posición obtenida por el sistema de visión, trasladando y rotando esta posición a los parámetros y sistema de coordenadas del robot, tal y como se hizo con el programa de prueba [visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.urp), pero cubriendo esta vez el método de recuperación de los datos de la cámara, ya que suministra los datos X, Y y rotación desde la posición de referencia común.
+
+  
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
   De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada.
