@@ -48,7 +48,9 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Depuración de la programación y pruebas con robot real
   Con el fin de poder alcanzar el punto real de detección con el robot, se siguió modificando y probando el programa de robot, esta vez introduciendo el uso de la función _pose_trans_ , que utiliza la transformada de la posición obtenida por el sistema de visión, trasladando y rotando esta posición a los parámetros y sistema de coordenadas del robot, tal y como se hizo con el programa de prueba [visionsimple.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/visionsimple.urp), pero cubriendo esta vez el método de recuperación de los datos de la cámara, ya que suministra los datos X, Y y rotación desde la posición de referencia.
 
+  Al modificar el programa e intentar volver a ejecutarlo se obtuvieron errores como _Error de tipo: tipos de operando no compatibles con ==: [0,0,0,0,0,0] y []_, que indicaba que existía un problema de compatibilidad de tipos en la comparación que se estaba haciendo en esa línea del programa urp, ya que se estaba intentando comparar un array o pose (como [0, 0, 0, 0, 0, 0]) con otro tipo de dato vacío ([]), lo cual no es válido, por lo que se volvió a condicionar todas las posiciones de la coordenada recibida por parte del sistema de visión. 
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20de%20tipo%3A%20tipos%20de%20operando%20no%20compatibles.png)
   
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
