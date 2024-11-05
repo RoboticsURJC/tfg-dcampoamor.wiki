@@ -58,6 +58,8 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Este problema probablemente se encuentrase en la variable target, la cual se define mediante la función pose_trans().Para solventarlo, y asegurar que la función pose_trans() devuelve una pose válida (un tipo de dato específico que incluya posición y orientación en formato de pose), y no una lista, se utilizó lo que hasta ese momento había sido la variable fija de posición _reference_point_ como un waypoint que se enseñó directamente con el robot y se guardó en el programa.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Variables%20UR.png)
+
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
   De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada.
 
