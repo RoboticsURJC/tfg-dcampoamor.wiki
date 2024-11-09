@@ -64,6 +64,8 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20del%20tipo%3A%20el%20lado%20izquierdo%20de%20la%20expresion%20esperaba%20el%20tipo%20List%20pero%20en%20contro%20Pose.png)
 
+  
+
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
   De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada.
 
@@ -71,9 +73,16 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 66 (14/10/2024-20/10/2024)
 * ### Pruebas con robot real y cambios en la programación
+  Al modificar el punto de referencia y grabarlo con un waypoint, se volvió a ejecutar el programa, esta vez obteniendo el _Error: La funcion de script movej no puede encontrar una solucion de la cinetica inversa_.
 
-* ### Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 2: Estado del arte_
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%3A%20La%20funcion%20de%20script%20movej%20no%20puede%20encontrar%20una%20solucion%20de%20la%20cinetica%20inversa.png)
 
+  Por este motivo se optó por cambiar el tipo de movimiento de **MoveJ **(movimiento articular), donde cada articulación del robot se mueve al mismo tiempo hasta alcanzar la posición objetivo, siendo un movimiento rápido y eficiente, sin ser la trayectoria de la herramienta (end-effector) lineal, lo que puede no ser adecuado para ciertas aplicaciones, por un movimiento de tipo **MoveP** (Pose Blending), que permite una transición suave entre múltiples posiciones sin detenerse, siendo muy útil en trayectorias complejas donde se requiere que el robot mantenga una velocidad constante.
+
+  
+
+* ### Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 1: Introducción_
+  De manera paralela a la consecución de pruebas, se terminço de escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada, y se añadió la mención al artículo sobre agricultura vertical [La primera granja vertical de interior del mundo producirá 1,8 millones de kg de fresas al año](https://ecoinventos.com/la-primera-granja-vertical-de-interior-del-mundo-producira-18-millones-de-kg-de-fresas-al-ano/).
 
 ## SEMANA 67 (21/10/2024-27/10/2024)
 * ### Pruebas con robot real 
