@@ -79,10 +79,13 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Por este motivo se optó por cambiar el tipo de movimiento de **MoveJ **(movimiento articular), donde cada articulación del robot se mueve al mismo tiempo hasta alcanzar la posición objetivo, siendo un movimiento rápido y eficiente, sin ser la trayectoria de la herramienta (end-effector) lineal, lo que puede no ser adecuado para ciertas aplicaciones, por un movimiento de tipo **MoveP** (Pose Blending), que permite una transición suave entre múltiples posiciones sin detenerse, siendo muy útil en trayectorias complejas donde se requiere que el robot mantenga una velocidad constante.
 
+  Al volver a ejecutar el programa habiendo realizado estos cambios, se obtuvo el error _movep: No se puede mover a la velocidad especificada debido a límites de seguridad_ tal y como se puede observar en el vídeo [Programa posetrans movep velocidad.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/UR/Programa%20posetrans%20movep%20velocidad.mp4), por lo que se modificaron los valores de velocidades y aceleraciones del movimiento. 
+
+  ![](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/UR/Error%20en%20el%20programa%3A%20movep%20no%20se%20puede%20mover%20a%20la%20velocidad%20especificada%20debido%20a%20limites%20de%20seguridad.png)
   
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 1: Introducción_
-  De manera paralela a la consecución de pruebas, se terminço de escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada, y se añadió la mención al artículo sobre agricultura vertical [La primera granja vertical de interior del mundo producirá 1,8 millones de kg de fresas al año](https://ecoinventos.com/la-primera-granja-vertical-de-interior-del-mundo-producira-18-millones-de-kg-de-fresas-al-ano/).
+  De manera paralela a la consecución de pruebas, se terminço de escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada, y se añadió la mención al artículo sobre agricultura vertical y fresas de nombre [La primera granja vertical de interior del mundo producirá 1,8 millones de kg de fresas al año](https://ecoinventos.com/la-primera-granja-vertical-de-interior-del-mundo-producira-18-millones-de-kg-de-fresas-al-ano/), en el [_Capítulo 1: Introducción_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex).
 
 ## SEMANA 67 (21/10/2024-27/10/2024)
 * ### Pruebas con robot real 
