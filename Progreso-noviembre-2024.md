@@ -3,14 +3,35 @@
 __[SEMANA 68 (04/11/2024-10/11/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#semana-68-04112024-10112024)__
 * [Pruebas con robot real de movimiento tras detección de puntos verdes]
 
+__[SEMANA 69 (11/11/2024-17/11/2024)]()__
+* [Modificaciones en el código para detección de fresas y movimiento de robot]
+
+
 ## SEMANA 68 (04/11/2024-10/11/2024)
 * ### Pruebas con robot real de movimiento tras detección de puntos verdes
-Se siguieron realizando pruebas de movimiento del robot con detecciones, después de llevar a cabo también modificaciones en el código, buscando poder introducir en lugar de los puntos verdes, las detecciones de fresas mediante del uso de [YOLOv3](https://docs.ultralytics.com/es/models/yolov3/).
+  Se siguieron realizando pruebas de movimiento del robot con detecciones, después de llevar a cabo también modificaciones en el código, buscando poder introducir en lugar de los puntos verdes, las detecciones de fresas mediante del uso de [YOLOv3](https://docs.ultralytics.com/es/models/yolov3/).
 
-Para estos cambios, se intentó modificar en primer lugar el programa del robot, obteniendo tras ciertos cambios errores en el programa en ejecución como el siguiente:
+  Para estos cambios, se intentó modificar en primer lugar el programa del robot, obteniendo tras ciertos cambios errores en el programa en ejecución como el siguiente:
 
-![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20de%20tipo%3A%20tipos%20de%20operando%20no%20compatibles.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Error%20de%20tipo%3A%20tipos%20de%20operando%20no%20compatibles.png)
 
-Este error ocurre porque se está tratando de comparar dos tipos de datos incompatibles utilizando el operador ==. En el mensaje, se muestra que se intenta comparar una lista [0, 0, 0, 0, 0] con un objeto vacío [].
+  Este error ocurre porque se está tratando de comparar dos tipos de datos incompatibles utilizando el operador ==. En el mensaje, se muestra que se intenta comparar una lista [0, 0, 0, 0, 0] con un objeto vacío [].
 
-Para resolverlo, se ajustaron las variables adecuadamente antes de hacer la comparación en el programa.
+  Para resolverlo, se ajustaron las variables adecuadamente antes de hacer la comparación en el programa.
+
+## SEMANA 69 (11/11/2024-17/11/2024)
+* ### Modificaciones en el código para detección de fresas y movimiento de robot
+  Para poder obtener la aplicación final y real de este proyecto, se modificó el código en Python, para poder pasar de [xmlrpc_server.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/XMLR%20PC/XMLRPC/python/xmlrpc_server.py) a [xmlrpc_fresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_fresas.py), en el que se intentaba que se detectasen ya las fresas, en lugar de puntos verdes a través de filtro de color. 
+
+  Durante estas modificaciones, a la hora de testear los cambios realizados, se obtuvieron distintos mensajes de error del tipo _NameError, AtributeError, TypeError_ o _FilenotFoundError_.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%20Namespace%20object%20has%20no%20attribute%20nms%20thres.png)
+
+  El _**AttributeError: 'Namespace' object has no attribute 'nns_thres'**_ se debe a que la variable `nns_thres` no estaba definida dentro de las opciones del programa, a la hora de ejecutarlo en los argumentos, no esté siendo pasada cuando se ejecuta el script. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/FileNotFoundError%20No%20such%20file%20or%20directory%20weights%20yolov3.png)
+
+  El error _**FileNotFoundError: No such file or directory: 'weights/yolov3.weights'**_ ocurría debido a que el archivo de pesos necesario (yolov3.weights) no se encuentraba en el directorio especificado, por lo que se verificó que la ruta al archivo de pesos fuera correcta y que el archivo existiese en esa ubicación. 
+
+  
+
