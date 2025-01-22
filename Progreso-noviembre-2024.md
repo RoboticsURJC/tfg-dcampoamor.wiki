@@ -6,6 +6,8 @@ __[SEMANA 68 (04/11/2024-10/11/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 69 (11/11/2024-17/11/2024)]()__
 * [Modificaciones en el código para detección de fresas y movimiento de robot]
 
+__[SEMANA 70 (25/11/2024-01/12/2024)]()__
+* [Modificaciones en el código para detección de fresas y movimiento de robot]
 
 ## SEMANA 68 (04/11/2024-10/11/2024)
 * ### Pruebas con robot real de movimiento tras detección de puntos verdes
@@ -46,4 +48,9 @@ __[SEMANA 69 (11/11/2024-17/11/2024)]()__
   Una vez estos errores se solucionaron, se volvió a ejecutar el programa en la terminal del ordenador, obteniendo que esta vez el programa se ejecutaba sin ningún código de error aparente, sin embargo, no se detectaban ni recuadraban ninguna de las fresas que se podían observar a través de la cámara.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/No%20deteccion%20xmlrpc_fresas.png)
+
+
+## SEMANA 70 (25/11/2024-01/12/2024)
+* ### Modificaciones en el código para detección de fresas y movimiento de robot
+  Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) y posteriormente el [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py).
   
