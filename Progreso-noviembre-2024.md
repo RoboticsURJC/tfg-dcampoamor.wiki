@@ -43,4 +43,7 @@ __[SEMANA 69 (11/11/2024-17/11/2024)]()__
 
   Por último, el _**TypeError: 'NoneType' object is not subscriptable**_, ocurría debido a que se intentaba acceder al índice de un objeto que era `None`, es decir, que no contenía un valor válido, como lo es la variable `detection`, por lo que al intentar realizar operaciones sobre esa variable, se producía este error. Para poder solucionarlo, se modificó el programa para que esta variable se asignase correctamente y se pudiera acceder a los valores de esta que se requería.
 
+  Una vez estos errores se solucionaron, se volvió a ejecutar el programa en la terminal del ordenador, obteniendo que esta vez el programa se ejecutaba sin ningún código de error aparente, sin embargo, no se detectaban ni recuadraban ninguna de las fresas que se podían observar a través de la cámara.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/No%20deteccion%20xmlrpc_fresas.png)
   
