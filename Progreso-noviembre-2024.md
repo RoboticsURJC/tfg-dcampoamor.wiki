@@ -1,13 +1,13 @@
 ![Progreso noviembre 2024](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Noviembre%202024.png)
 
 __[SEMANA 68 (04/11/2024-10/11/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#semana-68-04112024-10112024)__
-* [Pruebas con robot real de movimiento tras detección de puntos verdes]
+* [Pruebas con robot real de movimiento tras detección de puntos verdes](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#pruebas-con-robot-real-de-movimiento-tras-detecci%C3%B3n-de-puntos-verdes)
 
-__[SEMANA 69 (11/11/2024-17/11/2024)]()__
-* [Modificaciones en el código para detección de fresas y movimiento de robot]
+__[SEMANA 69 (11/11/2024-17/11/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#semana-69-11112024-17112024)__
+* [Modificaciones en el código para detección de fresas y movimiento de robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#modificaciones-en-el-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-movimiento-de-robot)
 
-__[SEMANA 70 (25/11/2024-01/12/2024)]()__
-* [Modificaciones en el código para detección de fresas y movimiento de robot]
+__[SEMANA 70 (25/11/2024-01/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#semana-70-25112024-01122024)__
+* [Modificaciones en el código para detección de fresas y movimiento de robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024#modificaciones-en-el-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-movimiento-de-robot-1)
 
 ## SEMANA 68 (04/11/2024-10/11/2024)
 * ### Pruebas con robot real de movimiento tras detección de puntos verdes
