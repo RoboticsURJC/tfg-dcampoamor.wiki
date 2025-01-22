@@ -33,5 +33,14 @@ __[SEMANA 69 (11/11/2024-17/11/2024)]()__
 
   El error _**FileNotFoundError: No such file or directory: 'weights/yolov3.weights'**_ ocurría debido a que el archivo de pesos necesario (yolov3.weights) no se encuentraba en el directorio especificado, por lo que se verificó que la ruta al archivo de pesos fuera correcta y que el archivo existiese en esa ubicación. 
 
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20frame%20is%20not%20defined.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20loadCamera%20is%20not%20defined.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20opt%20is%20not%20defined.png)
 
+  Estos errores del tipo _**NameError**_, ocurrían debido a que el código estaba intentando utilizar las variables` frame`, el método `loadCamera()` y la variable `detection`, no se habían definido previamente, donde la función no estaba presente o se requería alguna importación que contuviera esta función, o donde el método no estaba definido, respectivamente. Para todos estos, se consiguió solucionar modificando el código y añadiendo o llamando a estas funciones o variables, una vez cerciorado que existían y funcionaba esa parte correctamente.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/TypeError%20NoneType%20object%20is%20not%20subscriptable.png)
+
+  Por último, el _**TypeError: 'NoneType' object is not subscriptable**_, ocurría debido a que se intentaba acceder al índice de un objeto que era `None`, es decir, que no contenía un valor válido, como lo es la variable `detection`, por lo que al intentar realizar operaciones sobre esa variable, se producía este error. Para poder solucionarlo, se modificó el programa para que esta variable se asignase correctamente y se pudiera acceder a los valores de esta que se requería.
+
+  
