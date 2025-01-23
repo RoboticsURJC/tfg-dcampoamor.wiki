@@ -42,7 +42,10 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/nvidia-smi.png)
 
-  Con todo esto, se consideró procesar el video en CPU en lugar de GPU, aunque esto podría influenciar en la velocidad del procesamiento del vídeo y la detección, siendo más lento.
+  Con todo esto, se consideró procesar el video en CPU en lugar de GPU, aunque esto podría influenciar en la velocidad del procesamiento del vídeo y la detección, siendo más lento. Después de realizar este cambio, se volvió a intentar ejecutar el programa, sin embargo, 
 
   
+
+
+![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Conexion%20con%20servidor%20pero%20no%20deteccion.png)
    
