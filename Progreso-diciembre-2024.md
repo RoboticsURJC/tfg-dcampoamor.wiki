@@ -30,5 +30,19 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
   
   El _**TypeError: 'tuple' object has no attribute 'unsqueeze'**_ indicaba que se intentó llamar al método `unsqueeze` en un objeto de tipo `tuple`, pero este método solo estaba disponible para tensores de PyTorch, no para tuplas, por lo que se configuró para que el objeto que fuera un tensor de PyTorch antes de llamar a este método.
   
+  Tras solventar estos problemas, se continuó intentando ejecutar el programa para continuar con las pruebas, obteniendo esta vez problemas con la identación en ciertos bloques del código, cuya solución fue revisar el código en la línea mencionada (línea 157 en este caso) y confirmar que la indentación fuera correcta, modificando los espacios o tabulaciones que causaban que Python no interpretase correctamente el bloque de código. 
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/IdentationError%3A%20unexpected%20indent.png)
+
+  Tras este cambio, se obtuvo un código de error _**RuntimeError: CUDA error: out of memory**_, causado por la falta de memoria en la GPU para realizar las operaciones necesarias. Esto sucedía ya que, el modelo de YOLO y/o el vídeo que se estaba procesando en tiempo real consumían demasiados recursos para la memoria disponible en la GPU. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/CUDA%20out%20of%20memory.png)
+
+  Por lo que se consultó el uso de la GPU mediante la herramienta nvidia-smi para poder ajustar el código en consecuencia,  observando que los procesos de Python estaban consumiendo la mayor parte de la memoria de la GPU, ocupando aproximadamente 3126 MiB, lo que representa un uso significativo del total disponible.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/nvidia-smi.png)
+
+  Con todo esto, se consideró procesar el video en CPU en lugar de GPU, aunque esto podría influenciar en la velocidad del procesamiento del vídeo y la detección, siendo más lento.
+
+  
    
