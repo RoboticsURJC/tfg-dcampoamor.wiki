@@ -43,6 +43,14 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/IdentationError%3A%20unexpected%20indent.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Conexion%20con%20servidor%20pero%20no%20deteccion.png)
   
-  Una vez solucionado estos problemas, s
+  Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas%20prints.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas.png) 
+ 
+  Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto.
+
+  ![](https://github.com/RoboticsURJC/tfg dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
+
+  
    
