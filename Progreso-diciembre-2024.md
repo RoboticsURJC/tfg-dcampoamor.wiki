@@ -1,12 +1,12 @@
 ![Progreso diciembre 2024](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Diciembre%202024.png)
 
-__[SEMANA 70 (25/11/2024-01/12/2024)]()__
-* [Modificaciones en el código para detección de fresas y movimiento de robot]()
+__[SEMANA 70 (25/11/2024-01/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#semana-70-25112024-01122024)__
+* [Modificaciones en el código para detección de fresas y movimiento de robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-movimiento-de-robot)
 
-__[SEMANA 71 (02/12/2024-08/12/2024)]()__
-* [Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot]()
+__[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#semana-71-02122024-08122024)__
+* [Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-con-el-nuevo-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-env%C3%ADo-de-coordenadas-al-robot)
 
-* [Modificaciones en el formato de las detecciones]()
+* [Modificaciones en el formato de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-formato-de-las-detecciones)
 
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
@@ -52,9 +52,11 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas%20prints.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas.png) 
  
-  Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto.
+  Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto, por lo que se tuvieron diferentes versiones, en las que se fueron variando tanto el color como el grosor de los recuadros en las detecciones y el texto de la clase detectada y el umbral de confianza del modelo para esa detección.
+
+  En primer lugar, se quiraron las coordenadas de las detecciones de la ventana en la que se mostraban estas y se fue cambiando el color del texto y el recuadro junto con el grosor del mismo, hasta que se estableció que fuera de color de azul y grosor 2.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
 
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20deteccion%20fresas%20y%20obtencion%20coordenadas%20varios%20codigos.png)
    
