@@ -8,8 +8,27 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
 
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
-  Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) y posteriormente el [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py).
+  Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py) y posteriormente el [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py).
 
 ## SEMANA 71 (02/12/2024-08/12/2024)
 * ### Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot
+  Durante las modificaciones de código, a la hora de testear su funcionamiento, se obtuvieron diferentes errores, principalmente  del tipo _AttributeError_, _TypeError_ y _RuntimeError_. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/TypeError%3A%20pic%20should%20be%20PIL%20Image%20or%20ndarray%20got%20class%20torch%20tensor.png)
+ 
+  Se obtuvo el error _**TypeError: pic should be PIL Image or ndarray. Got <class 'torch.Tensor'>**_ , debido a que el código intentaba convertir un tensor de PyTorch en una imagen, pero el tipo de dato no era el esperado, tratando un tensor de PyTorch como si fuera una imagen en formato PIL o ndarray. Para solucionarlo se convirtió explícitamente el tensor de PyTorch a un formato de imagen adecuado antes de pasarlo a cualquier operación que espere una imagen (numpy.ndarray).
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%3A%20Image%20object%20has%20no%20attribute%20shape.png)
+
+  Al igual que el anterior error, el _**AttributeError: 'Image' object has no attribute 'shape'**_ indicaba que el objeto `Image` que se estaba utilizando no tenía el atributo `shape`, ya que probablemente era un objeto de tipo `PIL.Image` y no un `numpy.ndarray`. La solución fue convertir la imagen a un formato adecuado (como un `numpy.ndarray`) antes de acceder a sus atributos como `shape`.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%3A%20numpyndarray%20object%20has%20no%20attribute%20dim.png)
+
+  _**AttributeError: numpy.ndarray object has no attribute 'dim'**_ es un error que se dió debido a que el código intentaba acceder al atributo `dim` de un objeto `numpy.ndarray`, siendo `ndarray.ndim` el atributo correcto para obtener las dimensiones de un array en NumPy, no `ndarray.dim`, por lo que se solucionó modificandolo en el código, para obtener las dimensiones del array.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/AttributeError%3A%20tuple%20object%20has%20no%20attribute%20unsqueeze.png)
   
+  El _**TypeError: 'tuple' object has no attribute 'unsqueeze'**_ indicaba que se intentó llamar al método `unsqueeze` en un objeto de tipo `tuple`, pero este método solo estaba disponible para tensores de PyTorch, no para tuplas, por lo que se configuró para que el objeto que fuera un tensor de PyTorch antes de llamar a este método.
+  
+
+   
