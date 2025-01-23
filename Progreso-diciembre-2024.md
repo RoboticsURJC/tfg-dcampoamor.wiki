@@ -6,6 +6,8 @@ __[SEMANA 70 (25/11/2024-01/12/2024)]()__
 __[SEMANA 71 (02/12/2024-08/12/2024)]()__
 * [Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot]()
 
+* [Modificaciones en el formato de las detecciones]()
+
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
   Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py) y posteriormente el [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py).
@@ -42,6 +44,8 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/IdentationError%3A%20unexpected%20indent.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Conexion%20con%20servidor%20pero%20no%20deteccion.png)
+
+* ### Modificaciones en el formato de las detecciones  
   
   Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara.
 
@@ -50,7 +54,7 @@ __[SEMANA 71 (02/12/2024-08/12/2024)]()__
  
   Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto.
 
-  ![](https://github.com/RoboticsURJC/tfg dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
 
   
    
