@@ -47,6 +47,7 @@ __[SEMANA 70 (25/11/2024-01/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Una vez estos errores se solucionaron, se volvió a ejecutar el programa en la terminal del ordenador, obteniendo que esta vez el programa se ejecutaba sin ningún código de error aparente, sin embargo, no se detectaban ni recuadraban ninguna de las fresas que se podían observar a través de la cámara.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Conexion%20con%20servidor%20pero%20no%20deteccion.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/No%20deteccion%20xmlrpc_fresas.png)
 
 
