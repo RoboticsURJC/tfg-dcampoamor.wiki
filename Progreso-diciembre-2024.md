@@ -14,7 +14,7 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 71 (02/12/2024-08/12/2024)
 * ### Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot
-  Durante las modificaciones de código, a la hora de testear su funcionamiento, se obtuvieron diferentes errores, principalmente  del tipo _AttributeError_, _TypeError_ y _RuntimeError_. 
+  Durante las modificaciones de código, a la hora de testear su funcionamiento, se obtuvieron diferentes errores, principalmente  del tipo _AttributeError_, _TypeError_ y _RuntimeError_, al igual que, debido a que se intentó incluir durante estas pruebas también la parte de conexión con el robot para la comunicación con el programa en Python, también se produjeron ciertos problemas derivados de los cambios necesarios para que esto se pudiera producir. 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/TypeError%3A%20pic%20should%20be%20PIL%20Image%20or%20ndarray%20got%20class%20torch%20tensor.png)
  
@@ -47,13 +47,14 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Modificaciones en el formato de las detecciones  
   
-  Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara.
+  Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara. Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto junto con el formato de los print que mostraban por la terminal el estado del programa y las detecciones, por lo que se tuvieron diferentes versiones, en las que se fueron variando tanto el color como el grosor de los recuadros en las detecciones y el texto de la clase detectada, el umbral de confianza del modelo para esa detección y los datos y la forma de estos datos que se mostraban por pantalla una vez se estaba ejecutando el programa.
+  
+  En primer lugar, simplemente se mostraba por pantalla si se había realizado una detección
+
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas%20prints.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas.png) 
- 
-  Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto, por lo que se tuvieron diferentes versiones, en las que se fueron variando tanto el color como el grosor de los recuadros en las detecciones y el texto de la clase detectada y el umbral de confianza del modelo para esa detección.
-
+  
   En primer lugar, se quiraron las coordenadas de las detecciones de la ventana en la que se mostraban estas y se fue cambiando el color del texto y el recuadro junto con el grosor del mismo, hasta que se estableció que fuera de color de azul y grosor 2.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
