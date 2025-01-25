@@ -87,7 +87,13 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
   
   Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
 
-  En los primeros intentos, se obtuvieron errores como el _**ERROR No se pudo enviar la posición al robot: name 'result' is not defined**_, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
+  En los primeros intentos, se obtuvieron errores relacionados con la función `get_next_pose` como _**NameError: name 'get_next_pose' is not defined**_, que ocurría porque el programa intentaba registrar la función en el servidor XML-RPC, pero no se encuentraba esa función definida en el código en el momento en que se intentaba registrar, por lo que se modificó el código para poder tener bien definida la función `get_next_pose`.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%3A%20name%20get_next_pose%20is%20not%20defined.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/server.registrer_function(get_next_pose%2C%22get_next_pose%22).png)
+  
+  De igual manera, a nivel programación, se obtuvo el _**ERROR No se pudo enviar la posición al robot: name 'result' is not defined**_, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
   
