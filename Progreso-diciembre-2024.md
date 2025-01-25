@@ -4,7 +4,7 @@ __[SEMANA 70 (25/11/2024-01/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Modificaciones en el código para detección de fresas y movimiento de robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-movimiento-de-robot)
 
 __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#semana-71-02122024-08122024)__
-* [Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-con-el-nuevo-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-env%C3%ADo-de-coordenadas-al-robot)
+* [Pruebas con el nuevo código para detección de fresas y comunicación con el robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-con-el-nuevo-c%C3%B3digo-para-detecci%C3%B3n-de-fresas-y-env%C3%ADo-de-coordenadas-al-robot)
 
 * [Modificaciones en el formato de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-formato-de-las-detecciones)
 
@@ -15,7 +15,7 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py) y posteriormente el [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py).
 
 ## SEMANA 71 (02/12/2024-08/12/2024)
-* ### Pruebas con el nuevo código para detección de fresas y envío de coordenadas al robot
+* ### Pruebas con el nuevo código para detección de fresas y comunicación con el robot
   Durante las modificaciones de código, a la hora de testear su funcionamiento, se obtuvieron diferentes errores, principalmente  del tipo _AttributeError_, _TypeError_ y _RuntimeError_, al igual que, debido a que se intentó incluir durante estas pruebas también la parte de conexión con el robot para la comunicación con el programa en Python, también se produjeron ciertos problemas derivados de los cambios necesarios para que esto se pudiera producir. 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/TypeError%3A%20pic%20should%20be%20PIL%20Image%20or%20ndarray%20got%20class%20torch%20tensor.png)
