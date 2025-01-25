@@ -66,9 +66,10 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Par%C3%A1metros%20caja%20detecci%C3%B3n%20fresas.png)
   
-  
+* ### Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_
 
-
+  Se terminó de escribir el [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) y se inició la escritura del [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) sobre las distintas
+plataformas de desarrollo, tanto hardware como software, que han facilitado el logro de los objetivos del [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex).
 
   
    
