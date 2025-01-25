@@ -12,7 +12,7 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 72 (09/12/2024-15/12/2024)]()__
 
-* [Elaboraciñon del _Capítulo 3: Objetivos_]()
+* [Elaboración del _Capítulo 4: Plataforma de desarrollo_]()
 
 * [Pruebas de comunicación y envío de posiciones al robot]()
 
@@ -85,7 +85,7 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
 * ### Pruebas de comunicación y envío de posiciones al robot
   
-  Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), aunque en las primeras pruebas se le volvió a cambiar el nombre a [xmlrpc_server.py]() ya que se creía que algunos problemas pudiera venir del nombre del archivo, aunque luego se verificó que no era así, volviendo a retomarse el de [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
+  Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), aunque en las primeras pruebas se le volvió a cambiar el nombre a [xmlrpc_server.py]() ya que se creía que algunos problemas pudieran venir del nombre del archivo, aunque luego se verificó que no era así, volviendo a retomarse el de [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
 
   En los primeros intentos, se obtuvieron errores relacionados con la función `get_next_pose` como _**NameError: name 'get_next_pose' is not defined**_, que ocurría porque el programa intentaba registrar la función en el servidor XML-RPC, pero no se encuentraba esa función definida en el código en el momento en que se intentaba registrar, por lo que se modificó el código para poder tener bien definida la función `get_next_pose`.
 
@@ -93,8 +93,10 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/server.registrer_function(get_next_pose%2C%22get_next_pose%22).png)
   
-  De igual manera, a nivel programación, se obtuvo el _**ERROR No se pudo enviar la posición al robot: name 'result' is not defined**_, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
+  De igual manera, a nivel programación, se obtuvo el _**[ERROR] No se pudo enviar la posición al robot: name 'result' is not defined**_, ya que se habían introducido mensajes de depuración o mensajes de debug para verificar el correcto funcionamiento del código, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
+  
+
   
   
