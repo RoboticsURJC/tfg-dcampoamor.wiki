@@ -93,7 +93,7 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/server.registrer_function(get_next_pose%2C%22get_next_pose%22).png)
   
-  De igual manera, a nivel programación, se obtuvo el _**[ERROR] No se pudo enviar la posición al robot: name 'result' is not defined**_, ya que se habían introducido mensajes de depuración o mensajes de debug para verificar el correcto funcionamiento del código, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
+  De igual manera, se obtuvo el _**[ERROR] No se pudo enviar la posición al robot: name 'result' is not defined**_, ya que se habían introducido mensajes de depuración o mensajes de debug para verificar el correcto funcionamiento del código, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
   
@@ -101,6 +101,12 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/XMLRPC%3A%20Fallo%20con%20el%20codigo%20de%20error%201%20%3Cclass%20TypeError%3E%20cannot%20marshal%20None%20unless%20allow_none%20is%20enabled%20Pantalla%20completa.png)
 
+  _**Error: "name 'done_pose' is not defined"**_, que significaba que la variable o función `done_pose` reflejada en el código en Python no había sido definida o no estaba en el alcance del programa del robot en el momento en que se intentaba utilizar, por lo que se revisó el código y se modificó para solucionarlo.
   
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/XMLRPC%3A%20Fallo%20con%20el%20codigo%20de%20error%201%20%3Cclass%20NameError%3E%20name%20done_pose%20is%20n%20ot%20defined.png)
+
+  _**Error: "Matrix type variable cannot be indexed"**_, que surgía ya que se estaba intentando indexar una variable de tipo Matrix, lo cual no era posible porque las matrices no pueden ser indexadas como listas o arrays. Por este motivo,se cambió la manera de facilitar los datos al programa de robot, para poder acceder a sus elementos de manera correcta.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Matrix%20no%20puede%20indexarse.png)
+
   
