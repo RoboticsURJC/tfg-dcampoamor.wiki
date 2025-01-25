@@ -8,6 +8,8 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificaciones en el formato de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-formato-de-las-detecciones)
 
+* [Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_]()
+
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
   Para poder solucionar que, pese a ejecutarse, no se detectasen las fresas, se modificó el código en Python, creando el código [xmlrpc_deteccionfresasv1.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresasv1.py) y posteriormente el [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py).
@@ -57,6 +59,8 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
  
   En los vídeos [xmlrpc_deteccionfresasv1.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresasv1.mp4) y [xmlrpc_deteccionfresas recuadro sin editar.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20recuadro%20sin%20editar.mp4) se muestra como tras realizar algunos cambios, el color azul se diferencia sin problema, pudiendo ver la detección, sin embargo, el grosor del umbral de la detección es demasiado grande, y en las detecciones en las que el recuadro es pequeño, se solapa el texto de la clase con el del umbral, impidiendo poder verlo de una manera clara.
+
+  Tras cambiar los parámetros para poder arreglar esto, se fijó el color azul y el grosor del texto en 2, y se obtuvieron los resultados que se pueden ver en el vídeo [xmlrpc_deteccionfresas con texto en recuadro arreglado.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20con%20texto%20en%20recuadro%20arreglado.mp4) o en la siguiente imagen.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20deteccion%20fresas%20y%20obtencion%20coordenadas%20varios%20codigos.png)
 
