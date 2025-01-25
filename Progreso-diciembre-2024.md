@@ -8,7 +8,13 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificaciones en el formato de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#modificaciones-en-el-formato-de-las-detecciones)
 
-* [Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_]()
+* [Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#a%C3%B1adidos-del-cap%C3%ADtulo-3-objetivos-y-elaboraci%C3%B3n-del-cap%C3%ADtulo-4plataforma-de-desarrollo)
+
+__[SEMANA 72 (09/12/2024-15/12/2024)]()__
+
+* [Elaboraciñon del _Capítulo 3: Objetivos_]()
+
+* [Pruebas de comunicación y envío de posiciones al robot]()
 
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
@@ -65,11 +71,24 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   Tras cambiar los parámetros para poder arreglar esto, se fijó el color azul y el grosor del texto en 2, y se obtuvieron los resultados que se pueden ver en el vídeo [xmlrpc_deteccionfresas con texto en recuadro arreglado.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20con%20texto%20en%20recuadro%20arreglado.mp4) o en [Pruebas xmlrpc_deteccionfresas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20xmlrpc_deteccionfresas.mp4).
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Par%C3%A1metros%20caja%20detecci%C3%B3n%20fresas.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20deteccion%20coord%20xmlrpc_deteccionfresas.png)
   
 * ### Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_
 
   Se terminó de escribir el [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) y se inició la escritura del [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) sobre las distintas
 plataformas de desarrollo, tanto hardware como software, que han facilitado el logro de los objetivos del [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex).
 
+## SEMANA 72 (09/12/2024-15/12/2024)
+* ### Elaboración del _Capítulo 4: Plataforma de desarrollo_
+
+  De manera paralela a la consecución de pruebas, se continuó escribiendo el [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) reuniendo la información y los detalles del hardware y software utilizado en la consecución del trabajo.  
+
+* ### Pruebas de comunicación y envío de posiciones al robot
   
-   
+  Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
+
+  En los primeros intentos, se obtuvieron errores como el _**ERROR No se pudo enviar la posición al robot: name 'result' is not defined**_, donde la variable `result` no estaba definida y se intentaba hacer uso de la variable `result` para enviar las coordenadas del punto detectado al robot a través del servidor XML-RPC, pero nunca se asigna o inicializa esa variable. Para poder solucionarlo, en lugar de `result`, se enviaron las coordenadas de la posición directamente.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
+  
+  
