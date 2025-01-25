@@ -109,4 +109,8 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Matrix%20no%20puede%20indexarse.png)
 
-  
+  _**Error: "Bool type variable cannot be indexed"**_, ya que se intentó indexar una variable de tipo booleano (`True` o `False`), lo cual no es posible porque los valores booleanos no tienen elementos que puedan ser indexados.
+Como los errores anteriores, se solucionó revisando las variables utilizadas y cambiando el tipo de varible, ya que, al necesitar acceder a elementos dentro de una lista o matriz, la variable debía ser de tipo lista, no booleana.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Bool%20no%20puede%20indexarse%20UR.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Bool%20no%20puede%20indexarse.png)
