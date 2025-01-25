@@ -85,7 +85,7 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
 * ### Pruebas de comunicación y envío de posiciones al robot
   
-  Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
+  Se empezaron a realizar pruebas del envío de las posiciones de las detecciones de las fresas con el robot real, a partir del código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), aunque en las primeras pruebas se le volvió a cambiar el nombre a [xmlrpc_server.py]() ya que se creía que algunos problemas pudiera venir del nombre del archivo, aunque luego se verificó que no era así, volviendo a retomarse el de [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py), para corroborar si el robot era capaz de ir al punto correcto.
 
   En los primeros intentos, se obtuvieron errores relacionados con la función `get_next_pose` como _**NameError: name 'get_next_pose' is not defined**_, que ocurría porque el programa intentaba registrar la función en el servidor XML-RPC, pero no se encuentraba esa función definida en el código en el momento en que se intentaba registrar, por lo que se modificó el código para poder tener bien definida la función `get_next_pose`.
 
