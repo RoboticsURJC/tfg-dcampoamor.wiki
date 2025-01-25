@@ -47,11 +47,8 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Modificaciones en el formato de las detecciones  
   
-  Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara. Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto junto con el formato de los print que mostraban por la terminal el estado del programa y las detecciones, por lo que se tuvieron diferentes versiones, en las que se fueron variando tanto el color como el grosor de los recuadros en las detecciones y el texto de la clase detectada, el umbral de confianza del modelo para esa detección y los datos y la forma de estos datos que se mostraban por pantalla una vez se estaba ejecutando el programa.
+  Una vez solucionado estos problemas, se ejecutó de nuevo el código, obteniendo detecciones a través de la cámara. Viendo el formato del texto y el recuadro de las detecciones, se decidió ir modificando esto junto con el formato de los print que mostraban por la terminal el estado del programa y las detecciones, por lo que se tuvieron diferentes versiones, en las que se fueron variando tanto el color como el grosor de los recuadros y el texto de la clase detectada, el umbral de confianza del modelo para esa detección y los datos y la forma de estos datos que se mostraban por pantalla una vez se estaba ejecutando el programa.
   
-  En primer lugar, simplemente se mostraba por pantalla si se había realizado una detección
-
-
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas%20prints.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas.png) 
   
