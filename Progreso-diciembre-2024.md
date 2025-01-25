@@ -60,9 +60,15 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
  
   En los vídeos [xmlrpc_deteccionfresasv1.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresasv1.mp4) y [xmlrpc_deteccionfresas recuadro sin editar.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20recuadro%20sin%20editar.mp4) se muestra como tras realizar algunos cambios, el color azul se diferencia sin problema, pudiendo ver la detección, sin embargo, el grosor del umbral de la detección es demasiado grande, y en las detecciones en las que el recuadro es pequeño, se solapa el texto de la clase con el del umbral, impidiendo poder verlo de una manera clara.
 
-  Tras cambiar los parámetros para poder arreglar esto, se fijó el color azul y el grosor del texto en 2, y se obtuvieron los resultados que se pueden ver en el vídeo [xmlrpc_deteccionfresas con texto en recuadro arreglado.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20con%20texto%20en%20recuadro%20arreglado.mp4) o en la siguiente imagen.
-
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20deteccion%20fresas%20y%20obtencion%20coordenadas%20varios%20codigos.png)
+
+  Tras cambiar los parámetros para poder arreglar esto, se fijó el color azul y el grosor del texto en 2, y se obtuvieron los resultados que se pueden ver en el vídeo [xmlrpc_deteccionfresas con texto en recuadro arreglado.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20con%20texto%20en%20recuadro%20arreglado.mp4) o en [Pruebas xmlrpc_deteccionfresas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20xmlrpc_deteccionfresas.mp4).
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Par%C3%A1metros%20caja%20detecci%C3%B3n%20fresas.png)
+  
+  
+
+
 
   
    
