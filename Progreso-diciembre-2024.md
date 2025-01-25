@@ -97,6 +97,10 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
   
+  En cuanto a problemas obtenidos en la interfaz del robot, se produjeron varios errores como: _**Error: "cannot marshal None unless allow_none is enabled"**_, debido a que el sistema intentaba enviar un valor `None` (un valor nulo) mediante el método XML-RPC, y este tipo de valores no son permitidos a menos que la opción `allow_none` esté habilitada. Para solventar esto, se revisó que todas las variables que se enviaban tuvieran valores válidos antes de enviarlas, evitando que se enviasen valores nulos.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/XMLRPC%3A%20Fallo%20con%20el%20codigo%20de%20error%201%20%3Cclass%20TypeError%3E%20cannot%20marshal%20None%20unless%20allow_none%20is%20enabled%20Pantalla%20completa.png)
+
+  
   
   
