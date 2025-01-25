@@ -52,9 +52,13 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas%20prints.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Prueba%20union%20programas%20deteccion%20y%20coordenadas.png) 
   
-  En primer lugar, se quiraron las coordenadas de las detecciones de la ventana en la que se mostraban estas y se fue cambiando el color del texto y el recuadro junto con el grosor del mismo, hasta que se estableció que fuera de color de azul y grosor 2.
+  En primer lugar, se quiraron las coordenadas de las detecciones de la ventana en la que se mostraban estas y se fue cambiando el color del texto y el recuadro junto con el grosor del mismo.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Primera%20modificacion%20cuadro%20deteccion%20xmlrpc_deteccionfresas.png)
+ 
+  En los vídeos [xmlrpc_deteccionfresasv1.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresasv1.mp4) y [xmlrpc_deteccionfresas recuadro sin editar.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/xmlrpc_deteccionfresas%20recuadro%20sin%20editar.mp4) se muestra como tras realizar algunos cambios, el color azul se diferencia sin problema, pudiendo ver la detección, sin embargo, el grosor del umbral de la detección es demasiado grande, y en las detecciones en las que el recuadro es pequeño, se solapa el texto de la clase con el del umbral, impidiendo poder verlo de una manera clara.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20deteccion%20fresas%20y%20obtencion%20coordenadas%20varios%20codigos.png)
+
+  
    
