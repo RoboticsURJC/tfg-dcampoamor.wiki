@@ -16,15 +16,11 @@ __[SEMANA 72 (09/12/2024-15/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de comunicación y envío de posiciones al robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-de-comunicaci%C3%B3n-y-env%C3%ADo-de-posiciones-al-robot)
 
-__[SEMANA 73 (23/12/2024-29/12/2024)]()__
+__[SEMANA 73 (23/12/2024-29/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#semana-73-23122024-29122024)__
 
-* [Desarrollo e impresión de topes para pruebas con la cámara integrada del ordenador]()
+* [Desarrollo e impresión de topes para pruebas con la cámara integrada del ordenador](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#desarrollo-e-impresi%C3%B3n-de-topes-para-pruebas-con-la-c%C3%A1mara-integrada-del-ordenador)
 
 * [Elaboración del _Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-4-plataforma-de-desarrollo)
-
-
-
-
 
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
@@ -137,7 +133,13 @@ Como los errores anteriores, se solucionó revisando las variables utilizadas y 
 
 ## SEMANA 73 (23/12/2024-29/12/2024)
 * ### Desarrollo e impresión de topes para pruebas con la cámara integrada del ordenador
+  Ya que estas pruebas, por comodidad, se realizaban con la cámara integrada del ordenador, para poder comprobar si las detecciones se realizaban correctamente, y poder cargar los parámetros intrínsecos y extrínsecos de la cámara correctamente, conociendo la altura y el ángulo con el que se encuentra, apuntando al objetivo, se diseñaron e imprimieron varios topes con el programa [Autodesk Fusion 360](https://www.autodesk.com/es/products/fusion-360/overview?us_oa=dotcom-us&us_si=9bab3cb1-3fb0-4b15-844b-53284d908970&us_pt=NINVFUS&us_at=%5Bobject%20Object%5D&term=1-YEAR&tab=subscription&plc=FSN), para poder inclinar la tapa superior del ordenador con un ángulo conocido, y poder introducir posteriormente este valor en el código.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tope30.jpeg)
+
+  Los archivos para su impresión en PLA con una impresora 3D son [CCR10S_Tope30.gcode](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/CCR10S_Tope30.gcode) y [CCR10S_Tope55.gcode](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/CCR10S_Tope55.gcode), ya que se hicieron estos dos topes con distintos valores de inclinación. 
 
 
 * ### Elaboración del _Capítulo 4: Plataforma de desarrollo_
+  Se continuó escribiendo el [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) reuniendo la información y los detalles del hardware y software utilizado en la consecución del trabajo.  
+  
