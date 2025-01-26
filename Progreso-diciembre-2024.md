@@ -97,19 +97,19 @@ plataformas de desarrollo, tanto hardware como software, que han facilitado el l
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ERROR%20Name%20result%20is%20not%20defined.png)
   
-  En cuanto a problemas obtenidos en la interfaz del robot, se produjeron varios errores como: _**Error: "cannot marshal None unless allow_none is enabled"**_, debido a que el sistema intentaba enviar un valor `None` (un valor nulo) mediante el método XML-RPC, y este tipo de valores no son permitidos a menos que la opción `allow_none` esté habilitada. Para solventar esto, se revisó que todas las variables que se enviaban tuvieran valores válidos antes de enviarlas, evitando que se enviasen valores nulos.
+  En cuanto a problemas obtenidos en la interfaz del robot, se produjeron varios errores como: _**XMLRPC: Fallo con l código de error 1: <class 'TypeError'>: "cannot marshal None unless allow_none is enabled"**_, debido a que el sistema intentaba enviar un valor `None` (un valor nulo) mediante el método XML-RPC, y este tipo de valores no son permitidos a menos que la opción `allow_none` esté habilitada. Para solventar esto, se revisó que todas las variables que se enviaban tuvieran valores válidos antes de enviarlas, evitando que se enviasen valores nulos.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/XMLRPC%3A%20Fallo%20con%20el%20codigo%20de%20error%201%20%3Cclass%20TypeError%3E%20cannot%20marshal%20None%20unless%20allow_none%20is%20enabled%20Pantalla%20completa.png)
 
-  _**Error: "name 'done_pose' is not defined"**_, que significaba que la variable o función `done_pose` reflejada en el código en Python no había sido definida o no estaba en el alcance del programa del robot en el momento en que se intentaba utilizar, por lo que se revisó el código y se modificó para solucionarlo.
+  _**XMLRPC: Fallo con el código de error 1: <class 'NameError'>:name 'done_pose' is not defined**_, que significaba que la variable o función `done_pose` reflejada en el código en Python no había sido definida o no estaba en el alcance del programa del robot en el momento en que se intentaba utilizar, por lo que se revisó el código y se modificó para solucionarlo.
   
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/XMLRPC%3A%20Fallo%20con%20el%20codigo%20de%20error%201%20%3Cclass%20NameError%3E%20name%20done_pose%20is%20n%20ot%20defined.png)
 
-  _**Error: "Matrix type variable cannot be indexed"**_, que surgía ya que se estaba intentando indexar una variable de tipo Matrix, lo cual no era posible porque las matrices no pueden ser indexadas como listas o arrays. Por este motivo,se cambió la manera de facilitar los datos al programa de robot, para poder acceder a sus elementos de manera correcta.
+  _**Error de tipo: La variable de tipo "Matrix" no puede indexarse**_, que surgía ya que se estaba intentando indexar una variable de tipo Matrix, lo cual no era posible porque las matrices no pueden ser indexadas como listas o arrays. Por este motivo,se cambió la manera de facilitar los datos al programa de robot, para poder acceder a sus elementos de manera correcta.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Matrix%20no%20puede%20indexarse.png)
 
-  _**Error: "Bool type variable cannot be indexed"**_, ya que se intentó indexar una variable de tipo booleano (`True` o `False`), lo cual no es posible porque los valores booleanos no tienen elementos que puedan ser indexados.
+  _**Error de tipo: La variable de tipo "Bool" no puede indexarse**_, ya que se intentó indexar una variable de tipo booleano (`True` o `False`), lo cual no es posible porque los valores booleanos no tienen elementos que puedan ser indexados.
 Como los errores anteriores, se solucionó revisando las variables utilizadas y cambiando el tipo de varible, ya que, al necesitar acceder a elementos dentro de una lista o matriz, la variable debía ser de tipo lista, no booleana.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Error%20de%20tipo%3A%20La%20variable%20de%20tipo%20Bool%20no%20puede%20indexarse%20UR.png)
