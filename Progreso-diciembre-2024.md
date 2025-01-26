@@ -10,11 +10,21 @@ __[SEMANA 71 (02/12/2024-08/12/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Añadidos del _Capítulo 3: Objetivos_ y elaboración del _Capítulo 4:Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#a%C3%B1adidos-del-cap%C3%ADtulo-3-objetivos-y-elaboraci%C3%B3n-del-cap%C3%ADtulo-4plataforma-de-desarrollo)
 
-__[SEMANA 72 (09/12/2024-15/12/2024)]()__
+__[SEMANA 72 (09/12/2024-15/12/2024)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#semana-72-09122024-15122024)__
 
-* [Elaboración del _Capítulo 4: Plataforma de desarrollo_]()
+* [Elaboración del _Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-4-plataforma-de-desarrollo)
 
-* [Pruebas de comunicación y envío de posiciones al robot]()
+* [Pruebas de comunicación y envío de posiciones al robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-de-comunicaci%C3%B3n-y-env%C3%ADo-de-posiciones-al-robot)
+
+__[SEMANA 73 (23/12/2024-29/12/2024)]()__
+
+* [Desarrollo e impresión de topes para pruebas con la cámara integrada del ordenador]()
+
+* [Elaboración del _Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-4-plataforma-de-desarrollo)
+
+
+
+
 
 ## SEMANA 70 (25/11/2024-01/12/2024)
 * ### Modificaciones en el código para detección de fresas y movimiento de robot
@@ -124,4 +134,10 @@ Como los errores anteriores, se solucionó revisando las variables utilizadas y 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/%5BTerminal%5D%20pruebas%20deteccion%20fresas%20y%20envio%20de%20posiciones%20a%20UR.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primeras%20pruebas%20deteccion%20de%20fresas%20y%20envio%20de%20posiciones%20a%20UR.png)
 
-  
+
+## SEMANA 73 (23/12/2024-29/12/2024)
+* ### Desarrollo e impresión de topes para pruebas con la cámara integrada del ordenador
+
+
+
+* ### Elaboración del _Capítulo 4: Plataforma de desarrollo_
