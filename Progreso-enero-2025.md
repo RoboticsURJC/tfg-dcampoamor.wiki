@@ -21,7 +21,8 @@ __[SEMANA 75 (20/01/2025-26/01/2025)]()__
   
 
 * ### Elaboración del _Capítulo 4: Plataforma de desarrollo_
-
+  De manera paralela a la consecución de pruebas, se terminó de escribir la primera versión del [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
 
 ## SEMANA 75 (20/01/2025-26/01/2025)
 * ### Actualización de la wiki de Github
+  A pesar de haber continuado realizando trabajos relacionados con el avance y desarrollo del proyecto, y de haber subido archivos y documentos períodicamente al repositorio de GitHub, dejando constancia de esto, la Wiki no había sido actualizada desde el [Progreso octubre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024), por lo que se actualizó esta Wiki hasta el [Progreso enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025) con los detalles de los avances que se habían realizado de manera semanal.
