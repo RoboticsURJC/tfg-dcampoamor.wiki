@@ -85,7 +85,7 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria y añadidos al _Capítulo 1: Introducción_
-  De manera paralela a la consecución de pruebas, se terminço de escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada, y se añadió la mención al artículo sobre agricultura vertical y fresas de nombre [La primera granja vertical de interior del mundo producirá 1,8 millones de kg de fresas al año](https://ecoinventos.com/la-primera-granja-vertical-de-interior-del-mundo-producira-18-millones-de-kg-de-fresas-al-ano/), en el [_Capítulo 1: Introducción_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex).
+  De manera paralela a la consecución de pruebas, se terminó de escribir el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) detallando la metodología empleada, y se añadió la mención al artículo sobre agricultura vertical y fresas de nombre [La primera granja vertical de interior del mundo producirá 1,8 millones de kg de fresas al año](https://ecoinventos.com/la-primera-granja-vertical-de-interior-del-mundo-producira-18-millones-de-kg-de-fresas-al-ano/), en el [_Capítulo 1: Introducción_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex).
 
 ## SEMANA 67 (21/10/2024-27/10/2024)
 * ### Pruebas con robot real 
