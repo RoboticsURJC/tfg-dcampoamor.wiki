@@ -15,10 +15,10 @@ __[SEMANA 75 (20/01/2025-26/01/2025)]()__
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Modificaciones%20programa%20UR.jpeg)
 
   Así mismo, el vídeo [Pruebas con Robot UR y camara final para movimiento de robot.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20con%20Robot%20UR%20y%20camara%20final%20para%20movimiento%20de%20robot.mp4) muestra estas pruebas, en las que, a pesar de obtener unas coordenadas claramente alcanzables a las que llegar por estar dentro del alcance del brazo, el brazo no se mueve en la dirección que debería dentro de su eje de coordenadas.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Problemas%20alcance%20pruebas%20con%20UR3e%20y%20camara.png)
  
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20UR%20con%20camara%20para%20movimiento%20de%20robot.jpeg)
-  
-  
 
 * ### Elaboración del _Capítulo 4: Plataforma de desarrollo_
   De manera paralela a la consecución de pruebas, se terminó de escribir la primera versión del [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
