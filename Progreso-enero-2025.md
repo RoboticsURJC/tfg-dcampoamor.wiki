@@ -6,7 +6,7 @@ __[SEMANA 74 (13/01/2025-19/01/2025)]()__
 * [Elaboración del _Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-4-plataforma-de-desarrollo)
 
 __[SEMANA 75 (20/01/2025-26/01/2025)]()__
-* [Actualización de la wiki de Github]()
+* [Actualización de la Wiki de Github]()
 
 ## SEMANA 74 (13/01/2025-19/01/2025)
 * ### Pruebas de comunicación y envío de posiciones al robot
@@ -24,5 +24,5 @@ __[SEMANA 75 (20/01/2025-26/01/2025)]()__
   De manera paralela a la consecución de pruebas, se terminó de escribir la primera versión del [Capítulo 4: Plataforma de desarrollo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
 
 ## SEMANA 75 (20/01/2025-26/01/2025)
-* ### Actualización de la wiki de Github
+* ### Actualización de la Wiki de Github
   A pesar de haber continuado realizando trabajos relacionados con el avance y desarrollo del proyecto, y de haber subido archivos y documentos períodicamente al [repositorio de GitHub](https://github.com/RoboticsURJC/tfg-dcampoamor/tree/main), dejando constancia de esto, la [Wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki) no había sido actualizada desde el [Progreso octubre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024), por lo que se actualizó esta [Wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki) hasta el [Progreso enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025) con los detalles de los avances que se habían realizado de manera semanal.
