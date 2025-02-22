@@ -1,12 +1,12 @@
 ![Progreso enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Enero%202025.png)
 
-__[SEMANA 74 (13/01/2025-19/01/2025)]()__
+__[SEMANA 74 (13/01/2025-19/01/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025#semana-74-13012025-19012025)__
 * [Pruebas de comunicación y envío de posiciones al robot](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#pruebas-de-comunicaci%C3%B3n-y-env%C3%ADo-de-posiciones-al-robot)
 
 * [Elaboración del _Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024#elaboraci%C3%B3n-del-cap%C3%ADtulo-4-plataforma-de-desarrollo)
 
-__[SEMANA 75 (20/01/2025-26/01/2025)]()__
-* [Actualización de la Wiki de Github]()
+__[SEMANA 75 (20/01/2025-26/01/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025#semana-75-20012025-26012025)__
+* [Actualización de la Wiki de Github](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025#actualizaci%C3%B3n-de-la-wiki-de-github)
 
 ## SEMANA 74 (13/01/2025-19/01/2025)
 * ### Pruebas de comunicación y envío de posiciones al robot
