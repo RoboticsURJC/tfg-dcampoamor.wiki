@@ -27,9 +27,10 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 77 (10/02/2025-16/02/2025)
 * ### Actualización de memoria
-  Se continuó buscando la manera de resumir 
+  Se continuó buscando la manera de resumir la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf) manteniendo la información necesaria para la correcta explicación y entendimiento del proyecto. Una vez realizadas estas modificaciones, se volvió a enviar al tutor del TFG para su verificación y corrección.
 
 * ### Aplicación de correciones propuestos en la memoria
+  Una vez recibidas estas correcciones tras la actualización de la memoria, se procedió a aplicarlas, incluyendo esta vez el [_Capítulo 4: Plataforma de desarrollo_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo4.tex).
 
 ## SEMANA 78 (17/02/2025-23/02/2025)
 * ### Actualización de la Wiki de Github
