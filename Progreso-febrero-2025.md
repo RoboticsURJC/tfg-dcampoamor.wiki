@@ -4,27 +4,30 @@ __[SEMANA 76 (03/02/2025-09/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Actualización de memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#actualizaci%C3%B3n-de-memoria)
 
 __[SEMANA 77 (10/02/2025-16/02/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-77-10022025-16022025)__
-* [Actualización de memoria]()
+* [Actualización de memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#actualizaci%C3%B3n-de-memoria-1)
 
-* [Aplicación de correciones propuestos en la memoria]()
+* [Aplicación de correciones propuestos en la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#aplicaci%C3%B3n-de-correciones-propuestos-en-la-memoria-1)
 
-__[SEMANA 78 (17/02/2025-23/02/2025)]()__
-* [Actualización de la Wiki de Github]()
+__[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-78-17022025-23022025)__
+* [Actualización de la Wiki de Github](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#actualizaci%C3%B3n-de-la-wiki-de-github)
 
-* [Modificación del código en python para corregir errores]()
+* [Modificación del código en python para corregir errores](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#modificaci%C3%B3n-del-c%C3%B3digo-en-python-para-corregir-errores)
 
-* [Pruebas de la distancia de las detecciones a la cámara]()
+* [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
-* [Introducción en el código en python de la distinción por pantalla de las detecciones]()
+* [Introducción en el código en python de la distinción por pantalla de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#introducci%C3%B3n-en-el-c%C3%B3digo-en-python-de-la-distinci%C3%B3n-por-pantalla-de-las-detecciones)
 
 
 ## SEMANA 76 (03/02/2025-09/02/2025)
 * ### Actualización de memoria
+  Dada la extensión de la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf), se procedió a revisarla con tal de poder detectar apartados e información que en un principio de habían incluido en esta pero que realmente no eran imprescindibles para la explicación del proyecto, reduciendo de esta manera el número de páginas presentado. 
 
 * ### Aplicación de correciones propuestos en la memoria
+  Paralelamente a la actualización de la memoria, se procedió a aplicar las correciones propuestas de la misma en el [_Capítulo 1: Introducción_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo1.tex), [_Capítulo 2: Estado del arte_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo2.tex) y [_Capítulo 3: Objetivos_](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex).
 
 ## SEMANA 77 (10/02/2025-16/02/2025)
 * ### Actualización de memoria
+  Se continuó buscando la manera de resumir 
 
 * ### Aplicación de correciones propuestos en la memoria
 
