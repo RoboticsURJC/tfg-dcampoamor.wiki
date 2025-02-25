@@ -34,8 +34,10 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 78 (17/02/2025-23/02/2025)
 * ### Actualización de la Wiki de Github
+  A pesar de haber continuado realizando trabajos relacionados con el avance y desarrollo del proyecto, y de haber subido archivos y documentos períodicamente al [repositorio de GitHub](https://github.com/RoboticsURJC/tfg-dcampoamor/tree/main), dejando constancia de esto, la [Wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki) no había sido actualizada desde el [Progreso enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025), por lo que se actualizó esta [Wiki](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki) con los detalles de los avances que se habían realizado de manera semanal.
 
 * ### Modificación del código en python para corregir errores
+  
 
 * ### Pruebas de la distancia de las detecciones a la cámara
 
