@@ -39,6 +39,9 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Modificación del código en python para corregir errores
   Debido a que cuando se mostraba por pantalla la distancia a la que se encontraba la deteccion, esta siempre era 200mm, siendo esto imposible puesto que se variaba la imagen de la fresa para comprobar si este valor cambiaba o  no, se decidió modificar el código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) para poder solucionar esto.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Distancia%20calculada%20fija%20en%20200mm.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Distancia%20de%20deteccion%20fija%20a%20200mm.png)
+
   Este problema podía deberse a cómo se estaba obteniendo la posición de la cámara y cómo se estaba calculando la proyección de los puntos 2D a 3D, pudiendo tener varias posibilidades el origen de este. Por este motivo se verificó el valor de las coordenadas X,Y,Z con mensajes de depuración para ver si cambiaban, y de no ser así, y ser siempre los mismos, determinar que el problema podría estar en `backproject`.
 
   ```
@@ -50,9 +53,48 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
   print(f"[DEBUG] Calculando distancia entre ({x_cam}, {y_cam}, {z_cam}) y ({x_punto}, {y_punto}, {z_punto})")
   ```
+  Y por último se modificó la función `backproject` para que se preservase la profundidad. 
 
-  
+  Con todo esto la distancia variaba pero esta variación era ínfima e irreal, por ejemplo, para una distancia real de 550 mm ponía por pantalla que la deteccion estaba a 201.02 mm, y cuando se movía la imagen de la fresa a una distancia totalmente alejada, la distancia calculada y mostrada no correspondía para nada con el cambio de distancia real, estando igualmente en el rango de los 200-205 mm.
 
+  Por este motivo se decidió verificar la proyección inversa en la función `backproject`, ya que si el cálculo de la proyección de la imagen a coordenadas 3D no estaba bien escalado, los valores podrían ser incorrectos. Para esto, se modificó el fragmento del código:
+
+  ```
+  inv_K = np.linalg.inv(camera.k[:, :3])
+  inv_RT = np.linalg.inv(camera.rt[:3, :3])
+
+  p3d_h = np.dot(inv_K, p2d_h)
+  p3d_h = np.dot(inv_RT, p3d_h)
+
+  p3d[:2] = p3d_h[:2] / p3d_h[2]
+  p3d[2] = 0
+  ```
+  Por esto:
+
+  ```
+  if p3d_h[2] != 0:
+    p3d = p3d_h / np.abs(p3d_h[2])  # Evitar errores de profundidad negativa
+  else:
+    p3d = p3d_h  # Mantener los valores originales si Z=0
+  ```
+  Ya que si p3d_h[2] era incorrecta o se normalizaba mal, la distancia también lo estaría, por lo que se dejó de forzar p3d[2] = 0 al modificar este fragmento de la función.
+
+  También se revisó la función `getIntersectionZ`, modificándola para que si p3d_h[2] era muy pequeño, se evitasen amplificar errores, escalando bien la proyección con las siguientes líneas:
+
+  ```
+  if np.abs(p3d_h[2]) > 1e-6:  # Evita problemas con valores muy cercanos a 0
+    escala = -myCamera.position[2] / p3d_h[2]  # Ajustar la escala de profundidad
+    p3d_h *= escala
+else:
+    p3d_h *= 1  # Mantener la escala actual si Z es casi 0
+  ```
+  Paralelamente a estos cambios, se imprimió la matriz de los parámetros intrínsecos de la cámara para corroborar si el error pudiera estar aquí.
+
+  ``` 
+  print(f"[DEBUG] Matriz RT de la cámara:\n{myCamera.rt}")
+  ```
+
+   
   
 
 
