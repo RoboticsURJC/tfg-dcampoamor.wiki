@@ -77,9 +77,9 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   else:
     p3d = p3d_h  # Mantener los valores originales si Z=0
   ```
-  Ya que si p3d_h[2] era incorrecta o se normalizaba mal, la distancia también lo estaría, por lo que se dejó de forzar p3d[2] = 0 al modificar este fragmento de la función.
+  Ya que si `p3d_h[2]` era incorrecta o se normalizaba mal, la distancia también lo estaría, por lo que se dejó de forzar `p3d[2] = 0` al modificar este fragmento de la función.
 
-  También se revisó la función `getIntersectionZ`, modificándola para que si p3d_h[2] era muy pequeño, se evitasen amplificar errores, escalando bien la proyección con las siguientes líneas:
+  También se revisó la función `getIntersectionZ`, modificándola para que si `p3d_h[2]` era muy pequeño, se evitasen amplificar errores, escalando bien la proyección con las siguientes líneas:
 
   ```
   if np.abs(p3d_h[2]) > 1e-6:  # Evita problemas con valores muy cercanos a 0
@@ -88,15 +88,43 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   else:
     p3d_h *= 1  # Mantener la escala actual si Z es casi 0
   ```
-  Paralelamente a estos cambios, se imprimió la matriz de los parámetros intrínsecos de la cámara para corroborar si el error pudiera estar aquí.
+  Paralelamente a estos cambios, se imprimió la matriz de los parámetros de la cámara para corroborar si el error pudiera estar aquí.
 
   ``` 
   print(f"[DEBUG] Matriz RT de la cámara:\n{myCamera.rt}")
   ```
-
+  Al intentar ejecutar el programa se obtuvo el siguiente error, ya que a la hora de realizar los cambios en `getIntersectionZ` en lugar de `p3d_h`, se había escrito `p3h_d` , provocando esto.
    
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/NameError%20name%20p3d%20is%20not%20defined.png)
   
+  Tras modificar esto y volver a ejecutar el programa, la distancia volvió a seguir estando fija, sin embargo, la distancia real a la detección era de 400 mm y el cálculo mostraba 600 mm. Además se obtuvo que la matriz RT de la cámara era incorrecta ya que todas sus componentes eran 0, lo que significaba que la transaformada de la cámara no se había configurado correctamente en `loadCamera()` y que la matriz de calibración (K) no se estaba aplicando correctamente en `backproject()`.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Transformadas%20de%20la%20camara%20no%20se%20ha%20configurado%20correctamente.png)
+
+  Tras revisar el código, se observó que solo se invertía la parte de rotación de RT en `getIntersectionZ()` pero que esto no incluía la traslación de la cámara, y que en `backproject()` tampoco se usaba la traslación de RT correctamente, por lo que en `getIntersectionZ()` se cambió el fragmento de código:
+
+  ```
+  inv_RT = np.linalg.inv(myCamera.rt[:3, :3])
+  p3d_h = np.dot(inv_RT, p3d_h)
+  ```
+  Por esto:
+  ```
+  inv_RT = np.linalg.inv(myCamera.rt[:3, :3])
+  trans = myCamera.rt[:3, 3]  # Extraer la traslación
+
+  p3d_h = np.dot(inv_RT, (p3d_h - trans))  # Restar la traslación antes de aplicar RT
+  ```
+  Y en la función backproject() se cambió:
+
+  ```
+  p3d_h = np.dot(inv_RT, p3d_h)
+  ```
+  Por esto: 
+  ```
+  trans = camera.rt[:3, 3]  # Extraer traslación
+  p3d_h = np.dot(inv_RT, (p3d_h - trans))  # Aplicar correctamente la transformación
+  ```
+  
 
 * ### Pruebas de la distancia de las detecciones a la cámara
 
