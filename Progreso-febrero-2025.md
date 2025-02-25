@@ -85,7 +85,7 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   if np.abs(p3d_h[2]) > 1e-6:  # Evita problemas con valores muy cercanos a 0
     escala = -myCamera.position[2] / p3d_h[2]  # Ajustar la escala de profundidad
     p3d_h *= escala
-else:
+  else:
     p3d_h *= 1  # Mantener la escala actual si Z es casi 0
   ```
   Paralelamente a estos cambios, se imprimió la matriz de los parámetros intrínsecos de la cámara para corroborar si el error pudiera estar aquí.
