@@ -122,9 +122,27 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   Por esto: 
   ```
   trans = camera.rt[:3, 3]  # Extraer traslación
-  p3d_h = np.dot(inv_RT, (p3d_h - trans))  # Aplicar correctamente la transformación
+  p3d_h = np.dot(inv_RT, (p3d_h - trans))  # Aplicar correctamente la transformada
   ```
-  
+  Al realizar todas estas modificaciones, se comprobó que la distancia de las detecciones a la cámara se había fijado en 400 mm, a pesar que ahora el sistema estaba proyectando los puntos correctamente con la matriz de transformación RT. Esto sugería que la proyección y el escalado han sido corregidos y estaban en línea con la posición de la cámara, sin embargo, que la distancia fuera fija sin importar la posición de esta detección indicaba que volvía a haber un error en la conversión de coordenadas 2D a 3D. 
+  Por este motivo, se volvieron a revisar las funcionas `getIntersectionZ()` y `calcular_distancia_3d()`. En `getIntersectionZ()` se cambió el fragmento de código siguiente:
+
+  ```
+  if np.abs(p3d_h[2]) > 1e-6:  # Evita problemas con valores muy cercanos a 0
+    escala = -myCamera.position[2] / p3d_h[2]
+    p3d_h *= escala
+  else:
+    p3d_h *= 1  # Mantener la escala actual si Z es casi 0
+  ```
+  Por este:
+  ```
+  if np.abs(p3d_h[2]) > 1e-6:  
+    escala = myCamera.position[2] / p3d_h[2]
+    p3d_h[:2] *= escala  # Solo escalamos X e Y, no Z
+  ```
+  Esto fue así ya que, la operación del fragmento anterior escalaba todos los valores de `p3d_h` en función de un valor fijo de `myCamera.position[2]`, lo que podía causar que z_punto fuera constante. Modificando esto se pretendía que `x_punto` y `y_punto` variasen correctamente dependiendo de su posición en la imagen, consiguiéndose finalmente tras estos cambios.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Variaci%C3%B3n%20distancia%20detecci%C3%B3n.png)
 
 * ### Pruebas de la distancia de las detecciones a la cámara
 
