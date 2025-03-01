@@ -153,6 +153,12 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Al intentar ejecutarlo la primera vez tras estos cambios, se obtuvo el error _**"ValueError: too many values to unpack (expected 2)"**_  que indicaba que el código estaba intentando desempaquetar más valores de los que se esperaba en esa línea. 
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ValueError%20too%20many%20values%20to%20unpack.png)
+
+  Para evitar el error y depurar lo que estaba ocurriendo, se modificó esa parte del código imprimiendo cada detección (`det`) para ver su estructura antes de desempaquetarla, verificando que `det` tenga exactamente 7 valores antes de intentar asignarlos a `x1, y1, ...` y evitando que el programa falle si `detection` tiene un formato inesperado.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/label%20python.png)
+
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Elaboración del _Resumen_ de la memoria
