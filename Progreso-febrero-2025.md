@@ -189,7 +189,25 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
         confidence_text = f"{float(cls_conf):.2f}"  # Asegurar que se muestra correctamente
         cv2.putText(frame, confidence_text, (int(x2) + 10, int(y1)), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
   ```
-  
+  Sin embargo, el mensaje de [DEBUG] seguía mostrando que la confianza era 1.0. Esto ocurría ya que, al introducir la numeración de las detecciones (P1, P2, ...), probablemente cambió la forma en que se extraía el valor de confianza (`cls_conf`), algo en la forma en que se itera sobre las detecciones podría estar causando que la confianza siempre sea 1.0.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/DEBUG%20Confianza%201.png)
+
+  Por este motivo se intentó volver a modificar el mismo fragmento de código, pero se seguía obteniendo el mismo resultado:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20confianza%201.0.png)
+
+  El hecho de que `cls_conf` siempre fuera 1.0 sugería que en alguna parte del código, el valor de confianza se estaba asignando incorrectamente o que la función `non_max_suppression()` estaba devolviendo un valor máximo en lugar del real. La función `non_max_suppression()` está normalizando la confianza de detección, lo que puede estar haciendo que se devuelva 1.0 en todas las detecciones porque el modelo fuera cargados con valores procesados de forma errónea. Otra de las posibilidades de que esto estuviera ocurriendo era que, en algunas versiones de YOLO, el valor correcto de confianza es `conf` y no `cls_conf`, siendo la diferencia entre ambas que conf representa la confianza de detección antes de aplicar la clasificación de la clase.
+
+  Por todo esto, se procedió a modificar la línea siguiente:
+
+  ```
+  x1, y1, x2, y2, conf, cls_conf, cls_pred = det
+  ```
+  Por esta: 
+  ``` 
+  x1, y1, x2, y2, cls_conf, conf, cls_pred = det
+  ```
 
 * ### Corrección de la tolerancia en las detecciones
 
