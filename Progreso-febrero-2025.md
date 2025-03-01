@@ -17,11 +17,11 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-79-24022025-02032025)__
 * [Solución del porcentaje de confianza de las detecciones mostradas por pantalla]()
+* [Corrección de la tolerancia en las detecciones]()
 
 * [Elaboración del _Resumen_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
 
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
-
 
 
 ## SEMANA 76 (03/02/2025-09/02/2025)
@@ -168,6 +168,32 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Solución del porcentaje de confianza de las detecciones mostradas por pantalla
+  Dado que la confianza (`cls_conf`) seguía apareciendo como 1.00 en todas las detecciones, lo cual indicaba que el valor que se estaba obteniendo no es el correcto o que estaba siendo modificado en alguna parte del código, se modificó la sección donde se muestra la confianza en la imagen para asegurar que se está usando el valor correcto:
+  ```
+  for i, det in enumerate(detection):
+    if len(det) == 7:  # Asegurar que la detección tiene los valores esperados
+        x1, y1, x2, y2, conf, cls_conf, cls_pred = det  # Obtener correctamente la confianza
+
+        # Verificar qué valores tiene cls_conf
+        print(f"[DEBUG] Confianza detectada en P{i+1}: {cls_conf}")
+
+        # Dibujar el recuadro de detección en el frame
+        color = (255, 0, 0)  # Azul para la caja delimitadora
+        cv2.rectangle(frame, (int(x1), int(y1)), (int(x2), int(y2)), color, 2)
+
+        # Etiqueta con "Fresa" y número de detección (P1, P2, ...)
+        label = f"Fresa - P{i+1}"
+        cv2.putText(frame, label, (int(x1), int(y1) - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+
+        # Mostrar confianza de la detección correctamente
+        confidence_text = f"{float(cls_conf):.2f}"  # Asegurar que se muestra correctamente
+        cv2.putText(frame, confidence_text, (int(x2) + 10, int(y1)), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+  ```
+  
+
+* ### Corrección de la tolerancia en las detecciones
+
+
 * ### Elaboración del _Resumen_ de la memoria
   De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
 
