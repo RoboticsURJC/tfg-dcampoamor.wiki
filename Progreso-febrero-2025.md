@@ -208,6 +208,9 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ``` 
   x1, y1, x2, y2, cls_conf, conf, cls_pred = det
   ```
+  Con lo que se consiguió obtener finalmente valores razonables y lógicos sobre la confianza de la detección.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20conf%20modificado.png)
 
 * ### Corrección de la tolerancia en las detecciones
 
