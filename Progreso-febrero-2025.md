@@ -13,9 +13,13 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Modificación del código en python para corregir errores](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#modificaci%C3%B3n-del-c%C3%B3digo-en-python-para-corregir-errores)
 
+* [Introducción en el código en python de la distinción por pantalla de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#introducci%C3%B3n-en-el-c%C3%B3digo-en-python-de-la-distinci%C3%B3n-por-pantalla-de-las-detecciones)
+
+__[SEMANA 79 (24/02/2025-02/03/2025)]()__
+* [Elaboración del _Resumen_ de la memoria]()
+
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
-* [Introducción en el código en python de la distinción por pantalla de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#introducci%C3%B3n-en-el-c%C3%B3digo-en-python-de-la-distinci%C3%B3n-por-pantalla-de-las-detecciones)
 
 
 ## SEMANA 76 (03/02/2025-09/02/2025)
@@ -144,6 +148,11 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Variaci%C3%B3n%20distancia%20detecci%C3%B3n.png)
 
+* ### Introducción en el código en python de la distinción por pantalla de las detecciones
+
+
+
+## SEMANA 79 (24/02/2025-02/03/2025)
+* ### Elaboración del _Resumen_ de la memoria
 * ### Pruebas de la distancia de las detecciones a la cámara
 
-* ### Introducción en el código en python de la distinción por pantalla de las detecciones
