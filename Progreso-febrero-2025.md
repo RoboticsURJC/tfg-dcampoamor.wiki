@@ -151,14 +151,18 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Introducción en el código en python de la distinción por pantalla de las detecciones
   Tras solucionar aparentemente el problema con el cálculo de la distancia de la cámara a las detecciones, el programa [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) mostraba por pantalla las distintas detecciones que se realizaban, sin embargo, de darse varias detecciones no se diferenciaban, por lo que no se sabía identificar cada una de ellas por separado. Para identificar cada detección con su respectivo número (P1, P2, etc.) en la ventana donde se muestran los recuadros en las fresas detectadas, se modificó la parte del código que dibuja los recuadros y agrega el texto, añadiendo un índice `i` al recorrer `detection`, que representará el número de cada detección, y modificando la etiqueta que se dibuja en la imagen para que en lugar de solo decir `"Fresa"`, muestre P1, P2, P3... según la detección correspondiente. De esta forma, cuando se muestren los recuadros en la ventana de la cámara, cada uno tendrá su respectivo número, y podrás relacionarlo con la información impresa en la terminal.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/label%20python.png)
+
   Al intentar ejecutarlo la primera vez tras estos cambios, se obtuvo el error _**"ValueError: too many values to unpack (expected 2)"**_  que indicaba que el código estaba intentando desempaquetar más valores de los que se esperaba en esa línea. 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/ValueError%20too%20many%20values%20to%20unpack.png)
 
   Para evitar el error y depurar lo que estaba ocurriendo, se modificó esa parte del código imprimiendo cada detección (`det`) para ver su estructura antes de desempaquetarla, verificando que `det` tenga exactamente 7 valores antes de intentar asignarlos a `x1, y1, ...` y evitando que el programa falle si `detection` tiene un formato inesperado.
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/label%20python.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Distinci%C3%B3n%20de%20puntos%20en%20deteccion.png)
 
+  Sin embargo, a pesar de comprobar que con estos cambios si que se distinguían los diferentes puntos detectados, el porcentaje de la confianza de la deteccion siempre era 1.0. Para intentar corregir esto,se modificó el código para que `cls_conf` se tomase directamente desde `det` sin reasignaciones erróneas. mostrándose el valor real de confianza en la imagen y no 1.0 siempre.
+  
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Elaboración del _Resumen_ de la memoria
