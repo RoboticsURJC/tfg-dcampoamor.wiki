@@ -15,8 +15,8 @@ __[SEMANA 78 (17/02/2025-23/02/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Introducción en el código en python de la distinción por pantalla de las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#introducci%C3%B3n-en-el-c%C3%B3digo-en-python-de-la-distinci%C3%B3n-por-pantalla-de-las-detecciones)
 
-__[SEMANA 79 (24/02/2025-02/03/2025)]()__
-* [Elaboración del _Resumen_ de la memoria]()
+__[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-79-24022025-02032025)__
+* [Elaboración del _Resumen_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
 
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
@@ -149,10 +149,12 @@ __[SEMANA 79 (24/02/2025-02/03/2025)]()__
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Variaci%C3%B3n%20distancia%20detecci%C3%B3n.png)
 
 * ### Introducción en el código en python de la distinción por pantalla de las detecciones
-
+  Tras solucionar aparentemente el problema con el cálculo de la distancia de la cámara a las detecciones, el programa [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) mostraba por pantalla las distintas detecciones que se realizaban, sin embargo, de darse varias detecciones no se diferenciaban, por lo que no se sabía identificar cada una de ellas por separado. Para identificar cada detección con su respectivo número (P1, P2, etc.) en la ventana donde se muestran los recuadros en las fresas detectadas, se modificó la parte del código que dibuja los recuadros y agrega el texto, añadiendo un índice `i` al recorrer `detection`, que representará el número de cada detección, y modificando la etiqueta que se dibuja en la imagen para que en lugar de solo decir `"Fresa"`, muestre P1, P2, P3... según la detección correspondiente. De esta forma, cuando se muestren los recuadros en la ventana de la cámara, cada uno tendrá su respectivo número, y podrás relacionarlo con la información impresa en la terminal.
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Elaboración del _Resumen_ de la memoria
-* ### Pruebas de la distancia de las detecciones a la cámara
+  De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
 
+* ### Pruebas de la distancia de las detecciones a la cámara
+  
