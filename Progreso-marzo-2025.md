@@ -1,1 +1,72 @@
 ![Progreso marzo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Marzo%202025.png)
+
+__[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-79-24022025-02032025)__
+* [Solución del porcentaje de confianza de las detecciones mostradas por pantalla]()
+* [Corrección de la tolerancia en las detecciones]()
+
+* [Elaboración del _Resumen_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
+
+* [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
+
+
+## SEMANA 79 (24/02/2025-02/03/2025)
+* ### Solución del porcentaje de confianza de las detecciones mostradas por pantalla
+  Dado que la confianza (`cls_conf`) seguía apareciendo como 1.00 en todas las detecciones, lo cual indicaba que el valor que se estaba obteniendo no es el correcto o que estaba siendo modificado en alguna parte del código, se modificó la sección donde se muestra la confianza en la imagen para asegurar que se está usando el valor correcto:
+  ```
+  for i, det in enumerate(detection):
+    if len(det) == 7:  # Asegurar que la detección tiene los valores esperados
+        x1, y1, x2, y2, conf, cls_conf, cls_pred = det  # Obtener correctamente la confianza
+
+        # Verificar qué valores tiene cls_conf
+        print(f"[DEBUG] Confianza detectada en P{i+1}: {cls_conf}")
+
+        # Dibujar el recuadro de detección en el frame
+        color = (255, 0, 0)  # Azul para la caja delimitadora
+        cv2.rectangle(frame, (int(x1), int(y1)), (int(x2), int(y2)), color, 2)
+
+        # Etiqueta con "Fresa" y número de detección (P1, P2, ...)
+        label = f"Fresa - P{i+1}"
+        cv2.putText(frame, label, (int(x1), int(y1) - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+
+        # Mostrar confianza de la detección correctamente
+        confidence_text = f"{float(cls_conf):.2f}"  # Asegurar que se muestra correctamente
+        cv2.putText(frame, confidence_text, (int(x2) + 10, int(y1)), cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+  ```
+  Sin embargo, el mensaje de [DEBUG] seguía mostrando que la confianza era 1.0. Esto ocurría ya que, al introducir la numeración de las detecciones (P1, P2, ...), probablemente cambió la forma en que se extraía el valor de confianza (`cls_conf`), algo en la forma en que se itera sobre las detecciones podría estar causando que la confianza siempre sea 1.0.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/DEBUG%20Confianza%201.png)
+
+  Por este motivo se intentó volver a modificar el mismo fragmento de código, pero se seguía obteniendo el mismo resultado:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20confianza%201.0.png)
+
+  El hecho de que `cls_conf` siempre fuera 1.0 sugería que en alguna parte del código, el valor de confianza se estaba asignando incorrectamente o que la función `non_max_suppression()` estaba devolviendo un valor máximo en lugar del real. La función `non_max_suppression()` está normalizando la confianza de detección, lo que puede estar haciendo que se devuelva 1.0 en todas las detecciones porque el modelo fuera cargados con valores procesados de forma errónea. Otra de las posibilidades de que esto estuviera ocurriendo era que, en algunas versiones de YOLO, el valor correcto de confianza es `conf` y no `cls_conf`, siendo la diferencia entre ambas que conf representa la confianza de detección antes de aplicar la clasificación de la clase.
+
+  Por todo esto, se procedió a modificar la línea siguiente:
+
+  ```
+  x1, y1, x2, y2, conf, cls_conf, cls_pred = det
+  ```
+  Por esta: 
+  ``` 
+  x1, y1, x2, y2, cls_conf, conf, cls_pred = det
+  ```
+  Con lo que se consiguió obtener finalmente valores razonables y lógicos sobre la confianza de la detección. Esto puede observarse en el vídeo [Pruebas confianza deteccion y threshold.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20confianza%20deteccion%20y%20threshold.mp4).
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20conf%20modificado.png)
+
+* ### Corrección de la tolerancia en las detecciones
+  Actualmente, la distancia configurada en el código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) para la distancia _threshold_ era de 0.1 mm, distancia usada para comparar detecciones entre frames y evitar que el sistema registre la misma detección repetidamente, ya que si una nueva detección está a menos de este umbral de distancia de una anterior, se considera la misma detección y no se vuelve a registrar. Se modificó este umbral hasta dejarlo en 0.5 mm, ya que 0.1 mm era un valor muy pequeño como para prevenir y/o evitar esta duplicación de las detecciones.
+ 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Configuracion%20margen_1.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Configuracion%20margen_2.png)
+
+  En este código inicializa una lista `previous_positions` para almacenar las posiciones de detecciones anteriores mientras que se establece el umbral o margen `threshold_distance = 5`, que define qué tan cerca pueden estar dos detecciones antes de considerarlas la misma. Se recorren todas las detecciones en `positions`, y para cada posición `pos` se comparan con las posiciones anteriores `prev_pos` usando la función `calcular_distancia_3d()`, y si la distancia es menor que `threshold_distance` se considera la misma fresa y no se agrega como nueva, pero si es mayor que este valor, se guarda como nueva en `filtered_positions` y en `previous_positions` para futuras comparaciones.
+  
+  De igual  manera, en el vídeo [Pruebas confianza deteccion y threshold.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20confianza%20deteccion%20y%20threshold.mp4) puede observarse como aún moviendo en este caso el móvil con las imágenes de las fresas, a no ser que deje de detectar la fresa, si la imagen sufre movimientos leves no detecta como si fuera otra detección imprimiéndolo por pantalla. Lo que sí se ha detectado es que, si se deja de detectar momentaneamente una fresa y se detecta a la vez otra, esta nueva fresa pasa a tomar la referencia de la anterior, es decir, si se está detectando _Fresa - P1_, y se deja de detectar por cualquier factor, pero se detecta la fresa que estaba al lado, esta nueva fresa puede pasar a denominarse _Fresa - P1_, lo que si únicamente se mira la terminal podría llevar a confusión, pero que, con la ventana destinada a mostrar lo que ve la cámara y a marcar las detecciones se ve claramente.
+
+* ### Elaboración del _Resumen_ de la memoria
+  De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
+
+* ### Pruebas de la distancia de las detecciones a la cámara
+  Para comprobar que definitivamente el problema con las distancias a las detecciones estaba solucionado, y antes de volver a pasar a realizar pruebas conjuntas con robot real, se llevaron a cabo pruebas de detección conociendo las coordenadas y distancias reales respectoa la cámara de las fresas. 
