@@ -213,7 +213,12 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20conf%20modificado.png)
 
 * ### Corrección de la tolerancia en las detecciones
+  Actualmente, la distancia configurada en el código [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccionfresas.py) para la distancia _threshold_ era de 0.1 mm, distancia usada para comparar detecciones entre frames y evitar que el sistema registre la misma detección repetidamente, ya que si una nueva detección está a menos de este umbral de distancia de una anterior, se considera la misma detección y no se vuelve a registrar. Se modificó este umbral hasta dejarlo en 0.5 mm, ya que 0.1 mm era un valor muy pequeño como para prevenir y/o evitar esta duplicación de las detecciones.
+ 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Configuracion%20margen_1.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Configuracion%20margen_2.png)
 
+  En este código inicializa una lista `previous_positions` para almacenar las posiciones de detecciones anteriores mientras que se establece el umbral o margen `threshold_distance = 5`, que define qué tan cerca pueden estar dos detecciones antes de considerarlas la misma. Se recorren todas las detecciones en `positions`, y para cada posición `pos` se comparan con las posiciones anteriores `prev_pos` usando la función `calcular_distancia_3d()`, y si la distancia es menor que `threshold_distance` se considera la misma fresa y no se agrega como nueva, pero si es mayor que este valor, se guarda como nueva en `filtered_positions` y en `previous_positions` para futuras comparaciones.
 
 * ### Elaboración del _Resumen_ de la memoria
   De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
