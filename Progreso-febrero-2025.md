@@ -208,7 +208,7 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ``` 
   x1, y1, x2, y2, cls_conf, conf, cls_pred = det
   ```
-  Con lo que se consiguió obtener finalmente valores razonables y lógicos sobre la confianza de la detección.
+  Con lo que se consiguió obtener finalmente valores razonables y lógicos sobre la confianza de la detección. Esto puede observarse en el vídeo [Pruebas confianza deteccion y threshold.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20confianza%20deteccion%20y%20threshold.mp4).
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Deteccion%20conf%20modificado.png)
 
@@ -219,6 +219,8 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Configuracion%20margen_2.png)
 
   En este código inicializa una lista `previous_positions` para almacenar las posiciones de detecciones anteriores mientras que se establece el umbral o margen `threshold_distance = 5`, que define qué tan cerca pueden estar dos detecciones antes de considerarlas la misma. Se recorren todas las detecciones en `positions`, y para cada posición `pos` se comparan con las posiciones anteriores `prev_pos` usando la función `calcular_distancia_3d()`, y si la distancia es menor que `threshold_distance` se considera la misma fresa y no se agrega como nueva, pero si es mayor que este valor, se guarda como nueva en `filtered_positions` y en `previous_positions` para futuras comparaciones.
+  
+  De igual  manera, en el vídeo [Pruebas confianza deteccion y threshold.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Pruebas%20confianza%20deteccion%20y%20threshold.mp4) puede observarse como aún moviendo en este caso el móvil con las imágenes de las fresas, a no ser que deje de detectar la fresa, si la imagen sufre movimientos leves no detecta como si fuera otra detección imprimiéndolo por pantalla. Lo que sí se ha detectado es que, si se deja de detectar momentaneamente una fresa y se detecta a la vez otra, esta nueva fresa pasa a tomar la referencia de la anterior, es decir, si se está detectando _Fresa - P1_, y se deja de detectar por cualquier factor, pero se detecta la fresa que estaba al lado, esta nueva fresa puede pasar a denominarse _Fresa - P1_, lo que si únicamente se mira la terminal podría llevar a confusión, pero que, con la ventana destinada a mostrar lo que ve la cámara y a marcar las detecciones se ve claramente.
 
 * ### Elaboración del _Resumen_ de la memoria
   De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
