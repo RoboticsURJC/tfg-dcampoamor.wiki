@@ -8,6 +8,9 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
+__[SEMANA 80 (03/03/2025-09/03/2025)]()__
+* [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
+
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Solución del porcentaje de confianza de las detecciones mostradas por pantalla
@@ -70,3 +73,7 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Pruebas de la distancia de las detecciones a la cámara
   Para comprobar que definitivamente el problema con las distancias a las detecciones estaba solucionado, y antes de volver a pasar a realizar pruebas conjuntas con robot real, se llevaron a cabo pruebas de detección conociendo las coordenadas y distancias reales respectoa la cámara de las fresas. 
+
+
+## SEMANA 80 (03/03/2025-09/03/2025)
+* ### Pruebas de la distancia de las detecciones a la cámara
