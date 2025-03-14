@@ -72,7 +72,7 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   De manera paralela a la consecución de pruebas, se elaboró la primera versión del [Resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
 
 * ### Pruebas de la distancia de las detecciones a la cámara
-  Para comprobar que definitivamente el problema con las distancias a las detecciones estaba solucionado, y antes de volver a pasar a realizar pruebas conjuntas con robot real, se llevaron a cabo pruebas de detección conociendo las coordenadas y distancias reales respectoa la cámara de las fresas. En primer lugar, utilizando una fresa real, y conociendo la altura a la que se situó la cámara en el soporte y habiendo medido su inclinación, se ejecutó por primera vez el programa para comprobar estas distancias y detecciones.
+  Para comprobar que definitivamente el problema con las distancias a las detecciones estaba solucionado, y antes de volver a pasar a realizar pruebas conjuntas con robot real, se llevaron a cabo pruebas de detección conociendo las coordenadas y distancias reales respecto a la cámara. En primer lugar, utilizando una fresa real, y conociendo la altura a la que se situó la cámara en el soporte y habiendo medido su inclinación, se ejecutó por primera vez el programa para comprobar estas distancias y detecciones.
 
   Para estas pruebas se utilizó una altura de 151 mm desde la mesa a la cámara y una inclinación de 62º, obteniendo los siguientes resultados:
 
@@ -88,7 +88,7 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_151%20mm.png)
   
-
+  
 
 ## SEMANA 80 (03/03/2025-09/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara
