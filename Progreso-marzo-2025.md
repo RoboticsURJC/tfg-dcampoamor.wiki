@@ -100,4 +100,3 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 80 (03/03/2025-09/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara
-  Una vez solucionado el problema con el cálculo de las distancias y verificado, se volvió a 
