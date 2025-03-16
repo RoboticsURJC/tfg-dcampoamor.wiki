@@ -114,6 +114,15 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   En esta serie, al igual que en la anterior, pese a algún valor obtenido atípico, se puede observar que la región del campo de visión de la cámara con mayor exactitud es la región central, en la que, el P7 presenta una desviación de 4,25 mm en las coordenadas del Eje X, 12,19 mm para el Eje Y y 3,43 mm de desviación en la distancia, siendo este el punto obtenido con mayor precisión. 
 
-  Además, ya que anteriormente las pruebas se habían realizado o bien con imágenes de fresas o al inicio con post-it pintados de color verde sobre la mesa blanca para que se identificasen mejor, se probó a medir el alto de la fresa para restárselo a la distancia que presentaba la cámara sobre la mesa, por si estos 2 cm (que fue el alto que se midió desde la mesa hasta la mitad de la fresa) afectasen algo en el cálculo matemático para determinar la posición y distancia de la detección.
+  Además, ya que anteriormente las pruebas se habían realizado o bien con imágenes de fresas o al inicio con post-it pintados de color verde sobre la mesa blanca para que se identificasen mejor, se probó a medir el alto de la fresa para restárselo a la distancia que presentaba la cámara sobre la mesa, por si estos 2 cm (que fue el alto que se midió desde la mesa hasta la mitad de la fresa) afectasen algo en el cálculo matemático para determinar la posición y distancia de la detección, utilizándose para ello los mismos puntos que en el caso anterior.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20125%20mm%2059%20grados.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20X_125mm.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20Y_125mm.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Distancias_125%20mm.png)  
+
+  Como resultado se puede observar que, los datos obtenidos son similares a los que se obtuvieron con la distancia total de la cámara a la mesa, es decir, despreciando la posible altura que pudiera tener la fresa para restarla a esta distancia para su detección. Donde más cambios se aprecian es en las coordenadas del Eje Y, donde se puede apreciar que en numerosos puntos se reduce la diferencia entre las coordenadas reales y las obtenidas, sin embargo, se amplían estas diferencias en estos puntos para las coordenadas del Eje X y en las distancias totales. Por este motivo, al observar que los resultados son similares y que no existe una mejora notoria respecto a despreciar el alto de la fresa, se optó por seguir despreciándolo para medidas y experimentos posteriores.
+  
