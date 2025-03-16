@@ -11,6 +11,10 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-80-03032025-09032025)__
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-1)
 
+__[SEMANA 81 (10/03/2025-16/03/2025)]()__
+* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura]()
+* [Pruebas de detección múltiple con fresas reales]()
+
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
 * ### Solución del porcentaje de confianza de las detecciones mostradas por pantalla
@@ -124,5 +128,9 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20Distancias_125%20mm.png)  
 
-  Como resultado se puede observar que, los datos obtenidos son similares a los que se obtuvieron con la distancia total de la cámara a la mesa, es decir, despreciando la posible altura que pudiera tener la fresa para restarla a esta distancia para su detección. Donde más cambios se aprecian es en las coordenadas del Eje Y, donde se puede apreciar que en numerosos puntos se reduce la diferencia entre las coordenadas reales y las obtenidas, sin embargo, se amplían estas diferencias en estos puntos para las coordenadas del Eje X y en las distancias totales. Por este motivo, al observar que los resultados son similares y que no existe una mejora notoria respecto a despreciar el alto de la fresa, se optó por seguir despreciándolo para medidas y experimentos posteriores.
+  Como resultado se puede observar que, los datos obtenidos son similares a los que se obtuvieron con la distancia total de la cámara a la mesa, es decir, despreciando la posible altura que pudiera tener la fresa para restarla a esta distancia para su detección. Donde más cambios se aprecian es en las coordenadas del Eje Y, donde se puede apreciar que en numerosos puntos se reduce la diferencia entre las coordenadas reales y las obtenidas, sin embargo, se amplían estas diferencias en estos puntos para las coordenadas del Eje X y en las distancias totales. Por este motivo, al observar que los resultados son similares y que no existe una mejora notoria respecto a despreciar la altura de la fresa, se optó por seguir despreciándolo para medidas y experimentos posteriores.
   
+## SEMANA 81 (10/03/2025-16/03/2025)
+* ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
+
+* ### Pruebas de detección múltiple con fresas reales
