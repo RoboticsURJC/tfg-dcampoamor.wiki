@@ -100,3 +100,12 @@ __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 80 (03/03/2025-09/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara
+  Una vez solucionado el problema con el cálculo de las distancias y verificado, se volvió a medir el ángulo de inclinación de la cámara y se ejcutó de nuevo el programa para evaluar una muestra mayor que la que se hizo con solucionar el error de las distancias, y ver si al haber afinado más la medición tanto de la altura de la cámara como del grado de inclinación de esta, se obtenían resultados más cercanos a los reales. Para esta serie de puntos, la altura era de 145 mm desde la mesa a la cámara y una inclinación de 59º.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20145%20mm%2059%20grados.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20X_145mm.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20Y_145mm.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_145mm.png)
