@@ -11,9 +11,9 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-80-03032025-09032025)__
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-1)
 
-__[SEMANA 81 (10/03/2025-16/03/2025)]()__
-* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura]()
-* [Pruebas de detección múltiple con fresas reales]()
+__[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-81-10032025-16032025)__
+* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-diferentes-%C3%A1ngulos-y-altura)
+* [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -132,5 +132,6 @@ __[SEMANA 81 (10/03/2025-16/03/2025)]()__
   
 ## SEMANA 81 (10/03/2025-16/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
+  Para verificar que los cálculos y la matemática detras del programa 
 
 * ### Pruebas de detección múltiple con fresas reales
