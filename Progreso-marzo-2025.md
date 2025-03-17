@@ -136,3 +136,4 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 
 * ### Pruebas de detección múltiple con fresas reales
+  De la misma manera que se 
