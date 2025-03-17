@@ -132,7 +132,7 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   
 ## SEMANA 81 (10/03/2025-16/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
-  Para verificar que los cálculos y la matemática detrás del programa eran válidos, se modificó la altura y ángulo de giro de la cámara y se volvieron a llevar a cabo medidas.
+  Para verificar que los cálculos y la matemática detrás del programa eran válidos, se modificó la altura y ángulo de giro de la cámara y se volvieron a llevar a cabo medidas. Para esta serie de puntos, la altura era de 252 mm desde la mesa a la cámara y una inclinación de 71º.
 
 
 * ### Pruebas de detección múltiple con fresas reales
