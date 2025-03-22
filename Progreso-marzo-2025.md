@@ -15,10 +15,10 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-diferentes-%C3%A1ngulos-y-altura)
 
 
-__[SEMANA 82 (17/03/2025-23/03/2025)]()__
+__[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-82-17032025-23032025)__
 * [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
 
-* [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y]()
+* [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y)
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -159,6 +159,8 @@ __[SEMANA 82 (17/03/2025-23/03/2025)]()__
 * ### Pruebas de detección múltiple con fresas reales
   De la misma manera que se testeó con una fresa real, se probó a poner varias fresas al mismo tiempo para comprobar como respondía el programa al respecto y que se obtenía. 
 
-
+  
 
 * ### Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
+  Dado que después de llevar a cabo varias mediciones con distintos valores de altura de la cámara y ángulo de inclinación de la misma se llegó a la conclusión de que los resultados obtenidos para el Eje Y (eje correspondiente con el eje transversal de la mesa sobre la que se encontraba la cámara) no se acercaban a la realidad en ninguna región que no fuera sobre el Eje X, es decir, para un valor de Y cercano a 0 como distancia real, se propuso utilizar OpenGL para intentar identificar de manera visual de dónde podía venir este problema o si realmente estas desviaciones no se podían considerar tan significativas como se creía en un inicio.
+  
