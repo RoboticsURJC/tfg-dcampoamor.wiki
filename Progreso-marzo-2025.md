@@ -108,7 +108,7 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20145%20mm%2059%20grados.png)
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/P1%20145%20mm%2059%20grados.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20X_145mm.png)
 
@@ -117,6 +117,8 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_145mm.png)
 
   En esta serie, al igual que en la anterior, y las cuales están recogidas en el documento [Pruebas distancia detecciones.xlsx](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Pruebas%20distancia%20detecciones.xlsx), pese a algún valor obtenido atípico, se puede observar que la región del campo de visión de la cámara con mayor exactitud es la región central, en la que, el P7 presenta una desviación de 4,25 mm en las coordenadas del Eje X, 12,19 mm para el Eje Y y 3,43 mm de desviación en la distancia, siendo este el punto obtenido con mayor precisión. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/P7%20145%20mm%2059%20grados.png)
 
   Además, ya que anteriormente las pruebas se habían realizado o bien con imágenes de fresas o al inicio con post-it pintados de color verde sobre la mesa blanca para que se identificasen mejor, se probó a medir el alto de la fresa para restárselo a la distancia que presentaba la cámara sobre la mesa, por si estos 2 cm (que fue el alto que se midió desde la mesa hasta la mitad de la fresa) afectasen algo en el cálculo matemático para determinar la posición y distancia de la detección, utilizándose para ello los mismos puntos que en el caso anterior.
 
@@ -143,6 +145,8 @@ __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_252%20mm.png)
 
   Tal y como pasaba en pruebas anteriores, para valores de la región inferior o superior de la cámara, los valores obtenidos no se asemejan a los reales. Sin embargo, a pesar de haber obtenido algún valor atípico, los resultados entorno a una distancia de 600 mm en el Eje X empiezan a asimilarse y acercarse a los reales, siendo el P18 (600,-30,252) mm uno de los puntos que menor desviación presenta con 12,19 mm en el Eje X, 47,21 mm en el Eje Y y 10,79 mm de desviación en cuanto a la distancia junto con el P22 (700,0,252) mm con una desviación de 13,76 mm en el Eje X, 17,91 mm para el Eje Y y 12,71 mm en distancia. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/P22%20252%20mm%2069%20grados.png)
 
   El proceso de medición y configuración para estos experimentos puede verse en los vídeos [Proceso de medición de altura de la cámara.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proceso%20de%20medici%C3%B3n%20de%20altura%20de%20la%20c%C3%A1mara.mp4), [Proceso medición pruebas distancias fresas reales.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proceso%20medici%C3%B3n%20pruebas%20distancias%20fresas%20reales.mp4), [Proceso de medición fresas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proceso%20de%20medici%C3%B3n%20fresas.mp4) o [Medición distancias fresas para Z 252 mm region central.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Medici%C3%B3n%20distancias%20fresas%20para%20Z%20252%20mm%20region%20central.mp4) entre otros. 
 
