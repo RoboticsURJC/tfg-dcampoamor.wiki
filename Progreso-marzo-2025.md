@@ -164,7 +164,11 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Pruebas de detección múltiple con fresas reales
   De la misma manera que se testeó con una fresa real, se probó a poner varias fresas al mismo tiempo para comprobar como respondía el programa al respecto y que se obtenía. 
 
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20deteccion%20multiple%20fresas%20reales.png)
+
+  De esta primera prueba con varias fresas reales de manera simultánea, cuyo proceso se puede ver en el vídeo [Primera prueba deteccion multiple con fresas reales.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primera%20prueba%20deteccion%20multiple%20con%20fresas%20reales.mp4, se consiguió observar que para el caso que se probó, es decir, para el caso de tres fresas, a pesar de mostrar los tres puntos diferenciados en la ventana de "Detección de fresas", por terminal no se diferencian bien ni se llega a mostrar las coordenadas y distancia a la tercera detección.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20deteccion%20multiple%20con%20fresas%20reales_ventana.png)
 
 * ### Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
   Dado que después de llevar a cabo varias mediciones con distintos valores de altura de la cámara y ángulo de inclinación de la misma se llegó a la conclusión de que los resultados obtenidos para el Eje Y (eje correspondiente con el eje transversal de la mesa sobre la que se encontraba la cámara) no se acercaban a la realidad en ninguna región que no fuera sobre el Eje X, es decir, para un valor de Y cercano a 0 como distancia real, se propuso utilizar OpenGL para intentar identificar de manera visual de dónde podía venir este problema o si realmente estas desviaciones no se podían considerar tan significativas como se creía en un inicio.
@@ -174,5 +178,5 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   
  
 * ### Elaboración del _Abstract_ de la _memoria_
-  Se elaboró el [abstract](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/abstract.tex) de la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf) como traducción del [resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex).
+  Se elaboró el [abstract](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/abstract.tex) de la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf) como traducción del [resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la misma.
   
