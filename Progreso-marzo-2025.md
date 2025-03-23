@@ -1,15 +1,18 @@
 ![Progreso marzo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/portadas/Portada%20Marzo%202025.png)
 
 __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#semana-79-24022025-02032025)__
-* [Solución del porcentaje de confianza de las detecciones mostradas por pantalla]()
-* [Corrección de la tolerancia en las detecciones]()
+* [Solución del porcentaje de confianza de las detecciones mostradas por pantalla](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#soluci%C3%B3n-del-porcentaje-de-confianza-de-las-detecciones-mostradas-por-pantalla)
+
+* [Corrección de la tolerancia en las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#correcci%C3%B3n-de-la-tolerancia-en-las-detecciones)
 
 * [Elaboración del _Resumen_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
 
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
+
 __[SEMANA 80 (03/03/2025-09/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-80-03032025-09032025)__
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-1)
+
 
 __[SEMANA 81 (10/03/2025-16/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-81-10032025-16032025)__
 * [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-diferentes-%C3%A1ngulos-y-altura)
@@ -19,6 +22,8 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
 
 * [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y)
+
+* [Elaboración del _Abstract_ de la memoria]()
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -163,4 +168,10 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
   Dado que después de llevar a cabo varias mediciones con distintos valores de altura de la cámara y ángulo de inclinación de la misma se llegó a la conclusión de que los resultados obtenidos para el Eje Y (eje correspondiente con el eje transversal de la mesa sobre la que se encontraba la cámara) no se acercaban a la realidad en ninguna región que no fuera sobre el Eje X, es decir, para un valor de Y cercano a 0 como distancia real, se propuso utilizar OpenGL para intentar identificar de manera visual de dónde podía venir este problema o si realmente estas desviaciones no se podían considerar tan significativas como se creía en un inicio.
+
+  Para ello se proyectó de manera paralela a la ejecución del programa en una ventana a parte, los puntos del recuadro del recuadro de la detección y los puntos del límite del campo de visión de la propia cámara. 
+
+  
+ 
+* ### Elaboración del _Abstract_ de la _memoria_
   
