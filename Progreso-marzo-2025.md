@@ -166,7 +166,7 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20deteccion%20multiple%20fresas%20reales.png)
 
-  De esta primera prueba con varias fresas reales de manera simultánea, cuyo proceso se puede ver en el vídeo [Primera prueba deteccion multiple con fresas reales.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primera%20prueba%20deteccion%20multiple%20con%20fresas%20reales.mp4, se consiguió observar que para el caso que se probó, es decir, para el caso de tres fresas, a pesar de mostrar los tres puntos diferenciados en la ventana de "Detección de fresas", por terminal no se diferencian bien ni se llega a mostrar las coordenadas y distancia a la tercera detección.
+  De esta primera prueba con varias fresas reales de manera simultánea, cuyo proceso se puede ver en el vídeo [Primera prueba deteccion multiple con fresas reales.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primera%20prueba%20deteccion%20multiple%20con%20fresas%20reales.mp4), se consiguió observar que para el caso que se probó, es decir, para el caso de tres fresas, a pesar de mostrar los tres puntos diferenciados en la ventana de "Detección de fresas", por terminal no se diferencian bien ni se llega a mostrar las coordenadas y distancia a la tercera detección.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Prueba%20deteccion%20multiple%20con%20fresas%20reales_ventana.png)
 
