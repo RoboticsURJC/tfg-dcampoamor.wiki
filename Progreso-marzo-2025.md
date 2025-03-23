@@ -5,7 +5,7 @@ __[SEMANA 79 (24/02/2025-02/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Corrección de la tolerancia en las detecciones](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#correcci%C3%B3n-de-la-tolerancia-en-las-detecciones)
 
-* [Elaboración del _Resumen_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
+* [Elaboración del _Resumen_ de la _memoria_](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#elaboraci%C3%B3n-del-resumen-de-la-memoria)
 
 * [Pruebas de la distancia de las detecciones a la cámara](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara)
 
@@ -174,4 +174,5 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   
  
 * ### Elaboración del _Abstract_ de la _memoria_
+  Se elaboró el [abstract](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/abstract.tex) de la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf) como traducción del [resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex).
   
