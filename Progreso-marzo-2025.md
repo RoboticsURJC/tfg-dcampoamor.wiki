@@ -25,10 +25,10 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración del _Abstract_ de la memoria]()
 
-__[SEMANA 82 (24/03/2025-30/03/2025)]()__
-* [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y]()
+__[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-82-24032025-30032025)__
+* [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y-1)
 
-
+* [Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales]()
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -203,3 +203,6 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 ## SEMANA 82 (24/03/2025-30/03/2025)
 * ###  Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
   Dado que únicamente se había proyectado con OpenGL el plano cámara y no el plano mesa, se añadió este plano para comprobar si la deformación del recuadro de la detección suponía un polígono que entrase dentro de lo que se podía considerar normal o en cambio se apreciaba que el problema estaba en esta proyección del plano cámara al plano de trabajo o plano mesa en este caso.
+
+
+* ### Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales
