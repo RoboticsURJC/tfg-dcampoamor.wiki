@@ -120,9 +120,7 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 ## SEMANA 80 (03/03/2025-09/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara
   Una vez solucionado el problema con el cálculo de las distancias y verificado, se volvió a medir el ángulo de inclinación de la cámara y se ejcutó de nuevo el programa para evaluar una muestra mayor que la que se hizo con solucionar el error de las distancias, y ver si al haber afinado más la medición tanto de la altura de la cámara como del grado de inclinación de esta, se obtenían resultados más cercanos a los reales. Para esta serie de puntos, la altura era de 145 mm desde la mesa a la cámara y una inclinación de 59º.
-
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
-  
+ 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20145%20mm%2059%20grados.png)
   
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20X_145mm.png)
@@ -148,6 +146,8 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 ## SEMANA 81 (10/03/2025-16/03/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
   Para verificar que los cálculos y la matemática detrás del programa eran válidos, se modificó la altura y ángulo de giro de la cámara y se volvieron a llevar a cabo medidas. Para esta serie de puntos, la altura era de 252 mm desde la mesa a la cámara y una inclinación de 69º.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20252%20mm%2069%20grados.png)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Coordenadas%20Eje%20X_252%20mm.png)
 
@@ -184,14 +184,17 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 
   Después de esto, se incluyó que, en esta ventana de OpenGL se pudiera navegar cambiando la rotación y el zoom dentro de esta ventana que representaba con OpenGL el plano cámara y la detección dentro de ese plano, tal y como se puede ver en el vídeo [Proyeccion deteccion centroide OpenGL con ejes cambiados.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL%20con%20ejes%20cambiados.mp4).
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
+
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL.png)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL_2.png)
 
   Por último, se cambiaron los ejes de dirección para que coincidieran con la orientación que se había supuesto para los experimentos y se calculó el centroide del recuadro de detección para que únicamente se mostrase esto en el plano. Estos cambios pueden verse en el vídeo [Proyeccion deteccion centroide OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL.mp4).
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20252%20mm%2069%20grados.png)
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL_2.png)
  
 * ### Elaboración del _Abstract_ de la _memoria_
   Se elaboró el [abstract](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/abstract.tex) de la [memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/memoria.pdf) como traducción del [resumen](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/portada/resumen.tex) de la misma.
