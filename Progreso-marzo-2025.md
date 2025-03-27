@@ -23,12 +23,12 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y)
 
-* [Elaboración del _Abstract_ de la memoria]()
+* [Elaboración del _Abstract_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#elaboraci%C3%B3n-del-abstract-de-la-memoria)
 
 __[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-82-24032025-30032025)__
 * [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y-1)
 
-* [Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales]()
+* [Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#soluci%C3%B3n-del-problema-de-impresi%C3%B3n-por-pantalla-de-los-datos-de-la-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
