@@ -184,13 +184,13 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 
   Después de esto, se incluyó que, en esta ventana de OpenGL se pudiera navegar cambiando la rotación y el zoom dentro de esta ventana que representaba con OpenGL el plano cámara y la detección dentro de ese plano, tal y como se puede ver en el vídeo [Proyeccion deteccion centroide OpenGL con ejes cambiados.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL%20con%20ejes%20cambiados.mp4).
 
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
-
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL.png)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL_2.png)
 
   Por último, se cambiaron los ejes de dirección para que coincidieran con la orientación que se había supuesto para los experimentos y se calculó el centroide del recuadro de detección para que únicamente se mostrase esto en el plano. Estos cambios pueden verse en el vídeo [Proyeccion deteccion centroide OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL.mp4).
+  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL.png)
 
@@ -202,3 +202,4 @@ __[SEMANA 82 (24/03/2025-30/03/2025)]()__
 
 ## SEMANA 82 (24/03/2025-30/03/2025)
 * ###  Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
+  Dado que únicamente se había proyectado con OpenGL el plano cámara y no el plano mesa, se añadió este plano para comprobar si la deformación del recuadro de la detección suponía un polígono que entrase dentro de lo que se podía considerar normal o en cambio se apreciaba que el problema estaba en esta proyección del plano cámara al plano de trabajo o plano mesa en este caso.
