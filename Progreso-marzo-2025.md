@@ -206,3 +206,6 @@ __[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 
 * ### Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales
+  Ya que se había observado en [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales) que existían ciertos problemas con lo que se mostraba por terminal, ya que no se diferencian bien ni se llegaban a mostrar las coordenadas y distancias de todas las detecciones, se intentó solucionar esto.
+
+
