@@ -204,6 +204,25 @@ __[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * ###  Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y
   Dado que únicamente se había proyectado con OpenGL el plano cámara y no el plano mesa, se añadió este plano para comprobar si la deformación del recuadro de la detección suponía un polígono que entrase dentro de lo que se podía considerar normal o en cambio se apreciaba que el problema estaba en esta proyección del plano cámara al plano de trabajo o plano mesa en este caso.
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primer%20intento%20proyeccion%20plano%20mesa%20OpenGL.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primer%20intento%20proyeccion%20plano%20mesa%20OpenGL_2.png)
+
+  Para este primer intento se volvió a utilizar el vértice de la pirámide como si fuera la cámara, y en la ventana _Detección y Proyección 3D_ en la que se representaba con OpenGL todo esto se podía observar que tanto el plano mesa como esta detección podría coincidir con la proyección que se estaba buscando, ya que para esto se habían utilizado en el código las funciones _backproject_pixel_to_3d_ y _get_3d_polygon_. 
+
+  La primera función utiliza un píxel (px, py) y lo convierte a coordenadas ópticas usando la función _pixel2optical_ para posteriormente utilizar la inversa de la matriz intrínseca (K) y la inversa de la parte de rotación de la matriz de transformación (RT) de la cámara, obteniendo el vector direccional del rayo que sale del centro óptico a través de ese píxel. Finalmente, se calcula el factor de escala para que la intersección de ese rayo con el plano de la mesa (definido en z = 0) se obtenga mediante la fórmula, donde cam_pos[2] es la posición en z de la cámara (–252 mm en este caso):
+
+  `factor = -cam_pos[2] / ray_dir[2]`
+
+  La función _get_3d_polygon_ llama a _backproject_pixel_to_3d_ para cada una de las 4 esquinas del bounding box (definido en píxeles) y así obtiene 4 puntos 3D en el plano de la mesa. Esa lista de 4 puntos forma el polígono irregular que representa la proyección real del recuadro de detección sobre la mesa.
+
+  Posteriormente, se le volvieron a añadir a la cámara, representada como el vértice de la cámara los ejes de coordenadas que se habían considerado para los experimentos.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Ventana%20proyeccion%20plano%20mesa%20OpenGL%20con%20ejes%20coordenadas_2.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20plano%20mesa%20OpenGL%20con%20ejes%20coordenadas_2.png)
+
+  En el vídeo [Proyeccion plano mesa OpenGL con ejes coordenadas.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20plano%20mesa%20OpenGL%20con%20ejes%20coordenadas.mp4) se puede ver este proceso y resultado del uso del programa [xmlrpc_deteccionfresas_OpenGL.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/xmlrpc_deteccionfresas_OpenGL.py) actualizado para que pudiera llevar a cabo lo anteriormente mencionado.
 
 * ### Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales
   Ya que se había observado en [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales) que existían ciertos problemas con lo que se mostraba por terminal, ya que no se diferencian bien ni se llegaban a mostrar las coordenadas y distancias de todas las detecciones, se intentó solucionar esto.
