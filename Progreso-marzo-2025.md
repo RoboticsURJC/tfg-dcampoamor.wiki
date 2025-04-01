@@ -25,10 +25,15 @@ __[SEMANA 82 (17/03/2025-23/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * [Elaboración del _Abstract_ de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#elaboraci%C3%B3n-del-abstract-de-la-memoria)
 
-__[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-82-24032025-30032025)__
+
+__[SEMANA 83 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-82-24032025-30032025)__
 * [Proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#proyecci%C3%B3n-con-opengl-de-las-detecciones-y-el-campo-visual-de-la-c%C3%A1mara-para-resolver-los-problemas-en-las-mediciones-con-el-eje-y-1)
 
 * [Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#soluci%C3%B3n-del-problema-de-impresi%C3%B3n-por-pantalla-de-los-datos-de-la-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
+
+
+__[SEMANA 84 (31/03/2025-06/04/2025)]()__
+* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura]
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -227,4 +232,6 @@ __[SEMANA 82 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * ### Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales
   Ya que se había observado en [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales) que existían ciertos problemas con lo que se mostraba por terminal, ya que no se diferencian bien ni se llegaban a mostrar las coordenadas y distancias de todas las detecciones, se intentó solucionar esto.
 
+## SEMANA 84 (31/03/2025-06/04/2025)
+* ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
 
