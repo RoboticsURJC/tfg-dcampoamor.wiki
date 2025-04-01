@@ -32,8 +32,8 @@ __[SEMANA 83 (24/03/2025-30/03/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#soluci%C3%B3n-del-problema-de-impresi%C3%B3n-por-pantalla-de-los-datos-de-la-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales)
 
 
-__[SEMANA 84 (31/03/2025-06/04/2025)]()__
-* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura]
+__[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#semana-84-31032025-06042025)__
+* [Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-diferentes-%C3%A1ngulos-y-altura-1)
 
 
 ## SEMANA 79 (24/02/2025-02/03/2025)
@@ -231,6 +231,21 @@ __[SEMANA 84 (31/03/2025-06/04/2025)]()__
 
 * ### Solución del problema de impresión por pantalla de los datos de la detección múltiple con fresas reales
   Ya que se había observado en [Pruebas de detección múltiple con fresas reales](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025#pruebas-de-detecci%C3%B3n-m%C3%BAltiple-con-fresas-reales) que existían ciertos problemas con lo que se mostraba por terminal, ya que no se diferencian bien ni se llegaban a mostrar las coordenadas y distancias de todas las detecciones, se intentó solucionar esto.
+
+  En primer lugar se modificó la forma de imprimir cada detección en la terminal para que cada punto tuviera su propio índice mediante `enumerate`, de esta forma, en caso de que cada fresa supere el umbral de tolerancia establecido en `threshold` respecto a las demás, aparecerá su propio índice y se listará correctamente en la terminal. Sin embargo, al realizar la prueba tras cambiar el código con 3 fresas reales, en la terminal únicamente se mostraban las coordenadas y distancias relativas a dos de ellas pese a detectarse las tres.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20detecci%C3%B3n%20m%C3%BAltiple_solo%20muestra%20P1.png)
+
+  El problema de esto era que se estaba usando una lista global (`previous_positions`) que acumulaba las detecciones de fotogramas anteriores para filtrar las detecciones actuales. De esta forma, aunque en un fotograma se detectasen varias fresas y sus coordenadas fueran distintas, al compararlas con las detecciones acumuladas de fotogramas previos se descartaban como duplicados, incluso cuando en realidad eran fresas diferentes.
+  Para solucionarlo, se filtró las detecciones solo dentro del mismo fotograma, es decir, en lugar de comparar cada detección con todas las anteriores (de todos los fotogramas), se compararían únicamente con las detecciones ya aceptadas en el fotograma actual. De esta forma, si en el mismo fotograma hubiera 3 o 4 fresas (y sus coordenadas fueran suficientemente distintas según el umbral de 5 mm), se mostrarían todas.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20detecci%C3%B3n%20m%C3%BAltiple_Detecci%C3%B3n%20todos%20los%20puntos%20continuamente.png)
+
+  A pesar de mostrarse después de estas últimas modificaciones en el código todos los puntos detectados, se mostraban continuamente nuevos datos de coordenadas y distancias en la terminal, tal y como se puede ver en la imagen anterior y en el vídeo [Pruebas deteccion multiple_Deteccion de todos los puntos continuamente.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20detecci%C3%B3n%20m%C3%BAltiple_Detecci%C3%B3n%20de%20todos%20los%20puntos%20continuamente.mp4). Esto ocurre porque, aunque las fresas estaban en la misma posición, para cada fotograma la detección variaba ligeramente debido al ruido inherente (pequeñas fluctuaciones en las coordenadas). Para poder solucionar esto, se aplicó un umbral de “estabilidad” o margen de error al comparar las posiciones actuales con las ya impresas, de modo que se “suavicen” estas fluctuaciones, es decir, aunque las detecciones variasen se considerarán iguales si se encontrasen dentro de este margen y no se imprimirá de nuevo. Para conseguir esto, se introdujo la variable `stability_threshold` para determinar cuándo se consideran las posiciones iguales, superando así las pequeñas fluctuaciones de cada fotograma, además de la función `positions_are_similar`, que se utilizó para comparar la lista de detecciones actuales (`filtered_positions`) con la última lista impresa (`last_printed_positions`), y si la diferencia era menor que `stability_threshold`, se consideraba que las fresas no habían cambiado de posición, y no se volvía a imprimir nada.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20detecci%C3%B3n%20m%C3%BAltiple%20solucionado.png)
+
+  En el vídeo [Pruebas deteccion multiple solucionado.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Pruebas%20detecci%C3%B3n%20m%C3%BAltiple%20solucionado.mp4) se puede observar como después de aplicar estos cambios al código se consiguió obtener el resultado deseado exceptuando el caso cuando las fresas están totalmente pegadas, ya que los centros de las detecciones en 3D resultan tan próximos que la diferencia entre ellas cae por debajo del umbral utilizado para filtrar detecciones similares dentro del mismo fotograma. Es decir, el sistema entiende que, al estar tan cerca, en realidad se trata del mismo objeto, por lo que agrupa esas detecciones en una sola y/o omite una de ellas hasta que se separan atendiendo al parámetro del umbral y se vuelven a detectar todas. Este comportamiento es el esperado del filtro por proximidad ya que su función es evitar que se impriman múltiples entradas para lo que podría ser la misma fresa en caso de pequeñas variaciones, sin embargo, cuando los objetos están muy próximos entre sí, el filtro acaba combinándolos y solo se muestra una detección.
 
 ## SEMANA 84 (31/03/2025-06/04/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
