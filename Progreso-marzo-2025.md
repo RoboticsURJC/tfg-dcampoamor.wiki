@@ -251,4 +251,11 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 84 (31/03/2025-06/04/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
+  Después de realizar la proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y, y observar que aparentaba estar bien hecha esta proyección, al no poder realizar muchas más pruebas más allá de estas pruebas visuales, ya que no se puede más que obtener trazas, se volvieron e ejecutar pruebas con una altura y grado de rotación de la cámara distintos a las anteriores pruebas realizadas cuyos resultados se encuentran en el documento [Pruebas distancia detecciones.xlsx](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Pruebas%20distancia%20detecciones.xlsx). 
 
+  Para esta serie de puntos, la altura era de 180 mm desde la mesa a la cámara y una inclinación de 58º.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20180%20mm%2058%20grados.png)
+
+  
+  
