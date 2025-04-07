@@ -275,5 +275,5 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Ventana%20Deteccion%20Fresas_Eje%20coordenadas%20supuesto.png)
   
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Ventana%20Deteccion%20Fresas_Deteccion%20con%20eje%20de%20coordenadas%20supuesto.png)
  
