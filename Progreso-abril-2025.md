@@ -35,7 +35,9 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Posibilidad%20invertir%20Eje%20Y%20por%20codigo.png)
 
-  Después de activar la opción `invert_y = True`, se repitieron las mediciones para los puntos P7 a P24 de los últimos experimentos, es decir, para la altura de 180 mm desde la mesa a la cámara y una inclinación de 58º, obteniendo los siguientes resultados:
+  En este fragmento se puede ver cómo después de hacer la inversión de la matriz intrínseca (`inv_K`) y de la matriz de rotación/traslación (`inv_RT`), `p3d_h` contiene las coordenadas 3D (en el espacio de la cámara) correspondientes al píxel de la imagen (𝑝2𝑑[0],𝑝2𝑑[1]). Se denomina `_h` (homogéneo) porque inicialmente se trata de un vector con la componente Z todavía no “normalizada”, y a menudo se incluye una cuarta componente si fuese estrictamente homogéneo. Con `p3d_h *= escala`, se ajusta la escala para que la proyección coincida con la altura de la cámara, para este caso Z=180mm, siendo al final del proceso, `p3d_h` el punto 3D en el sistema de la cámara. Para invertir el Eje Y, cuando `invert_y=True`, se ejecuta `p3d_h[1] *= -1`, que multiplica la componente Y por -1. En términos geométricos, esto significa que, si antes el punto tenía coordenadas (𝑋,𝑌,𝑍), ahora tendrá (𝑋,−𝑌,𝑍). 
+
+  Después de activar la opción `invert_y = True`, se volvió a ejecutar el programa [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/xmlrpc_deteccionfresas.py) y se repitieron las mediciones para los puntos P7 a P24 de los últimos experimentos, es decir, para la altura de 180 mm desde la mesa a la cámara y una inclinación de 58º, obteniendo los siguientes resultados:
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20eje%20invertido.png)
 
