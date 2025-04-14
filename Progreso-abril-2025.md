@@ -58,5 +58,15 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 85 (07/04/2025-13/04/2025)
 * ###  Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano  
-  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió un soporte con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa. Después de haber llevado a cabo la instalación, se repitieron las pruebas de medición para la toma de datos y su posterior análisis, siendo esta vez para esta serie de puntos, la altura de 225 mm desde la mesa a la cámara y una inclinación de 0º.
+  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vistas%20del%20soporte%20de%20la%20camara.png)
+
+  Después de haber llevado a cabo la instalación, se repitieron las pruebas de medición para la toma de datos y su posterior análisis, siendo esta vez para esta serie de puntos, la altura de 225 mm desde la mesa a la cámara y una inclinación de 0º, obteniendo los siguientes resultados:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20camara%20perpendicular%20225mm.png)
+
+  
+
+  
 
