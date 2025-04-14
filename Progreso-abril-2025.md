@@ -66,7 +66,22 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20camara%20perpendicular%20225mm.png)
 
-  
+  De estos resultados se puede observar que existe un problema en los ejes de referencia supuestos y en los ejes que realmente son, ya que los resultados no se asemejan en nada a las coordenadas que, desde un principio se habían supuesto. Si nos fijamos bien, aparentemente parece que la equivalencia o relación que se presentan los resultados obtenidos frente a los reales en cuanto a ejes de coordenadas son los siguientes:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Equivalencia%20coordenadas%20supuestas%20vs%20obtenidas.png) 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Representaci%C3%B3n%20coordenadas%20supuestas%20vs%20obtenidas.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Representaci%C3%B3n%20coordenadas%20supuestas%20vs%20obtenidas_2.png)
+
+  De tal manera que la representación gráfica de como se han supuesto los ejes de coordenadas para los valores de los puntos reales sería de la siguiente forma:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20supuestas.png)
+
+  Mientras que la representación gráfica de las coordenadas que serían en función de los resultados obtenidos sería:
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20obtenidas.png)
+
 
   
 
