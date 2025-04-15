@@ -87,6 +87,12 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![img/code/Camera/Comparación resultados reales camara perpendicular 225mm vs resultados aplicando la conversión estimada 225mm.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparaci%C3%B3n%20resultados%20reales%20camara%20perpendicular%20225mm%20vs%20resultados%20aplicando%20la%20conversi%C3%B3n%20estimada%20225mm.png)
 
-  
-  
+  De esta última tabla se pueden obtener las comparaciones por eje de coordenadas y distancias, en las que se observa una gran exactitud en todos sus ejes y en la distancia total, pudiendo decir que se acercan bastante a las coordenadas de los puntos reales supuestos. 
 
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Eje%20X%20camara%20perpendicular%20225mm%20aplicando%20equivalencias.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Eje%20Y%20camara%20perpendicular%20225mm%20aplicando%20equivalencias.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Distancias%20camara%20perpendicular%20225mm%20aplicando%20equivalencias.png)
+  
+  
