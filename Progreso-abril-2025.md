@@ -61,6 +61,7 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa tal y como se muestra en el vídeo [Instalación camara perpendicular plano mesa.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Instalaci%C3%B3n%20camara%20perpendicular%20plano%20mesa.mp4). 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vistas%20del%20soporte%20de%20la%20camara.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Montaje%20pruebas%20camara%20perpendicular%20al%20plano%20mesa_2.jpeg)
 
   Después de haber llevado a cabo la instalación, se repitieron las pruebas de medición para la toma de datos y su posterior análisis, siendo esta vez para esta serie de puntos, la altura de 225 mm desde la mesa a la cámara y una inclinación de 0º, obteniendo los siguientes resultados:
 
