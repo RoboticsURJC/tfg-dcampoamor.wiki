@@ -75,14 +75,14 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Representaci%C3%B3n%20coordenadas%20supuestas%20vs%20obtenidas_2.png)
 
-  De tal manera que la representación gráfica de como se han supuesto los ejes de coordenadas para los valores de los puntos reales sería de la siguiente forma:
+  De tal manera que la representación gráfica de como se han supuesto los ejes de coordenadas para los valores de los puntos reales y la representación gráfica de las coordenadas que serían en función de los resultados obtenidos sería tal y como muestran las siguientes imágenes:
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20supuestas.png)
 
-  Mientras que la representación gráfica de las coordenadas que serían en función de los resultados obtenidos sería:
-
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20obtenidas.png)
 
+  Por este motivo, si aplicamos la equivalencia o relación que se mostraba anteriormente mediante la fórmula, se obtienen los siguientes resultados que se muestran en la primera imagen de las que siguen a continuación, mientras que la segunda sirve para poder comparar los resultados obtenidos una vez aplicada esta equivalencia frente a los reales supuestos.
+  
   
   
 
