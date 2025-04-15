@@ -83,6 +83,10 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Por este motivo, si aplicamos la equivalencia o relación que se mostraba anteriormente mediante la fórmula, se obtienen los siguientes resultados que se muestran en la primera imagen de las que siguen a continuación, mientras que la segunda sirve para poder comparar los resultados obtenidos una vez aplicada esta equivalencia frente a los reales supuestos.
   
+  ![]( representación gráfica de las coordenadas que serían en función de los resultados obtenidos)
+
+  ![img/code/Camera/Comparación resultados reales camara perpendicular 225mm vs resultados aplicando la conversión estimada 225mm.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Comparaci%C3%B3n%20resultados%20reales%20camara%20perpendicular%20225mm%20vs%20resultados%20aplicando%20la%20conversi%C3%B3n%20estimada%20225mm.png)
+
   
   
 
