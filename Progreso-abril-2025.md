@@ -58,7 +58,7 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 85 (07/04/2025-13/04/2025)
 * ###  Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano  
-  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa. 
+  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa tal y como se muestra en el vídeo [Instalación camara perpendicular plano mesa.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Instalaci%C3%B3n%20camara%20perpendicular%20plano%20mesa.mp4). 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vistas%20del%20soporte%20de%20la%20camara.png)
 
@@ -66,7 +66,7 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20camara%20perpendicular%20225mm.png)
 
-  De estos resultados se puede observar que existe un problema en los ejes de referencia supuestos y en los ejes que realmente son, ya que los resultados no se asemejan en nada a las coordenadas que, desde un principio se habían supuesto. Si nos fijamos bien, aparentemente parece que la equivalencia o relación que se presentan los resultados obtenidos frente a los reales en cuanto a ejes de coordenadas son los siguientes:
+  De estos resultados, recogidos en el documento [Pruebas distancia detecciones.xlsx](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Pruebas%20distancia%20detecciones.xlsx) se puede observar que existe un problema en los ejes de referencia supuestos y en los ejes que realmente son, ya que los resultados no se asemejan en nada a las coordenadas que, desde un principio se habían supuesto. Si nos fijamos bien, aparentemente parece que la equivalencia o relación que se presentan los resultados obtenidos frente a los reales en cuanto a ejes de coordenadas son los siguientes:
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Equivalencia%20coordenadas%20supuestas%20vs%20obtenidas.png) 
 
@@ -82,6 +82,6 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Coordenadas%20obtenidas.png)
 
-
+  
   
 
