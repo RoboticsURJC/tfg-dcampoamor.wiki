@@ -102,6 +102,8 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 ## SEMANA 86 (14/04/2025-20/04/2025)
 * ###  Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano 
   Después de verificar que existía un problema en cuanto a la elección de los ejes de coordenadas, se volvió a realizar pruebas de medición para la toma de datos y su posterior análisis en el caso de la cámara perpendicular al plano mesa, siendo esta vez para esta serie de puntos, la altura de 343 mm desde la mesa a la cámara y una inclinación de 0º.
+  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vista%20Ejes%20mediciones%20c%C3%A1mara%20perpendicular%20343%20mm.jpeg)
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20Fresas_Ejes%20correctos.png)
 
@@ -110,3 +112,12 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20camara%20perpendicular%20343mm.png)
 
   De estos resultados, recogidos en el documento [Pruebas distancia detecciones.xlsx](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Pruebas%20distancia%20detecciones.xlsx) se puede observar que una vez identificados los ejes de coordenadas, las medidas tanto de las coordenadas del Eje X como en el Eje Y, y por tanto, también de las distancias totales desde la cámara a la detección, son muy exactas, siendo la dispersión máxima para los valores de las coordenadas del Eje X de 12,27 mm (P17) y la mínima de 0,10 mm (P15), mientras que para los valores de las coordenadas del Eje Y, 15,73 mm (P5) sería la máxima, mientras que 0,14 mm (P15) sería la mínima. 
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Eje%20X%20camara%20perpendicular%20343mm.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Eje%20X_343%20mm%20camara%20perpendicular.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Eje%20Y%20camara%20perpendicular%20343mm.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Eje%20Y_343%20mm%20camara%20perpendicular.png)
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Distancias%20camara%20perpendicular%20343mm.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_343%20mm%20camara%20perpendicular.png)
