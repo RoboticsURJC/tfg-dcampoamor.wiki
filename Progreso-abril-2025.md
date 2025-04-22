@@ -107,7 +107,7 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20de%20Fresas_Ejes%20correctos.png)
 
-  Con estos parámetros configurados, se obteniendo los siguientes resultados:
+  Con estos parámetros configurados, se obtuvieron los siguientes resultados:
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Resultados%20camara%20perpendicular%20343mm.png)
 
@@ -121,3 +121,5 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Distancias%20camara%20perpendicular%20343mm.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_343%20mm%20camara%20perpendicular.png)
+
+  Con todo esto, una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, se pueden dar por válidos estos resultados, ya que, situando la cámara de manera perpendicular frente a un plano (pese a tratarse en las pruebas de un plano horizontal, como es la mesa, en lugar de un plano vertical como es la pared), la dispersión media en el Eje X es de 3,64 mm, en el Eje Y de 5,66 mm y la dispersión media en cuanto a las distancias es de 1,06 mm, situandose todas ellas muy por debajo incluso del centímetro de dispersión, y pudiendo considersarse mediciones muy próximas a las estimadas en un principio, y en las que incluso esta dispersión pueda deberse a errores humanos en la colocación de las fresas sobre la mesa o a la medición en la que poner la fresa para poder obtener las distancias supuestas. 
