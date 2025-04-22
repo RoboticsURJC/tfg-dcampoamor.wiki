@@ -6,8 +6,8 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-85-07042025-13042025)__
 * [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-esta-de-manera-perpendicular-al-plano)
 
-__[SEMANA 86 (14/04/2025-20/04/2025)]()__
-* [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano]()
+__[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-86-14042025-20042025)__
+* [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-esta-de-manera-perpendicular-al-plano-1)
 
 
 ## SEMANA 84 (31/03/2025-06/04/2025)
@@ -101,3 +101,4 @@ __[SEMANA 86 (14/04/2025-20/04/2025)]()__
   
 ## SEMANA 86 (14/04/2025-20/04/2025)
 * ###  Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano 
+  
