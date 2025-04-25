@@ -51,6 +51,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   ```
 
   Se probaron varios modelos pre-entrenados sobre la imagen test [0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg) y a través de la webcam con los siguientes resultados:
+
   ![0.jpeg](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/test/0.jpeg)
 
   * #### ssd_mobilenet_v2_320x320_coco17_tpu-8
