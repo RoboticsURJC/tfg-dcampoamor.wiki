@@ -9,6 +9,15 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-86-14042025-20042025)__
 * [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-esta-de-manera-perpendicular-al-plano-1)
 
+__[SEMANA 87 (28/04/2025-04/05/2025)]()__
+* [Pruebas con robot real UR3e]
+
+
+
+
+
+
+
 
 ## SEMANA 84 (31/03/2025-06/04/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
@@ -123,3 +132,6 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_343%20mm%20camara%20perpendicular.png)
 
   Con todo esto, una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, se pueden dar por válidos estos resultados, ya que, situando la cámara de manera perpendicular frente a un plano (pese a tratarse en las pruebas de un plano horizontal, como es la mesa, en lugar de un plano vertical como es la pared), la dispersión media en el Eje X es de 3,64 mm, en el Eje Y de 5,66 mm y la dispersión media en cuanto a las distancias es de 1,06 mm, situandose todas ellas muy por debajo incluso del centímetro de dispersión, y pudiendo considersarse mediciones muy próximas a las estimadas en un principio, y en las que incluso esta dispersión pueda deberse a errores humanos en la colocación de las fresas sobre la mesa o a la medición en la que poner la fresa para poder obtener las distancias supuestas. 
+
+## SEMANA 87 (28/04/2025-04/05/2025)
+* ### Pruebas con robot real UR3e 
