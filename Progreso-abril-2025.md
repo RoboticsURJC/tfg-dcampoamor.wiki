@@ -10,7 +10,7 @@ __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-esta-de-manera-perpendicular-al-plano-1)
 
 __[SEMANA 87 (28/04/2025-04/05/2025)]()__
-* [Pruebas con robot real UR3e]
+* [Pruebas con robot real UR3e]()
 
 
 
