@@ -9,8 +9,8 @@ __[SEMANA 85 (07/04/2025-13/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 __[SEMANA 86 (14/04/2025-20/04/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-86-14042025-20042025)__
 * [Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-de-la-distancia-de-las-detecciones-a-la-c%C3%A1mara-con-esta-de-manera-perpendicular-al-plano-1)
 
-__[SEMANA 87 (28/04/2025-04/05/2025)]()__
-* [Pruebas con robot real UR3e]()
+__[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-87-28042025-04052025)__
+* [Pruebas con robot real UR3e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-con-robot-real-ur3e)
 
 
 
