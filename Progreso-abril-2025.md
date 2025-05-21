@@ -13,12 +13,6 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Pruebas con robot real UR3e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-con-robot-real-ur3e)
 
 
-
-
-
-
-
-
 ## SEMANA 84 (31/03/2025-06/04/2025)
 * ### Pruebas de la distancia de las detecciones a la cámara con diferentes ángulos y altura
   Después de realizar la proyección con OpenGL de las detecciones y el campo visual de la cámara para resolver los problemas en las mediciones con el Eje Y, y observar que aparentaba estar bien hecha esta proyección, al no poder realizar muchas más pruebas más allá de estas pruebas visuales, ya que no se puede más que obtener trazas, se volvieron e ejecutar pruebas con una altura y grado de rotación de la cámara distintos a las anteriores pruebas realizadas cuyos resultados se encuentran en el documento [Pruebas distancia detecciones.xlsx](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/docs/Pruebas%20distancia%20detecciones.xlsx). 
@@ -70,7 +64,7 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 85 (07/04/2025-13/04/2025)
 * ###  Pruebas de la distancia de las detecciones a la cámara con esta de manera perpendicular al plano  
-  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa tal y como se muestra en el vídeo [Instalación camara perpendicular plano mesa.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Instalaci%C3%B3n%20camara%20perpendicular%20plano%20mesa.mp4). 
+  Para comprobar si en la situación real final, es decir, para la cámara totalmente perpendicular al plano mesa, que en un futuro será plano pared, estas desviaciones en el supuesto Eje Y eran también tan significativas se imprimió el soporte [camera holder v2.stl](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/aux/camera%20holder%20v2.stl) con la impresora 3D para poder anclar la cámara al trípode y que esta se sostuviera en la posición perpendicular a la mesa tal y como se muestra en el vídeo [Instalación cámara perpendicular plano mesa.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Instalaci%C3%B3n%20camara%20perpendicular%20plano%20mesa.mp4). 
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Vistas%20del%20soporte%20de%20la%20camara.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Montaje%20pruebas%20camara%20perpendicular%20al%20plano%20mesa_2.jpeg)
@@ -131,7 +125,16 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Tabla%20Distancias%20camara%20perpendicular%20343mm.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Grafica%20Distancias_343%20mm%20camara%20perpendicular.png)
 
-  Con todo esto, una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, se pueden dar por válidos estos resultados, ya que, situando la cámara de manera perpendicular frente a un plano (pese a tratarse en las pruebas de un plano horizontal, como es la mesa, en lugar de un plano vertical como es la pared), la dispersión media en el Eje X es de 3,64 mm, en el Eje Y de 5,66 mm y la dispersión media en cuanto a las distancias es de 1,06 mm, situandose todas ellas muy por debajo incluso del centímetro de dispersión, y pudiendo considersarse mediciones muy próximas a las estimadas en un principio, y en las que incluso esta dispersión pueda deberse a errores humanos en la colocación de las fresas sobre la mesa o a la medición en la que poner la fresa para poder obtener las distancias supuestas. 
+  Con todo esto, una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, se pueden dar por válidos estos resultados, ya que, situando la cámara de manera perpendicular frente a un plano (pese a tratarse en las pruebas de un plano horizontal, como es la mesa, en lugar de un plano vertical como es la pared), la dispersión media en el Eje X es de 3,64 mm, en el Eje Y de 5,66 mm y la dispersión media en cuanto a las distancias es de 1,06 mm, situándose todas ellas muy por debajo incluso del centímetro de dispersión, y pudiendo considerarse mediciones muy próximas a las estimadas en un principio, y en las que incluso esta dispersión pueda deberse a errores humanos en la colocación de las fresas sobre la mesa o a la medición en la que poner la fresa para poder obtener las distancias supuestas. 
 
 ## SEMANA 87 (28/04/2025-04/05/2025)
 * ### Pruebas con robot real UR3e 
+  Una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, de tal manera que, los valores de las coordenadas supuestas son prácticamente iguales que las obtenidas, así como los valores de las distancias, se procedió a realizar pruebas con el sistema completo y funcional, utilizando todos los elementos hardware del prototipo (la cámara montada en el brazo articulado con el soporte 3D y el brazo robótico junto con el switch necesario para las comunicaciones vía cable de red entre todas las partes del sistema).
+
+  Estas pruebas consistieron, en primer lugar, en comprobar que el robot se movía hacia la posición detectada por el sistema de visión correctamente.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/figs/Deteccion%20simple%20UR3e%20plano%20mesa.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/figs/POV%20Camara%20Deteccion%20simple%20UR3e%20plano%20mesa.png)
+
+  Una vez comprobado esto, se mejoraron aspectos del programa del robot para que, si no se realizase ninguna detección, el robot no se moviera y se mantuviera a la espera de recibir una nueva posición. 
+  
