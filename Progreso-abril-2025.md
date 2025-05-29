@@ -147,4 +147,5 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Camara%20Programa%20UR.png)
   
+  Tras llevar a cabo estas pruebas, se pasó a modificar el 
   
