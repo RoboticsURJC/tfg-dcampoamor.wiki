@@ -150,4 +150,4 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   Tras llevar a cabo estas pruebas, se pasó a modificar el plano de trabajo _Plano pared_ para poder volver a realizar estas pruebas pero en el plano vertical, tal y como sería un plano al trabajar en un huerto vertical.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Pared%20Programa%20UR.png)
-  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Set%20up%20coordenadas%20pruebas%20plano%20vertical.jpeg)  
