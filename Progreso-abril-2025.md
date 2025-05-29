@@ -150,4 +150,9 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   Tras llevar a cabo estas pruebas, se pasó a modificar el plano de trabajo _Plano pared_ para poder volver a realizar estas pruebas pero en el plano vertical, tal y como sería un plano al trabajar en un huerto vertical.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Pared%20Programa%20UR.png)
-  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Set%20up%20coordenadas%20pruebas%20plano%20vertical.jpeg)  
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Set%20up%20coordenadas%20pruebas%20plano%20vertical.jpeg) 
+
+  Para poder llevar a cabo estas pruebas, también se tuvieron que modificar algunos puntos de referencia del programa de robot como, por ejemplo, el punto de _Casa_. Tras realizar estos cambios, se ejecutó el programa, dando como resultado el objetivo, tanto con detecciones simples como múltiples, tal y como se muestra en los vídeos [Pruebas plano vertical deteccion simple.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20simple.mp4) o [Pruebas plano vertical deteccion multiple.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20multiple.mp4). Tal y como se puede ver en los anteriores vídeos, la manera en la que se sujetaron las fresas a la cartulina blanca pegada a la pared fue mediante celo.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20simple%20.jpeg)
+  
