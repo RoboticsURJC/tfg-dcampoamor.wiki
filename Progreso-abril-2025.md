@@ -143,7 +143,7 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.jpeg)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Terminal%20pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.png)
    
-  Para poder llevar a cabo estas pruebas, se tuvo que crear un _Plano Mesa_ de trabajo en la interfaz del robot, en el apartado de _Instalación/Funciones/Plano_, de tal manera que este coincidiese con el plano horizontal sobre el que se realizaban las pruebas, siendo el centro de coordenadas de dicho plano el mismo que el del campo de visión de la cámara. De esta manera, las coordenadas y distancias a las fresas detectadas serían las mismas que en el plano, facilitando las transformadas a la hora de enviar el brazo robótico a los puntos.
+  Para poder llevar a cabo estas pruebas, se tuvo que crear un _Plano cámara_ de trabajo en la interfaz del robot, en el apartado de _Instalación/Funciones/Plano_, de tal manera que este coincidiese con el plano horizontal sobre el que se realizaban las pruebas, siendo el centro de coordenadas de dicho plano el mismo que el del campo de visión de la cámara. De esta manera, las coordenadas y distancias a las fresas detectadas serían las mismas que en el plano, facilitando las transformadas a la hora de enviar el brazo robótico a los puntos.
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Camara%20Programa%20UR.png)
   
