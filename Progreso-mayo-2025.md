@@ -3,7 +3,7 @@
 __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-87-28042025-04052025)__
 * [Pruebas con robot real UR3e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-con-robot-real-ur3e)
 
-__[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#semana-87-05052025-11052025)__
+__[SEMANA 88 (05/05/2025-11/05/2025)]()__
 * [Pruebas con robot real UR5e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#pruebas-con-robot-real-ur5e)
 
 ## SEMANA 87 (28/04/2025-04/05/2025)
@@ -39,3 +39,6 @@ __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 87 (05/05/2025-11/05/2025)
 * ### Pruebas con robot real UR5e
+  Una vez completadas las pruebas en el plano vertical y verificado el correcto funcionamiento del sistema en el entorno de huerto vertical, se repitieron los ensayos en el plano vertical utilizando un modelo distinto de robot con mayor alcance, concretamente un UR5e. Para esto, se creó el programa [xmlrpc_deteccion_fresas_vertical.urp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/robot/xmlrpc_deteccion_fresas_vertical.urp), ya que durante las pruebas iniciales en disposición vertical con el robot UR3e, este presentaba limitaciones fı́sicas de movimiento que restringı́an su capacidad para alcanzar determinadas posiciones, como se puede observar en las imágenes correspondientes, por lo que al ampliar el rango de trabajo del brazo robótico, fue posible acceder a un mayor número de puntos dentro del entorno de prueba, lo que permitió validar de forma más completa el sistema y confirmar la fiabilidad de la detección, proyección y ejecución del movimiento, considerándolo válido para su uso destinado. Ası́ mismo, para estas pruebas, se mejoró el método de sujeción de las fresas, pasando de sujetarlas con cinta adhesiva a una cartulina, que a su vez también estaba fijada a la pared con esa misma cinta, a llevarlo a cabo con alfileres que sujetaban las fresas sobre una plancha de espuma, sujeta por la presión que ejercı́a la propia mesa en la que se encontraba montado el robot contra la pared.
+
+  
