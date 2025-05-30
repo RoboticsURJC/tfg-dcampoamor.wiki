@@ -8,6 +8,13 @@ __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#elaboraci%C3%B3n-de-la-memoria)
 
 
+__[SEMANA 89 (12/05/2025-18/05/2025)]()__
+* [Aplicación de las modificaciones en la memoria]()
+
+_[SEMANA 90 (26/05/2025-01/06/2025)]()__
+* [Última revisión, subida a la plataforma del documento y elaboración de las diapositivas]()
+
+
 ## SEMANA 87 (28/04/2025-04/05/2025)
 * ### Pruebas con robot real UR3e 
   Una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, de tal manera que, los valores de las coordenadas supuestas son prácticamente iguales que las obtenidas, así como los valores de las distancias, se procedió a realizar pruebas con el sistema completo y funcional, utilizando todos los elementos hardware del prototipo (la cámara montada en el brazo articulado con el soporte 3D y el brazo robótico junto con el switch necesario para las comunicaciones vía cable de red entre todas las partes del sistema).
@@ -64,3 +71,12 @@ __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 * ### Elaboración de la memoria
   Se terminó de escribir la primera versión de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de posibles modificaciones que se aplicarían a posteriori tras la revisión del tutor del documento.
+
+
+## SEMANA 89 (12/05/2025-18/05/2025)
+* ### Aplicación de las modificaciones en la memoria
+  Después de la aplicación de las modificaciones que provenían de las revisiones efectuadas por el tutor, se obtuvo la versión definitiva de la memoria [tfg-davidcampoamor.pdf](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/tfg-davidcampoamor.pdf).
+
+
+## SEMANA 90 (26/05/2025-01/06/2025)
+*  ### Última revisión, subida a la plataforma del documento y elaboración de las diapositivas
