@@ -3,8 +3,8 @@
 __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-87-28042025-04052025)__
 * [Pruebas con robot real UR3e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-con-robot-real-ur3e)
 
-__[SEMANA 88 (05/05/2025-11/05/2025)]()__
-* [Pruebas con robot real UR5e]()
+__[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#semana-87-05052025-11052025)__
+* [Pruebas con robot real UR5e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#pruebas-con-robot-real-ur5e)
 
 ## SEMANA 87 (28/04/2025-04/05/2025)
 * ### Pruebas con robot real UR3e 
