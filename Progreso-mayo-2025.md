@@ -1,1 +1,41 @@
 ![Progreso mayo 2025](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/portadas/Portada%20Mayo%202025.png)
+
+__[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#semana-87-28042025-04052025)__
+* [Pruebas con robot real UR3e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025#pruebas-con-robot-real-ur3e)
+
+__[SEMANA 88 (05/05/2025-11/05/2025)]()__
+* [Pruebas con robot real UR5e]()
+
+## SEMANA 87 (28/04/2025-04/05/2025)
+* ### Pruebas con robot real UR3e 
+  Una vez corroborada la disposición de los ejes de coordenadas de los resultados obtenidos por la cámara, de tal manera que, los valores de las coordenadas supuestas son prácticamente iguales que las obtenidas, así como los valores de las distancias, se procedió a realizar pruebas con el sistema completo y funcional, utilizando todos los elementos hardware del prototipo (la cámara montada en el brazo articulado con el soporte 3D y el brazo robótico junto con el switch necesario para las comunicaciones vía cable de red entre todas las partes del sistema).
+
+  ![Centro ejes coordenadas camara](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/POV%20Camara%20centro%20de%20coordenadas%20sobre%20mesa.png)
+
+  Estas pruebas consistieron, en primer lugar, en comprobar que el robot se movía hacia la posición detectada por el sistema de visión correctamente, tal y como puede verse en el vídeo [Primera prueba funcionamiento plano horizontal UR3e.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Primera%20prueba%20funcionamiento%20plano%20horizontal%20UR3e.mp4).
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/figs/Deteccion%20simple%20UR3e%20plano%20mesa.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/figs/POV%20Camara%20Deteccion%20simple%20UR3e%20plano%20mesa.png)
+
+  Una vez comprobado esto, se mejoraron aspectos del programa del robot para que, si no se realizase ninguna detección, el robot no se moviera y se mantuviera a la espera de recibir una nueva posición y se realizaron pruebas tanto de detección simple como múltiple en el mismo plano para verificar de igual manera esta funcionalidad del sistema. Todo esto se puede observar en los vídeos obtenidos de grabar al robot realizando estas pruebas como [Deteccion de fresas y posicionamiento UR sin movimiento sin deteccion.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Deteccion%20de%20fresas%20y%20posicionamiento%20UR%20sin%20movimiento%20sin%20deteccion.mp4), [Deteccion de fresas y posicionamiento UR sin movimiento sin deteccion_2.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Deteccion%20de%20fresas%20y%20posicionamiento%20UR%20sin%20movimiento%20sin%20deteccion_2.mp4), [Pruebas deteccion y movimiento multiple con UR.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.mp4) o [Proceso de pruebas deteccion y movimiento multiple con UR.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Proceso%20de%20pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.mp4), al igual que en los vídeos obtenidos de grabar la pantalla del ordenador al ejecutar a través de la terminal el programa en Python [xmlrpc_deteccionfresas.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/xmlrpc_deteccionfresas.py), siendo estos vídeos los siguientes: [POV Camara deteccion de fresas y posicionamiento de UR con espera sin deteccion.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/POV%20Camara%20deteccion%20de%20fresas%20y%20posicionamiento%20de%20UR%20con%20espera%20sin%20deteccion.mp4), [POV Proceso de pruebas deteccion y movimiento multiple con UR.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/POV%20Proceso%20de%20pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.mp4) o [POV Proceso de pruebas deteccion y movimiento multiple con UR.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/POV%20Proceso%20de%20pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.mp4).
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.jpeg)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Terminal%20pruebas%20deteccion%20y%20movimiento%20multiple%20con%20UR.png)
+   
+  Para poder llevar a cabo estas pruebas, se tuvo que crear un _Plano cámara_ de trabajo en la interfaz del robot, en el apartado de _Instalación/Funciones/Plano_, de tal manera que este coincidiese con el plano horizontal sobre el que se realizaban las pruebas, siendo el centro de coordenadas de dicho plano el mismo que el del campo de visión de la cámara. De esta manera, las coordenadas y distancias a las fresas detectadas serían las mismas que en el plano, facilitando las transformadas a la hora de enviar el brazo robótico a los puntos.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Camara%20Programa%20UR.png)
+  
+  Tras llevar a cabo estas pruebas, se pasó a modificar el plano de trabajo _Plano pared_ para poder volver a realizar estas pruebas pero en el plano vertical, tal y como sería un plano al trabajar en un huerto vertical.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Plano%20Pared%20Programa%20UR.png)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Set%20up%20coordenadas%20pruebas%20plano%20vertical.jpeg) 
+
+  Para poder llevar a cabo estas pruebas, también se tuvieron que modificar algunos puntos de referencia del programa de robot como, por ejemplo, el punto de _Casa_. Tras realizar estos cambios, se ejecutó el programa, dando como resultado el objetivo, tanto con detecciones simples como múltiples, tal y como se muestra en los vídeos [Pruebas plano vertical deteccion simple.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20simple.mp4) o [Pruebas plano vertical deteccion multiple.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20multiple.mp4). Tal y como se puede ver en los anteriores vídeos, la manera en la que se sujetaron las fresas a la cartulina blanca pegada a la pared fue mediante celo.
+
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20plano%20vertical%20deteccion%20simple%20.jpeg)
+  ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/figs/Pruebas%20plano%20vertical%20deteccion%20multiple.png)
+
+
+## SEMANA 87 (05/05/2025-11/05/2025)
+* ### Pruebas con robot real UR5e
