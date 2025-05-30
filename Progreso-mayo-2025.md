@@ -5,6 +5,8 @@ __[SEMANA 87 (28/04/2025-04/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#pruebas-con-robot-real-ur5e)__
 * [Pruebas con robot real UR5e](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#pruebas-con-robot-real-ur5e)
+* [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#elaboraci%C3%B3n-de-la-memoria)
+
 
 ## SEMANA 87 (28/04/2025-04/05/2025)
 * ### Pruebas con robot real UR3e 
