@@ -8,11 +8,11 @@ __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 * [Elaboración de la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#elaboraci%C3%B3n-de-la-memoria)
 
 
-__[SEMANA 89 (12/05/2025-18/05/2025)]()__
-* [Aplicación de las modificaciones en la memoria]()
+__[SEMANA 89 (12/05/2025-18/05/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#semana-89-12052025-18052025)__
+* [Aplicación de las modificaciones en la memoria](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#aplicaci%C3%B3n-de-las-modificaciones-en-la-memoria)
 
-_[SEMANA 90 (26/05/2025-01/06/2025)]()__
-* [Última revisión, subida a la plataforma del documento y elaboración de las diapositivas]()
+__[SEMANA 90 (26/05/2025-01/06/2025)](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#semana-90-26052025-01062025)__
+* [Última revisión, subida a la plataforma del documento y elaboración de las diapositivas](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025#%C3%BAltima-revisi%C3%B3n-subida-a-la-plataforma-del-documento-y-elaboraci%C3%B3n-de-las-diapositivas)
 
 
 ## SEMANA 87 (28/04/2025-04/05/2025)
@@ -79,4 +79,5 @@ _[SEMANA 90 (26/05/2025-01/06/2025)]()__
 
 
 ## SEMANA 90 (26/05/2025-01/06/2025)
-*  ### Última revisión, subida a la plataforma del documento y elaboración de las diapositivas
+* ### Última revisión, subida a la plataforma del documento y elaboración de las diapositivas
+  Se realizó la última revisión y lectura del documento previa subida a la plataforma para la solicitud de su defensa y se elaboró el documento para la presentación.
