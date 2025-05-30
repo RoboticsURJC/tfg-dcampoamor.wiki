@@ -63,4 +63,4 @@ __[SEMANA 88 (05/05/2025-11/05/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 
 * ### Elaboración de la memoria
-  Se terminó de escribir la primera versión de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de las posibles modificaciones a posteriori.
+  Se terminó de escribir la primera versión de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria), a la espera de posibles modificaciones que se aplicarían a posteriori tras la revisión del tutor del documento.
