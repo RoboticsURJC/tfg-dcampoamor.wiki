@@ -80,4 +80,4 @@ __[SEMANA 90 (26/05/2025-01/06/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 90 (26/05/2025-01/06/2025)
 * ### Última revisión, subida a la plataforma del documento y elaboración de las diapositivas
-  Se realizó la última revisión y lectura del documento previa subida a la plataforma para la solicitud de su defensa y se elaboró el documento para la presentación.
+  Se realizó la última revisión y lectura del documento previa subida a la plataforma para la solicitud de su defensa y se elaboró el documento para la [presentación](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/presentacion/presentacion_tfg-davidcampoamor.pptx).
