@@ -8,7 +8,7 @@ Soy David Campoamor ([dcampoamor](https://github.com/dcampoamor)) estudiante del
 <p> En esta wiki encontraréis toda la información y documentos sobre el Trabajo de Fin de Grado. <br>
 Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre el progreso llevado a cabo. </p>
 
-<p> El tema y título final del trabajo es: Sistema de reconocimiento por visión de maduración de frutos para su recolección.  </p>     
+<p> El tema y título final del trabajo es: Brazo robótico con cámara única para recolectar fresas mediante Deep Learning.  </p>     
 
 ## Contenidos
 <p> Dentro de los contenidos de este proyecto se pueden diferenciar los meses que se emplearon en la investigación y aquellos meses destinados integramente a la réplica y desarrollo tanto de la aplicación como al de su memoria correspondiente.</p>
@@ -22,9 +22,9 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 * [Marzo 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2024)
 * [Mayo 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2024)
 
-**Réplica y desarrollo de la aplicación y la memoria:** <br>
+**Experimentos y desarrollo de la aplicación:** <br>
 
-Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación se utilizó un ordenador portátil con las siguientes características de hardware:
+Para llevar a cabo los experimentos y el desarrollo de la aplicación se utilizó un ordenador portátil con las siguientes características de hardware:
 
 | Procesador           |      Tarjeta Gráfica       |
 | ---------------------| -------------------------- |
@@ -48,6 +48,31 @@ Para la réplica y el desarrollo de las pruebas de concepto y de la aplicación 
 * [Julio 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-julio-2024)
 * [Agosto 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024)
 * [Septiembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024)
+* [Octubre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024)
+* [Noviembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2024)
+* [Diciembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024)
+* [Enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025)
+* [Febrero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025)
+
+**Pruebas finales:** <br>
+* [Marzo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025)
+* [Abril 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-abril-2025)
+* [Mayo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025)
+
+
+**Elaboración de la memoria:** <br>
+* [Junio 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-junio-2023)
+* [Octubre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2023)
+* [Noviembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-noviembre-2023)
+* [Diciembre 2023](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2023)
+* [Agosto 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-agosto-2024)
+* [Septiembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-septiembre-2024)
+* [Octubre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-octubre-2024)
+* [Diciembre 2024](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-diciembre-2024)
+* [Enero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-enero-2025)
+* [Febrero 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-febrero-2025)
+* [Marzo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-marzo-2025)
+* [Mayo 2025](https://github.com/RoboticsURJC/tfg-dcampoamor/wiki/Progreso-mayo-2025)
 
 ## Tutor
 Julio Vega ([jmvega](https://github.com/jmvega))
