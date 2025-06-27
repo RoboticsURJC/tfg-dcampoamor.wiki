@@ -75,7 +75,7 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
    * #### Detección de varias fresas en un mismo recipiente con luz natural de día: 
 
      Se puede ver las pruebas en lo que respecta a este apartado en los [Vídeo 1 de la detección de varias fresas en un recipiente con luz natural y de día](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%201%20deteccion%20varias%20fresas%20en%20recipiente%20luz%20natural%20dia%20JN.mp4) y en el [Vídeo 2 de la detección de varias fresas en un recipiente con luz natural y de día.](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%202%20deteccion%20varias%20fresas%20recipiente%20luz%20natural%20dia%20JN.mp4)
-     ![Varias fresas recipiente luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/dcampoamor_img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20varias%20fresas%20en%20recipiente%20luz%20natural%20dia%20JN.png)
+  
 
 ## Semana 21 (08/05/2023-14/05/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (ssd mobilenet v2 320x320)
