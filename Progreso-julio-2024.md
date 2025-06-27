@@ -29,7 +29,7 @@ ubicar el punto en el espacio, sería conveniente ubicar y relacionar a qué pun
 
   ![Deteccion multiple ejemplo](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccionmultiple%20ejemplo.png)
 
-  Las distancias y coordenadas que se pueden observar en la imagen no son reales, ya que se movió la cámara sin volver a ajustar los valores de altura y ángulo de inclinación o rotación dentro del programa modificado [pinhole_deteccionmultiple.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_deteccionmultiple.py), por lo que se ejecutó únicamente para comprobar que estos valores eran diferentes y variaban en función del punto detectado, tal y como se puede observar en el vídeo [Detección múltiple pinhole.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Deteccion%20multiple%20pinhole.mp4).
+  Las distancias y coordenadas que se pueden observar en la imagen no son reales, ya que se movió la cámara sin volver a ajustar los valores de altura y ángulo de inclinación o rotación dentro del programa modificado [pinhole_deteccionmultiple.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/camera/cameraPibot/pinhole_deteccionmultiple.py), por lo que se ejecutó únicamente para comprobar que estos valores eran diferentes y variaban en función del punto detectado, tal y como se puede observar en el vídeo [Detección múltiple pinhole.mp4](https://youtu.be/yegoKN3LP4o?feature=shared).
   
 
 * ### Instalación del simulador del robot y pruebas de conexión
