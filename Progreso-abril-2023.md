@@ -59,7 +59,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
     ![ssd_mobilenet_v2_320x320_coco17_tpu-8](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/ssd_mobilenet_v2_320x320_coco17_tpu-8.jpeg)  
 
-    _En webcam:_ [webcam ssd_mobilenet_v2_320x320_coco17_tpu-8.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20ssd%20mobilenet%20v2%20320x320%20coco17%20tpu-8.mp4)
+    _En webcam:_ [webcam ssd_mobilenet_v2_320x320_coco17_tpu-8.mp4](https://studio.youtube.com/video/eND3vo_HkjA/edit)
 
     ![webcam ssd_mobilenet_v2_320x320_coco17_tpu-8.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20ssd_mobilenet_v2_320x320_coco17_tpu-8.png)
 
