@@ -68,7 +68,7 @@ __[SEMANA 19 (24/04/2023-30/04/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
     ![efficientdet_d4_coco17_tpu-32](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/efficientdet_d4_coco17_tpu-32.jpeg)
 
-    _En webcam:_ [webcam efficientdet_d4_coco17_tpu-32.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20efficientdet_d4_coco17_tpu-32.mp4)
+    _En webcam:_ [webcam efficientdet_d4_coco17_tpu-32.mp4](https://youtu.be/dSJrGCw1Hk8?feature=shared)
 
     ![webcam%20efficientdet_d4_coco17_tpu-32.png](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/TensorFlow/tensorflow_object_detection/webcam%20efficientdet_d4_coco17_tpu-32.png)
 
