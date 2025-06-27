@@ -193,7 +193,7 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL_2.png)
 
-  Por último, se cambiaron los ejes de dirección para que coincidieran con la orientación que se había supuesto para los experimentos y se calculó el centroide del recuadro de detección para que únicamente se mostrase esto en el plano. Estos cambios pueden verse en el vídeo [Proyeccion deteccion centroide OpenGL.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL.mp4).
+  Por último, se cambiaron los ejes de dirección para que coincidieran con la orientación que se había supuesto para los experimentos y se calculó el centroide del recuadro de detección para que únicamente se mostrase esto en el plano. Estos cambios pueden verse en el vídeo [Proyeccion deteccion centroide OpenGL.mp4](https://youtu.be/6QwItimNUd0?feature=shared).
   
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Diagrama%20conceptual%20ejes%20mediciones.jpeg)
 
