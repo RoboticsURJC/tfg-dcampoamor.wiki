@@ -118,7 +118,7 @@ __[SEMANA 64 (30/09/2024-06/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/No%20se%20detectaron%20posiciones%20esperando.png)
 
-  Todo esto puede observarse en el vídeo [Pruebas funcionales pinhole y robot real un punto.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/Pruebas%20funcionales%20pinhole%20y%20robot%20real%20un%20punto.mp4).
+  Todo esto puede observarse en el vídeo [Pruebas funcionales pinhole y robot real un punto.mp4](https://youtu.be/tCRsVVyNVAQ?feature=shared).
 
 * ### Elaboración del _Capítulo 3: Objetivos_ de la memoria
    De manera paralela a la consecución de pruebas, se continuó escribiendo el  [Capítulo 3: Objetivos](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/memoria/capitulos/capitulo3.tex) de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) reuniendo la información de las guías docentes del grado para definir las competencias empleadas durante la consecución del trabajo.
