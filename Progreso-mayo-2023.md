@@ -60,7 +60,7 @@ __[SEMANA 24 (29/05/2023-04/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
   
   * #### Detección de una única fresa con luz natural de día: 
 
-    Se puede ver las pruebas en lo que respecta a este apartado en el [Vídeo de la detección de una fresa con luz natural de día.](https://github.com/dcampoamor/tfg-dcampoamor/blob/main/img/code/tensorflow/Deteccion%20fresas%20JN/Video%20deteccion%20una%20fresa%20luz%20natural%20dia%20JN.mp4)
+    Se puede ver las pruebas en lo que respecta a este apartado en el [Vídeo de la detección de una fresa con luz natural de día.](https://youtu.be/LncCnEXmvtg?feature=shared)
 
     ![Una fresa luz natural dia](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Deteccion%20fresas%20JN/Deteccion%20una%20fresa%20luz%20natural%20dia%20JN.png)
 
