@@ -10,6 +10,8 @@ Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobr
 
 <p> El tema y título final del trabajo es: Brazo robótico con cámara única para recolectar fresas mediante Deep Learning.  </p>     
 
+<p> Más contenidos adicionales en cuanto a vídeos en los que se recogen diferentes pruebas y experimentos en el canal de Youtube: [dcampoamor](https://www.youtube.com/channel/UCwMTUTAFUeqMi9oSHYB_ZGg)
+
 ## Contenidos
 <p> Dentro de los contenidos de este proyecto se pueden diferenciar los meses que se emplearon en la investigación y aquellos meses destinados integramente a la réplica y desarrollo tanto de la aplicación como al de su memoria correspondiente.</p>
 
