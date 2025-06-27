@@ -45,7 +45,7 @@ __[SEMANA 9 (23/01/2023-29/01/2023)](https://github.com/RoboticsURJC/tfg-dcampoa
 
   Para ello, primero realicé la [instalación de OpenCV](https://geekytheory.com/opencv-en-linux/), instalé [Anaconda](https://www.anaconda.com/products/distribution) para poder crear un ambiente [pytorch_environment](https://github.com/RoboticsURJC/tfg-dcampoamor/tree/main/aux/pytorch/pytorch_environment) y así evitar problemas con las versiones de los paquetes. Utilizando de guía el vídeo [Detección de objetos con YOLO v3 y Pytorch](https://www.youtube.com/watch?v=G8WfsHek4vk), clonamos el [repositorio](https://github.com/puigalex/deteccion-objetos-video) con el código visto en el vídeo en nuestro directorio y seguimos los pasos que se muestran en el archivo [README.md](https://github.com/puigalex/deteccion-objetos-video#deteccion-de-objetos-en-video).
 
-  Una vez seguidos todos los pasos, se probó a ejecutar el detector de objetos en vídeo con varios objetos como se puede ver en el vídeo [Prueba de deteccion de objetos en video pytorch](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/Pytorch/Prueba%20de%20deteccion%20de%20objetos%20en%20video%20pytorch.mp4). <br>
+  Una vez seguidos todos los pasos, se probó a ejecutar el detector de objetos en vídeo con varios objetos como se puede ver en el vídeo [Prueba de deteccion de objetos en video pytorch](https://youtu.be/RMDTEz5WPzI?feature=shared). <br>
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/examples/Pytorch/Prueba%20deteccion%20de%20objetos%20con%20pytorch.png)
 
