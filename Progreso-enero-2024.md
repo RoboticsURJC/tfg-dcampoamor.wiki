@@ -34,7 +34,7 @@ __[SEMANA 38 (29/01/2024-04/02/2024)](https://github.com/RoboticsURJC/tfg-dcampo
   ![Inicialización tolerancia](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Inicializacion%20tolerancia.png)
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video_tol.png)
 
-  La prueba de funcionamiento de este añadido al código puede verse en [Detección con tolerancia](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/Deteccion%20con%20tolerancia.mp4), mientras que el código utilizado es [deteccion_video_tol.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/deteccion_video_tol.py)
+  La prueba de funcionamiento de este añadido al código puede verse en [Detección con tolerancia](https://youtu.be/GV3hAhKREd0?feature=shared), mientras que el código utilizado es [deteccion_video_tol.py](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/src/deteccion-objetos-video/deteccion_video_tol.py)
 
 * ### Elaboración de la memoria
   De manera paralela a la consecución de pruebas, se inició la elaboración de la [memoria](https://github.com/dcampoamor/tfg-dcampoamor/tree/dcampoamor_main/memoria) del trabajo.
