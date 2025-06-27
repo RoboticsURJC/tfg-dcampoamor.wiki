@@ -73,7 +73,7 @@ __[SEMANA 55 (24/06/2024-30/06/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![xmlrpc example](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example%20urp.png)
 
-  Después de corroborar que todo estaba correctamente configurado, se llevó a cabo la prueba, que se grabó y se puede ver en [xmlrpc_example.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/UR/xmlrpc_example.mp4).
+  Después de corroborar que todo estaba correctamente configurado, se llevó a cabo la prueba, que se grabó y se puede ver en [xmlrpc_example.mp4](https://youtu.be/VPNeNbv6CU4?feature=shared).
 
 ## SEMANA 53 (10/06/2024-16/06/2024)
 * ### Pruebas de comunicación con robot mediante el método de llamada de procedimiento remoto XML-RPC
