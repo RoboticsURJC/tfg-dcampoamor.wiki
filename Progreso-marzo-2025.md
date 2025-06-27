@@ -187,7 +187,7 @@ __[SEMANA 84 (31/03/2025-06/04/2025)](https://github.com/RoboticsURJC/tfg-dcampo
 
   Lo primero que se programó y ejecutó fue lo que puede observarse en la imagen anterior, y que está recogido en el vídeo [Primer intento xmlrpc_deteccionfresas_OpenGL.mp](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Primer%20intento%20xmlrpc_deteccionfresas_OpenGL.mp4), donde se ve que sobre el plano de la cámara se proyecta el recuadro de la detección en la zona en la que se ubica esta proyección, coincidiendo con el campo de visión de la cámara.
 
-  Después de esto, se incluyó que, en esta ventana de OpenGL se pudiera navegar cambiando la rotación y el zoom dentro de esta ventana que representaba con OpenGL el plano cámara y la detección dentro de ese plano, tal y como se puede ver en el vídeo [Proyeccion deteccion centroide OpenGL con ejes cambiados.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20deteccion%20centroide%20OpenGL%20con%20ejes%20cambiados.mp4).
+  Después de esto, se incluyó que, en esta ventana de OpenGL se pudiera navegar cambiando la rotación y el zoom dentro de esta ventana que representaba con OpenGL el plano cámara y la detección dentro de ese plano, tal y como se puede ver en el vídeo [Proyeccion deteccion centroide OpenGL con ejes cambiados.mp4](https://youtu.be/0JqE1URA0pw?feature=shared).
 
   ![](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/Camera/Proyeccion%20recuadro%20deteccion%20OpenGL.png)
 
