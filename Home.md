@@ -6,12 +6,10 @@ Soy David Campoamor ([dcampoamor](https://github.com/dcampoamor)) estudiante del
 
 ## Información
 En esta wiki encontraréis toda la información y documentos sobre el Trabajo de Fin de Grado. 
-
 Esta wiki de Github está diseñada para subir semanalmente actualizaciones sobre el progreso llevado a cabo.
-
 Más vídeos adicionales en los que se recogen diferentes pruebas y experimentos en el canal de Youtube: [dcampoamor YT](https://www.youtube.com/channel/UCwMTUTAFUeqMi9oSHYB_ZGg). 
 
-<p> El tema y título final del trabajo es: Brazo robótico con cámara única para recolectar fresas mediante Deep Learning.  </p>     
+El tema y título final del trabajo es: Brazo robótico con cámara única para recolectar fresas mediante Deep Learning.  
 
 ## Contenidos
 <p> Dentro de los contenidos de este proyecto se pueden diferenciar los meses que se emplearon en la investigación y aquellos meses destinados integramente a la réplica y desarrollo tanto de la aplicación como al de su memoria correspondiente.</p>
