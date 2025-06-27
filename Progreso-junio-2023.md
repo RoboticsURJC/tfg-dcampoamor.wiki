@@ -42,7 +42,7 @@ __[SEMANA 25 (12/06/2023-18/06/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 ## Semana 25  (12/06/2023-18/06/2023)
 * ### Detección de fresas en webcam con TensorFlow con modelos no pre-entrenados (faster rcnn resnet101 v1 640x640)
 
-  Tras el entrenamiento de un segundo modelo (faster_rcnn_resnet101_v1_640x640) para poder comprobar como variaba la detección de las fresas según el modelo que se utiliza, a la hora de ejecutar el programa, se detecta que los FPS con este modelo son muy bajos, siendo poco fluida la detección como se puede observar en el [Video primera ejecucion my_faster_rcnn_resnet101.](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/Video%20primera%20ejecucion%20my_faster_rcnn_resnet101.mp4)
+  Tras el entrenamiento de un segundo modelo (faster_rcnn_resnet101_v1_640x640) para poder comprobar como variaba la detección de las fresas según el modelo que se utiliza, a la hora de ejecutar el programa, se detecta que los FPS con este modelo son muy bajos, siendo poco fluida la detección como se puede observar en el [Video primera ejecucion my_faster_rcnn_resnet101.](https://youtu.be/j2JzjesN6Y0?feature=shared)
 
   ![star](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/tensorflow/Comprobacion%20luz%20my_faster_rcnn_resnet101/starting%20faster%20rcnn%20resnet101%20training.png)
 
