@@ -272,6 +272,6 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![Data](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Data%20custom.png)
 
-  Tras cambiar el nombre de los archivos generados, se intentó volver a ejecutar el archivo de python para entrenar el modelo, obteniendo múltiples mensajes de errores, tal y como se puede ver en el vídeo [Errores al ejecutar train.mp4](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/Errores%20al%20ejecutar%20train.mp4), pero principalmente se obtuvo el error _IndexError: index 15 is out of bounds for dimension 4 with size 1_ .
+  Tras cambiar el nombre de los archivos generados, se intentó volver a ejecutar el archivo de python para entrenar el modelo, obteniendo múltiples mensajes de errores, tal y como se puede ver en el vídeo [Errores al ejecutar train.mp4](https://youtu.be/RXsCKVsVZpg?feature=shared), pero principalmente se obtuvo el error _IndexError: index 15 is out of bounds for dimension 4 with size 1_ .
 
   ![IndexError: index 15 is out of bounds for dimension 4 with size 1](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/bugs/IndexError%20index%2015%20is%20out%20of%20bounds%20for%20dimension%204%20with%20size%201.png)
