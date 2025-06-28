@@ -69,7 +69,7 @@ __[SEMANA 33 (25/12/2023-31/12/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   En donde se utiliza el último checkpoint generado (yolov3_ckpt_99.pth), el nombre de las clases que va a tener que detectar, y que previamente hemos definido en el archivo `classes.names` , y el "threshold" o umbral, que por defecto se encuentra en 0.85, que se utiliza para decidir si una predicción de objeto es lo suficientemente confiable para ser considerada como una detección válida, y que en este caso se sitúa en el 85%.  
 
-  Los vídeos de las pruebas de las detecciones en vídeo se encuentran en [Prueba detección fresa en video con foto.mp4](https://youtu.be/axeAdVVrspY?feature=shared) donde se prueba la detección de fresas con una imagen en el móvil de una única fresa, y en [Prueba detección fresas en vídeo con foto.mp4](https://youtu.be/axeAdVVrspY?feature=shared) donde se prueba la detección en una imagen en el móvil en la que aparecen varias fresas para comprobar cuantas de estas fresas es capaz de detectar.
+  Los vídeos de las pruebas de las detecciones en vídeo se encuentran en [Prueba detección fresa en video con foto.mp4](https://youtu.be/L3HzjggIkQc?feature=shared) donde se prueba la detección de fresas con una imagen en el móvil de una única fresa, y en [Prueba detección fresas en vídeo con foto.mp4](https://youtu.be/axeAdVVrspY?feature=shared) donde se prueba la detección en una imagen en el móvil en la que aparecen varias fresas para comprobar cuantas de estas fresas es capaz de detectar.
 
   ![deteccion_video fresa en foto](https://github.com/RoboticsURJC/tfg-dcampoamor/blob/main/img/code/python/deteccion_video%20fresa%20en%20foto.png)
 
