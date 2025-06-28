@@ -89,7 +89,7 @@ __[SEMANA 67 (21/10/2024-27/10/2024)](https://github.com/RoboticsURJC/tfg-dcampo
 
 ## SEMANA 67 (21/10/2024-27/10/2024)
 * ### Pruebas con robot real 
-  Al disminuir los valores de los parámetros del MoveP, se ejecutó el programa, tal y como se puede observar en el vídeo [Programa posetrans UR3e.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/UR/Programa%20posetrans%20UR3e.mp4), sin embargo, al tratarse de un robot cuyo alcance máximo es de 500mm, se aprecia que el robot está a punto de llegar al máximo rango posible.
+  Al disminuir los valores de los parámetros del MoveP, se ejecutó el programa, tal y como se puede observar en el vídeo [Programa posetrans UR3e.mp4](https://youtu.be/rjHuQUvpDF4?feature=shared), sin embargo, al tratarse de un robot cuyo alcance máximo es de 500mm, se aprecia que el robot está a punto de llegar al máximo rango posible.
 
   Por este motivo, se utilizó un UR10e, como se puede apreciar en el vídeo [Programa robot posetrans UR10e.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/UR/Programa%20robot%20posetrans%20UR10e.mp4), el cual, con los parámetros del movimiento también disminuidos, no presentó ningún mensaje de error. 
 
