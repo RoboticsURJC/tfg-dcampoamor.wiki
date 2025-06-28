@@ -192,7 +192,7 @@ __[SEMANA 30 (13/10/2023-19/11/2023)](https://github.com/RoboticsURJC/tfg-dcampo
 
   ![For detection in detections](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/For%20detection%20in%20detections.png)
 
-  Finalmente, se ejecutó el programa, siendo el resultado el se muestra en el vídeo [Prueba deteccionobj.mp4](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/Camera/Prueba%20deteccionobj.mp4).
+  Finalmente, se ejecutó el programa, siendo el resultado el se muestra en el vídeo [Prueba deteccionobj.mp4](https://youtu.be/M_GlSbxVavM?feature=shared).
 
   ![Detecciones prueba deteccion_video.py](https://github.com/dcampoamor/tfg-dcampoamor/blob/dcampoamor_main/img/code/python/Detecciones%20prueba%20deteccion_video.png)
 
